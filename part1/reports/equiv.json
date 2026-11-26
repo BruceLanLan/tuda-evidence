@@ -1,0 +1,922 @@
+{
+  "packages": {
+    "demo/meter1": {
+      "package": "demo/meter1",
+      "circuitId": 18387,
+      "segments": 1,
+      "certifiedStepGas": 1239267,
+      "stakeGas": 401006,
+      "gasLimit": 9586,
+      "honest": {
+        "canonical": true,
+        "circuitPackage": "demo/meter1",
+        "noFaultLanes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "commitmentMatchesContract": true,
+        "committedRevealsNoFault": [
+          "NoFault()",
+          "NoFault()"
+        ],
+        "challengeGasNeeded": 1571831,
+        "gasSweepAllFailed": true,
+        "sentChallengeReverted": true,
+        "phaseAfter": "Active",
+        "usable": true
+      },
+      "tampered": {
+        "canonical": false,
+        "counterexampleLane": 7,
+        "wouldSlash": true,
+        "sent": true,
+        "gas": 1372691,
+        "commitGas": 45864,
+        "phase": "Slashed",
+        "paid": 50000000000,
+        "paidOk": true
+      },
+      "otherPackage": {
+        "package": "rtl/meter1",
+        "auditCanonical": false
+      },
+      "trapdoor": {
+        "refused": "Code(uint256,uint256)"
+      },
+      "ok": true
+    },
+    "demo/run16": {
+      "package": "demo/run16",
+      "circuitId": 18388,
+      "segments": 1,
+      "certifiedStepGas": 2579003,
+      "stakeGas": 557844,
+      "gasLimit": 15689,
+      "honest": {
+        "canonical": true,
+        "circuitPackage": "demo/run16",
+        "noFaultLanes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "commitmentMatchesContract": true,
+        "committedRevealsNoFault": [
+          "NoFault()",
+          "NoFault()"
+        ],
+        "challengeGasNeeded": 3100041,
+        "gasSweepAllFailed": true,
+        "sentChallengeReverted": true,
+        "phaseAfter": "Active",
+        "usable": true
+      },
+      "tampered": {
+        "canonical": false,
+        "counterexampleLane": 130,
+        "wouldSlash": true,
+        "sent": true,
+        "gas": 2758470,
+        "commitGas": 45864,
+        "phase": "Slashed",
+        "paid": 50000000000,
+        "paidOk": true
+      },
+      "otherPackage": {
+        "package": "rtl/run16",
+        "auditCanonical": false
+      },
+      "trapdoor": {
+        "refused": "Code(uint256,uint256)"
+      },
+      "ok": true
+    },
+    "rtl/meter1": {
+      "package": "rtl/meter1",
+      "circuitId": 18389,
+      "segments": 1,
+      "certifiedStepGas": 977938,
+      "stakeGas": 355089,
+      "gasLimit": 9310,
+      "honest": {
+        "canonical": true,
+        "circuitPackage": "rtl/meter1",
+        "noFaultLanes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "commitmentMatchesContract": true,
+        "committedRevealsNoFault": [
+          "NoFault()",
+          "NoFault()"
+        ],
+        "challengeGasNeeded": 1284088,
+        "gasSweepAllFailed": true,
+        "sentChallengeReverted": true,
+        "phaseAfter": "Active",
+        "usable": true
+      },
+      "tampered": {
+        "canonical": false,
+        "counterexampleLane": 255,
+        "wouldSlash": true,
+        "sent": true,
+        "gas": 1114923,
+        "commitGas": 45864,
+        "phase": "Slashed",
+        "paid": 50000000000,
+        "paidOk": true
+      },
+      "otherPackage": {
+        "package": "demo/meter1",
+        "auditCanonical": false
+      },
+      "trapdoor": {
+        "refused": "Code(uint256,uint256)"
+      },
+      "ok": true
+    },
+    "rtl/run16": {
+      "package": "rtl/run16",
+      "circuitId": 18390,
+      "segments": 1,
+      "certifiedStepGas": 2151138,
+      "stakeGas": 538096,
+      "gasLimit": 15149,
+      "honest": {
+        "canonical": true,
+        "circuitPackage": "rtl/run16",
+        "noFaultLanes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "commitmentMatchesContract": true,
+        "committedRevealsNoFault": [
+          "NoFault()",
+          "NoFault()"
+        ],
+        "challengeGasNeeded": 2628840,
+        "gasSweepAllFailed": true,
+        "sentChallengeReverted": true,
+        "phaseAfter": "Active",
+        "usable": true
+      },
+      "tampered": {
+        "canonical": false,
+        "counterexampleLane": 130,
+        "wouldSlash": true,
+        "sent": true,
+        "gas": 2332073,
+        "commitGas": 45852,
+        "phase": "Slashed",
+        "paid": 50000000000,
+        "paidOk": true
+      },
+      "otherPackage": {
+        "package": "demo/run16",
+        "auditCanonical": false
+      },
+      "trapdoor": {
+        "refused": "Code(uint256,uint256)"
+      },
+      "ok": true
+    },
+    "rv32/core-a": {
+      "package": "rv32/core-a",
+      "circuitId": 18391,
+      "segments": 1,
+      "certifiedStepGas": 10992143,
+      "stakeGas": 2400045,
+      "gasLimit": 62642,
+      "honest": {
+        "canonical": true,
+        "circuitPackage": "rv32/core-a",
+        "noFaultLanes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "commitmentMatchesContract": true,
+        "committedRevealsNoFault": [
+          "NoFault()",
+          "NoFault()"
+        ],
+        "challengeGasNeeded": 12421993,
+        "gasSweepAllFailed": true,
+        "sentChallengeReverted": true,
+        "phaseAfter": "Active",
+        "usable": true
+      },
+      "tampered": {
+        "canonical": false,
+        "counterexampleLane": 130,
+        "wouldSlash": true,
+        "sent": true,
+        "gas": 11224584,
+        "commitGas": 45864,
+        "phase": "Slashed",
+        "paid": 50000000000,
+        "paidOk": true
+      },
+      "otherPackage": null,
+      "trapdoor": {
+        "refused": "Code(uint256,uint256)"
+      },
+      "ok": true
+    },
+    "rv32/core-b": {
+      "package": "rv32/core-b",
+      "circuitId": 18392,
+      "segments": 1,
+      "certifiedStepGas": 1160443,
+      "stakeGas": 435384,
+      "gasLimit": 11067,
+      "honest": {
+        "canonical": true,
+        "circuitPackage": "rv32/core-b",
+        "noFaultLanes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "commitmentMatchesContract": true,
+        "committedRevealsNoFault": [
+          "NoFault()",
+          "NoFault()"
+        ],
+        "challengeGasNeeded": 1518729,
+        "gasSweepAllFailed": true,
+        "sentChallengeReverted": true,
+        "phaseAfter": "Active",
+        "usable": true
+      },
+      "tampered": {
+        "canonical": false,
+        "counterexampleLane": 7,
+        "wouldSlash": true,
+        "sent": true,
+        "gas": 1330195,
+        "commitGas": 45864,
+        "phase": "Slashed",
+        "paid": 50000000000,
+        "paidOk": true
+      },
+      "otherPackage": null,
+      "trapdoor": {
+        "refused": "Code(uint256,uint256)"
+      },
+      "ok": true
+    },
+    "tap02/nand": {
+      "package": "tap02/nand",
+      "circuitId": 18393,
+      "segments": 1,
+      "certifiedStepGas": 18772,
+      "stakeGas": 256954,
+      "gasLimit": 5693,
+      "honest": {
+        "canonical": true,
+        "circuitPackage": "tap02/nand",
+        "noFaultLanes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "commitmentMatchesContract": true,
+        "committedRevealsNoFault": [
+          "NoFault()",
+          "NoFault()"
+        ],
+        "challengeGasNeeded": 177932,
+        "gasSweepAllFailed": true,
+        "sentChallengeReverted": true,
+        "phaseAfter": "Active",
+        "usable": true
+      },
+      "tampered": {
+        "canonical": false,
+        "counterexampleLane": 255,
+        "wouldSlash": true,
+        "sent": true,
+        "gas": 110659,
+        "commitGas": 45864,
+        "phase": "Slashed",
+        "paid": 50000000000,
+        "paidOk": true
+      },
+      "otherPackage": null,
+      "trapdoor": {
+        "refused": "Code(uint256,uint256)"
+      },
+      "ok": true
+    },
+    "tap02/popcount8-3151": {
+      "package": "tap02/popcount8-3151",
+      "circuitId": 18387,
+      "segments": 1,
+      "certifiedStepGas": 142707,
+      "stakeGas": 303642,
+      "gasLimit": 6036,
+      "honest": {
+        "canonical": true,
+        "circuitPackage": "tap02/popcount8-3151",
+        "noFaultLanes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "commitmentMatchesContract": true,
+        "committedRevealsNoFault": [
+          "NoFault()",
+          "NoFault()"
+        ],
+        "challengeGasNeeded": 319108,
+        "gasSweepAllFailed": true,
+        "sentChallengeReverted": true,
+        "phaseAfter": "Active",
+        "usable": true
+      },
+      "tampered": {
+        "canonical": false,
+        "counterexampleLane": 0,
+        "wouldSlash": true,
+        "sent": true,
+        "gas": 240300,
+        "commitGas": 45864,
+        "phase": "Slashed",
+        "paid": 50000000000,
+        "paidOk": true
+      },
+      "otherPackage": null,
+      "trapdoor": {
+        "refused": "Code(uint256,uint256)"
+      },
+      "ok": true
+    },
+    "tap02/ref-with-state": {
+      "package": "tap02/ref-with-state",
+      "circuitId": 18389,
+      "segments": 1,
+      "certifiedStepGas": 71393,
+      "stakeGas": 258077,
+      "gasLimit": 5743,
+      "honest": {
+        "canonical": true,
+        "circuitPackage": "tap02/ref-with-state",
+        "noFaultLanes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "commitmentMatchesContract": true,
+        "committedRevealsNoFault": [
+          "NoFault()",
+          "NoFault()"
+        ],
+        "challengeGasNeeded": 236466,
+        "gasSweepAllFailed": true,
+        "sentChallengeReverted": true,
+        "phaseAfter": "Active",
+        "usable": true
+      },
+      "tampered": {
+        "canonical": false,
+        "counterexampleLane": 249,
+        "wouldSlash": true,
+        "sent": true,
+        "gas": 165913,
+        "commitGas": 45864,
+        "phase": "Slashed",
+        "paid": 50000000000,
+        "paidOk": true
+      },
+      "otherPackage": null,
+      "trapdoor": {
+        "refused": "Code(uint256,uint256)"
+      },
+      "ok": true
+    },
+    "tap02/toggle": {
+      "package": "tap02/toggle",
+      "circuitId": 18388,
+      "segments": 1,
+      "certifiedStepGas": 27620,
+      "stakeGas": 257197,
+      "gasLimit": 5710,
+      "honest": {
+        "canonical": true,
+        "circuitPackage": "tap02/toggle",
+        "noFaultLanes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "commitmentMatchesContract": true,
+        "committedRevealsNoFault": [
+          "NoFault()",
+          "NoFault()"
+        ],
+        "challengeGasNeeded": 187682,
+        "gasSweepAllFailed": true,
+        "sentChallengeReverted": true,
+        "phaseAfter": "Active",
+        "usable": true
+      },
+      "tampered": {
+        "canonical": false,
+        "counterexampleLane": 255,
+        "wouldSlash": true,
+        "sent": true,
+        "gas": 119864,
+        "commitGas": 45864,
+        "phase": "Slashed",
+        "paid": 50000000000,
+        "paidOk": true
+      },
+      "otherPackage": null,
+      "trapdoor": {
+        "refused": "Code(uint256,uint256)"
+      },
+      "ok": true
+    },
+    "tapboy/adder8": {
+      "package": "tapboy/adder8",
+      "circuitId": 18390,
+      "segments": 1,
+      "certifiedStepGas": 182602,
+      "stakeGas": 273970,
+      "gasLimit": 6212,
+      "honest": {
+        "canonical": true,
+        "circuitPackage": "tapboy/adder8",
+        "noFaultLanes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "commitmentMatchesContract": true,
+        "committedRevealsNoFault": [
+          "NoFault()",
+          "NoFault()"
+        ],
+        "challengeGasNeeded": 369772,
+        "gasSweepAllFailed": true,
+        "sentChallengeReverted": true,
+        "phaseAfter": "Active",
+        "usable": true
+      },
+      "tampered": {
+        "canonical": false,
+        "counterexampleLane": 8,
+        "wouldSlash": true,
+        "sent": true,
+        "gas": 288989,
+        "commitGas": 45852,
+        "phase": "Slashed",
+        "paid": 50000000000,
+        "paidOk": true
+      },
+      "otherPackage": {
+        "package": "tapboy/mux8",
+        "auditCanonical": false
+      },
+      "trapdoor": {
+        "refused": "Code(uint256,uint256)"
+      },
+      "ok": true
+    },
+    "tapboy/alu": {
+      "package": "tapboy/alu",
+      "circuitId": 18393,
+      "segments": 1,
+      "certifiedStepGas": 1163434,
+      "stakeGas": 362703,
+      "gasLimit": 8630,
+      "honest": {
+        "canonical": true,
+        "circuitPackage": "tapboy/alu",
+        "noFaultLanes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "commitmentMatchesContract": true,
+        "committedRevealsNoFault": [
+          "NoFault()",
+          "NoFault()"
+        ],
+        "challengeGasNeeded": 1467943,
+        "gasSweepAllFailed": true,
+        "sentChallengeReverted": true,
+        "phaseAfter": "Active",
+        "usable": true
+      },
+      "tampered": {
+        "canonical": false,
+        "counterexampleLane": 254,
+        "wouldSlash": true,
+        "sent": true,
+        "gas": 1308922,
+        "commitGas": 45864,
+        "phase": "Slashed",
+        "paid": 50000000000,
+        "paidOk": true
+      },
+      "otherPackage": null,
+      "trapdoor": {
+        "refused": "Code(uint256,uint256)"
+      },
+      "ok": true
+    },
+    "tapboy/alusel": {
+      "package": "tapboy/alusel",
+      "circuitId": 18392,
+      "segments": 1,
+      "certifiedStepGas": 727169,
+      "stakeGas": 343707,
+      "gasLimit": 8140,
+      "honest": {
+        "canonical": true,
+        "circuitPackage": "tapboy/alusel",
+        "noFaultLanes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "commitmentMatchesContract": true,
+        "committedRevealsNoFault": [
+          "NoFault()",
+          "NoFault()"
+        ],
+        "challengeGasNeeded": 992354,
+        "gasSweepAllFailed": true,
+        "sentChallengeReverted": true,
+        "phaseAfter": "Active",
+        "usable": true
+      },
+      "tampered": {
+        "canonical": false,
+        "counterexampleLane": 7,
+        "wouldSlash": true,
+        "sent": true,
+        "gas": 857976,
+        "commitGas": 45852,
+        "phase": "Slashed",
+        "paid": 50000000000,
+        "paidOk": true
+      },
+      "otherPackage": null,
+      "trapdoor": {
+        "refused": "Code(uint256,uint256)"
+      },
+      "ok": true
+    },
+    "tapboy/core-a": {
+      "package": "tapboy/core-a",
+      "circuitId": 18396,
+      "segments": 1,
+      "certifiedStepGas": 538125,
+      "stakeGas": 297840,
+      "gasLimit": 6985,
+      "honest": {
+        "canonical": true,
+        "circuitPackage": "tapboy/core-a",
+        "noFaultLanes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "commitmentMatchesContract": true,
+        "committedRevealsNoFault": [
+          "NoFault()",
+          "NoFault()"
+        ],
+        "challengeGasNeeded": 769132,
+        "gasSweepAllFailed": true,
+        "sentChallengeReverted": true,
+        "phaseAfter": "Active",
+        "usable": true
+      },
+      "tampered": {
+        "canonical": false,
+        "counterexampleLane": 8,
+        "wouldSlash": true,
+        "sent": true,
+        "gas": 661283,
+        "commitGas": 45864,
+        "phase": "Slashed",
+        "paid": 50000000000,
+        "paidOk": true
+      },
+      "otherPackage": null,
+      "trapdoor": {
+        "refused": "Code(uint256,uint256)"
+      },
+      "ok": true
+    },
+    "tapboy/core-b": {
+      "package": "tapboy/core-b",
+      "circuitId": 18394,
+      "segments": 1,
+      "certifiedStepGas": 1837422,
+      "stakeGas": 442237,
+      "gasLimit": 10005,
+      "honest": {
+        "canonical": true,
+        "circuitPackage": "tapboy/core-b",
+        "noFaultLanes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "commitmentMatchesContract": true,
+        "committedRevealsNoFault": [
+          "NoFault()",
+          "NoFault()"
+        ],
+        "challengeGasNeeded": 2230827,
+        "gasSweepAllFailed": true,
+        "sentChallengeReverted": true,
+        "phaseAfter": "Active",
+        "usable": true
+      },
+      "tampered": {
+        "canonical": false,
+        "counterexampleLane": 254,
+        "wouldSlash": true,
+        "sent": true,
+        "gas": 1995570,
+        "commitGas": 45864,
+        "phase": "Slashed",
+        "paid": 50000000000,
+        "paidOk": true
+      },
+      "otherPackage": null,
+      "trapdoor": {
+        "refused": "Code(uint256,uint256)"
+      },
+      "ok": true
+    },
+    "tapboy/decode": {
+      "package": "tapboy/decode",
+      "circuitId": 18395,
+      "segments": 1,
+      "certifiedStepGas": 145561,
+      "stakeGas": 272898,
+      "gasLimit": 6235,
+      "honest": {
+        "canonical": true,
+        "circuitPackage": "tapboy/decode",
+        "noFaultLanes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "commitmentMatchesContract": true,
+        "committedRevealsNoFault": [
+          "NoFault()",
+          "NoFault()"
+        ],
+        "challengeGasNeeded": 323950,
+        "gasSweepAllFailed": true,
+        "sentChallengeReverted": true,
+        "phaseAfter": "Active",
+        "usable": true
+      },
+      "tampered": {
+        "canonical": false,
+        "counterexampleLane": 8,
+        "wouldSlash": true,
+        "sent": true,
+        "gas": 243267,
+        "commitGas": 45864,
+        "phase": "Slashed",
+        "paid": 50000000000,
+        "paidOk": true
+      },
+      "otherPackage": null,
+      "trapdoor": {
+        "refused": "Code(uint256,uint256)"
+      },
+      "ok": true
+    },
+    "tapboy/mux8": {
+      "package": "tapboy/mux8",
+      "circuitId": 18387,
+      "segments": 1,
+      "certifiedStepGas": 79021,
+      "stakeGas": 268678,
+      "gasLimit": 6073,
+      "honest": {
+        "canonical": true,
+        "circuitPackage": "tapboy/mux8",
+        "noFaultLanes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "commitmentMatchesContract": true,
+        "committedRevealsNoFault": [
+          "NoFault()",
+          "NoFault()"
+        ],
+        "challengeGasNeeded": 255692,
+        "gasSweepAllFailed": true,
+        "sentChallengeReverted": true,
+        "phaseAfter": "Active",
+        "usable": true
+      },
+      "tampered": {
+        "canonical": false,
+        "counterexampleLane": 7,
+        "wouldSlash": true,
+        "sent": true,
+        "gas": 184286,
+        "commitGas": 45864,
+        "phase": "Slashed",
+        "paid": 50000000000,
+        "paidOk": true
+      },
+      "otherPackage": {
+        "package": "tapboy/adder8",
+        "auditCanonical": false
+      },
+      "trapdoor": {
+        "refused": "Code(uint256,uint256)"
+      },
+      "ok": true
+    },
+    "tapboy/outbuf": {
+      "package": "tapboy/outbuf",
+      "circuitId": 18393,
+      "segments": 1,
+      "certifiedStepGas": 66457,
+      "stakeGas": 260806,
+      "gasLimit": 5889,
+      "honest": {
+        "canonical": true,
+        "circuitPackage": "tapboy/outbuf",
+        "noFaultLanes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "commitmentMatchesContract": true,
+        "committedRevealsNoFault": [
+          "NoFault()",
+          "NoFault()"
+        ],
+        "challengeGasNeeded": 238084,
+        "gasSweepAllFailed": true,
+        "sentChallengeReverted": true,
+        "phaseAfter": "Active",
+        "usable": true
+      },
+      "tampered": {
+        "canonical": false,
+        "counterexampleLane": 253,
+        "wouldSlash": true,
+        "sent": true,
+        "gas": 166854,
+        "commitGas": 45864,
+        "phase": "Slashed",
+        "paid": 50000000000,
+        "paidOk": true
+      },
+      "otherPackage": null,
+      "trapdoor": {
+        "refused": "Code(uint256,uint256)"
+      },
+      "ok": true
+    },
+    "tapboy/pcu": {
+      "package": "tapboy/pcu",
+      "circuitId": 18392,
+      "segments": 1,
+      "certifiedStepGas": 290046,
+      "stakeGas": 287499,
+      "gasLimit": 6561,
+      "honest": {
+        "canonical": true,
+        "circuitPackage": "tapboy/pcu",
+        "noFaultLanes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "commitmentMatchesContract": true,
+        "committedRevealsNoFault": [
+          "NoFault()",
+          "NoFault()"
+        ],
+        "challengeGasNeeded": 495815,
+        "gasSweepAllFailed": true,
+        "sentChallengeReverted": true,
+        "phaseAfter": "Active",
+        "usable": true
+      },
+      "tampered": {
+        "canonical": false,
+        "counterexampleLane": 130,
+        "wouldSlash": true,
+        "sent": true,
+        "gas": 405268,
+        "commitGas": 45864,
+        "phase": "Slashed",
+        "paid": 50000000000,
+        "paidOk": true
+      },
+      "otherPackage": null,
+      "trapdoor": {
+        "refused": "Code(uint256,uint256)"
+      },
+      "ok": true
+    },
+    "tapboy/xor8": {
+      "package": "tapboy/xor8",
+      "circuitId": 18388,
+      "segments": 1,
+      "certifiedStepGas": 92593,
+      "stakeGas": 262773,
+      "gasLimit": 5922,
+      "honest": {
+        "canonical": true,
+        "circuitPackage": "tapboy/xor8",
+        "noFaultLanes": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "commitmentMatchesContract": true,
+        "committedRevealsNoFault": [
+          "NoFault()",
+          "NoFault()"
+        ],
+        "challengeGasNeeded": 265668,
+        "gasSweepAllFailed": true,
+        "sentChallengeReverted": true,
+        "phaseAfter": "Active",
+        "usable": true
+      },
+      "tampered": {
+        "canonical": false,
+        "counterexampleLane": 0,
+        "wouldSlash": true,
+        "sent": true,
+        "gas": 191948,
+        "commitGas": 45864,
+        "phase": "Slashed",
+        "paid": 50000000000,
+        "paidOk": true
+      },
+      "otherPackage": null,
+      "trapdoor": {
+        "refused": "Code(uint256,uint256)"
+      },
+      "ok": true
+    }
+  },
+  "forks": [
+    134695373,
+    134695548,
+    134695728
+  ],
+  "deployGas": 2414938,
+  "summary": {
+    "packages": 20,
+    "allOk": true,
+    "tamperedSlashed": 20,
+    "honestSlashed": 0,
+    "trapdoorsRefused": 20,
+    "maxChallengeGas": 11224584,
+    "maxChallengePackage": "rv32/core-a",
+    "maxStakeGas": 2400045,
+    "gasSweepsAllFailed": 20,
+    "otherPackageFlagged": 6,
+    "otherPackageTried": 6
+  },
+  "ok": true
+}

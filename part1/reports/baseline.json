@@ -1,0 +1,80 @@
+{
+  "fork": {
+    "block": 134694669,
+    "chainId": 56
+  },
+  "beats": 1000,
+  "statefulTx": 50,
+  "apps": {
+    "demo/meter1": {
+      "behaviourEqual": true,
+      "firstDiff": null,
+      "tapeout": {
+        "circuitId": 18387,
+        "deployGas": 1652982,
+        "transistorBurn": {
+          "NAND": 468,
+          "LATCH": 49
+        },
+        "feeWei": 200000000000000,
+        "netlistBytes": 3472,
+        "gateCount": 517,
+        "readBeatGas": 1271617,
+        "statefulBeatGas": 1260988,
+        "appDeployGas": 432439
+      },
+      "netOfTxBase": {
+        "note": "read-beat gas minus the 21,000 transaction base: what a contract calling it pays",
+        "circuit": 1250617,
+        "solidity": 3526,
+        "ratio": 354.7
+      },
+      "solidity": {
+        "deployGas": 274621,
+        "runtimeBytes": 1024,
+        "readBeatGas": 24526,
+        "statefulBeatGas": 29527
+      },
+      "sourceLines": {
+        "solidity": 37,
+        "circuitGenerator": 29,
+        "circuitGeneratorFile": "provenance/meter1_meter.py"
+      }
+    },
+    "demo/run16": {
+      "behaviourEqual": true,
+      "firstDiff": null,
+      "tapeout": {
+        "circuitId": 18388,
+        "deployGas": 3178991,
+        "transistorBurn": {
+          "NAND": 965,
+          "LATCH": 120
+        },
+        "feeWei": 200000000000000,
+        "netlistBytes": 7235,
+        "gateCount": 1085,
+        "readBeatGas": 2614128,
+        "statefulBeatGas": 2583688,
+        "appDeployGas": 432439
+      },
+      "netOfTxBase": {
+        "note": "read-beat gas minus the 21,000 transaction base: what a contract calling it pays",
+        "circuit": 2593128,
+        "solidity": 7924,
+        "ratio": 327.3
+      },
+      "solidity": {
+        "deployGas": 726713,
+        "runtimeBytes": 3116,
+        "readBeatGas": 28924,
+        "statefulBeatGas": 34835
+      },
+      "sourceLines": {
+        "solidity": 56,
+        "circuitGenerator": 88,
+        "circuitGeneratorFile": "provenance/run16_circuit.py"
+      }
+    }
+  }
+}

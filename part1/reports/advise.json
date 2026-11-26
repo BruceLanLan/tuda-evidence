@@ -1,0 +1,992 @@
+{
+  "note": "local anvil BSC fork only; no network transactions",
+  "forks": [
+    134695188,
+    134695251,
+    134695315
+  ],
+  "native": {
+    "rtl/meter1": {
+      "package": "rtl/meter1",
+      "beats": 40,
+      "instances": 1024,
+      "nativeContract": "Meter1Native",
+      "nativeAllInstancesEqualC": true,
+      "nativeBad": [],
+      "evm256MeasuredBeatEqualC": true,
+      "rows": [
+        {
+          "N": 1,
+          "native": {
+            "tx": 22599,
+            "exec": 1155,
+            "predictedTx": 22599,
+            "calldataBytes": 96,
+            "nonzeroBytes": 5,
+            "floorBound": false
+          },
+          "evm256": {
+            "tx": 39570,
+            "exec": 2691,
+            "calls": 1
+          },
+          "processorTx": 999397,
+          "perInstance": {
+            "native": 22599.0,
+            "evm256": 39570.0,
+            "processor": 999397
+          }
+        },
+        {
+          "N": 4,
+          "native": {
+            "tx": 23460,
+            "exec": 1920,
+            "predictedTx": 23460,
+            "calldataBytes": 96,
+            "nonzeroBytes": 13,
+            "floorBound": false
+          },
+          "evm256": {
+            "tx": 39900,
+            "exec": 2691,
+            "calls": 1
+          },
+          "processorTx": 3997588,
+          "perInstance": {
+            "native": 5865.0,
+            "evm256": 9975.0,
+            "processor": 999397
+          }
+        },
+        {
+          "N": 16,
+          "native": {
+            "tx": 29003,
+            "exec": 6575,
+            "predictedTx": 29003,
+            "calldataBytes": 192,
+            "nonzeroBytes": 55,
+            "floorBound": false
+          },
+          "evm256": {
+            "tx": 40650,
+            "exec": 2691,
+            "calls": 1
+          },
+          "processorTx": 15990352,
+          "perInstance": {
+            "native": 1812.7,
+            "evm256": 2540.6,
+            "processor": 999397
+          }
+        },
+        {
+          "N": 64,
+          "native": {
+            "tx": 51367,
+            "exec": 25319,
+            "predictedTx": 51367,
+            "calldataBytes": 608,
+            "nonzeroBytes": 218,
+            "floorBound": false
+          },
+          "evm256": {
+            "tx": 44490,
+            "exec": 2691,
+            "calls": 1
+          },
+          "processorTx": 63961408,
+          "perInstance": {
+            "native": 802.6,
+            "evm256": 695.2,
+            "processor": 999397
+          }
+        },
+        {
+          "N": 128,
+          "native": {
+            "tx": 81133,
+            "exec": 50273,
+            "predictedTx": 81133,
+            "calldataBytes": 1184,
+            "nonzeroBytes": 427,
+            "floorBound": false
+          },
+          "evm256": {
+            "tx": 49260,
+            "exec": 2691,
+            "calls": 1
+          },
+          "processorTx": 127922816,
+          "perInstance": {
+            "native": 633.9,
+            "evm256": 384.8,
+            "processor": 999397
+          }
+        },
+        {
+          "N": 256,
+          "native": {
+            "tx": 141135,
+            "exec": 100543,
+            "predictedTx": 141135,
+            "calldataBytes": 2336,
+            "nonzeroBytes": 854,
+            "floorBound": false
+          },
+          "evm256": {
+            "tx": 59580,
+            "exec": 2691,
+            "calls": 1
+          },
+          "processorTx": 255845632,
+          "perInstance": {
+            "native": 551.3,
+            "evm256": 232.7,
+            "processor": 999397
+          }
+        },
+        {
+          "N": 512,
+          "native": {
+            "tx": 261167,
+            "exec": 201075,
+            "predictedTx": 261167,
+            "calldataBytes": 4640,
+            "nonzeroBytes": 1711,
+            "floorBound": false
+          },
+          "evm256": {
+            "tx": 118890,
+            "exec": 5382,
+            "calls": 2
+          },
+          "processorTx": 511691264,
+          "perInstance": {
+            "native": 510.1,
+            "evm256": 232.2,
+            "processor": 999397
+          }
+        },
+        {
+          "N": 1024,
+          "native": {
+            "tx": 500859,
+            "exec": 401707,
+            "predictedTx": 500859,
+            "calldataBytes": 9248,
+            "nonzeroBytes": 3430,
+            "floorBound": false
+          },
+          "evm256": {
+            "tx": 237870,
+            "exec": 10764,
+            "calls": 4
+          },
+          "processorTx": 1023382528,
+          "perInstance": {
+            "native": 489.1,
+            "evm256": 232.3,
+            "processor": 999397
+          }
+        }
+      ],
+      "breakEven": 64,
+      "processorStepTx": 999397
+    },
+    "rtl/run16": {
+      "package": "rtl/run16",
+      "beats": 40,
+      "instances": 1024,
+      "nativeContract": "Run16Native",
+      "nativeAllInstancesEqualC": true,
+      "nativeBad": [],
+      "evm256MeasuredBeatEqualC": true,
+      "rows": [
+        {
+          "N": 1,
+          "native": {
+            "tx": 23445,
+            "exec": 1893,
+            "predictedTx": 23445,
+            "calldataBytes": 96,
+            "nonzeroBytes": 14,
+            "floorBound": false
+          },
+          "evm256": {
+            "tx": 63250,
+            "exec": 7333,
+            "calls": 1
+          },
+          "processorTx": 2161507,
+          "perInstance": {
+            "native": 23445.0,
+            "evm256": 63250.0,
+            "processor": 2161507
+          }
+        },
+        {
+          "N": 4,
+          "native": {
+            "tx": 28531,
+            "exec": 6347,
+            "predictedTx": 28531,
+            "calldataBytes": 128,
+            "nonzeroBytes": 56,
+            "floorBound": false
+          },
+          "evm256": {
+            "tx": 64510,
+            "exec": 7333,
+            "calls": 1
+          },
+          "processorTx": 8646028,
+          "perInstance": {
+            "native": 7132.8,
+            "evm256": 16127.5,
+            "processor": 2161507
+          }
+        },
+        {
+          "N": 16,
+          "native": {
+            "tx": 49731,
+            "exec": 24799,
+            "predictedTx": 49731,
+            "calldataBytes": 320,
+            "nonzeroBytes": 221,
+            "floorBound": false
+          },
+          "evm256": {
+            "tx": 67330,
+            "exec": 7333,
+            "calls": 1
+          },
+          "processorTx": 34584112,
+          "perInstance": {
+            "native": 3108.2,
+            "evm256": 4208.1,
+            "processor": 2161507
+          }
+        },
+        {
+          "N": 64,
+          "native": {
+            "tx": 134681,
+            "exec": 98521,
+            "predictedTx": 134681,
+            "calldataBytes": 1120,
+            "nonzeroBytes": 890,
+            "floorBound": false
+          },
+          "evm256": {
+            "tx": 83410,
+            "exec": 7333,
+            "calls": 1
+          },
+          "processorTx": 138336448,
+          "perInstance": {
+            "native": 2104.4,
+            "evm256": 1303.3,
+            "processor": 2161507
+          }
+        },
+        {
+          "N": 128,
+          "native": {
+            "tx": 248077,
+            "exec": 196957,
+            "predictedTx": 248077,
+            "calldataBytes": 2208,
+            "nonzeroBytes": 1774,
+            "floorBound": false
+          },
+          "evm256": {
+            "tx": 104560,
+            "exec": 7333,
+            "calls": 1
+          },
+          "processorTx": 276672896,
+          "perInstance": {
+            "native": 1938.1,
+            "evm256": 816.9,
+            "processor": 2161507
+          }
+        },
+        {
+          "N": 256,
+          "native": {
+            "tx": 474878,
+            "exec": 393742,
+            "predictedTx": 474878,
+            "calldataBytes": 4384,
+            "nonzeroBytes": 3550,
+            "floorBound": false
+          },
+          "evm256": {
+            "tx": 147280,
+            "exec": 7333,
+            "calls": 1
+          },
+          "processorTx": 553345792,
+          "perInstance": {
+            "native": 1855.0,
+            "evm256": 575.3,
+            "processor": 2161507
+          }
+        },
+        {
+          "N": 512,
+          "native": {
+            "tx": 928769,
+            "exec": 787553,
+            "predictedTx": 928769,
+            "calldataBytes": 8736,
+            "nonzeroBytes": 7106,
+            "floorBound": false
+          },
+          "evm256": {
+            "tx": 294770,
+            "exec": 14666,
+            "calls": 2
+          },
+          "processorTx": 1106691584,
+          "perInstance": {
+            "native": 1814.0,
+            "evm256": 575.7,
+            "processor": 2161507
+          }
+        },
+        {
+          "N": 1024,
+          "native": {
+            "tx": 1835735,
+            "exec": 1574755,
+            "predictedTx": 1835735,
+            "calldataBytes": 17440,
+            "nonzeroBytes": 14185,
+            "floorBound": false
+          },
+          "evm256": {
+            "tx": 589030,
+            "exec": 29332,
+            "calls": 4
+          },
+          "processorTx": 2213383168,
+          "perInstance": {
+            "native": 1792.7,
+            "evm256": 575.2,
+            "processor": 2161507
+          }
+        }
+      ],
+      "breakEven": 64,
+      "processorStepTx": 2161507
+    }
+  },
+  "evm256States": {
+    "demo/meter1": {
+      "package": "demo/meter1",
+      "gates": 468,
+      "nIn": 8,
+      "nState": 49,
+      "zeroState": {
+        "tx": 46890,
+        "exec": 2942,
+        "predictedTx": 46890,
+        "calldataBytes": 1824,
+        "nonzeroBytes": 255,
+        "floorBound": true
+      },
+      "realState": {
+        "tx": 59490,
+        "exec": 2942,
+        "predictedTx": 59490,
+        "calldataBytes": 1824,
+        "nonzeroBytes": 675,
+        "floorBound": true
+      },
+      "randomWords": {
+        "tx": 93690,
+        "exec": 2942,
+        "predictedTx": 93690,
+        "calldataBytes": 1824,
+        "nonzeroBytes": 1815,
+        "floorBound": true
+      }
+    },
+    "demo/run16": {
+      "package": "demo/run16",
+      "gates": 965,
+      "nIn": 8,
+      "nState": 120,
+      "zeroState": {
+        "tx": 69580,
+        "exec": 7824,
+        "predictedTx": 69580,
+        "calldataBytes": 4096,
+        "nonzeroBytes": 254,
+        "floorBound": true
+      },
+      "realState": {
+        "tx": 137080,
+        "exec": 7824,
+        "predictedTx": 137080,
+        "calldataBytes": 4096,
+        "nonzeroBytes": 2504,
+        "floorBound": true
+      },
+      "randomWords": {
+        "tx": 184450,
+        "exec": 7824,
+        "predictedTx": 184450,
+        "calldataBytes": 4096,
+        "nonzeroBytes": 4083,
+        "floorBound": true
+      }
+    },
+    "rtl/meter1": {
+      "package": "rtl/meter1",
+      "gates": 352,
+      "nIn": 8,
+      "nState": 49,
+      "zeroState": {
+        "tx": 46920,
+        "exec": 2691,
+        "predictedTx": 46920,
+        "calldataBytes": 1824,
+        "nonzeroBytes": 256,
+        "floorBound": true
+      },
+      "realState": {
+        "tx": 59550,
+        "exec": 2691,
+        "predictedTx": 59550,
+        "calldataBytes": 1824,
+        "nonzeroBytes": 677,
+        "floorBound": true
+      },
+      "randomWords": {
+        "tx": 93720,
+        "exec": 2691,
+        "predictedTx": 93720,
+        "calldataBytes": 1824,
+        "nonzeroBytes": 1816,
+        "floorBound": true
+      }
+    },
+    "rtl/run16": {
+      "package": "rtl/run16",
+      "gates": 775,
+      "nIn": 8,
+      "nState": 120,
+      "zeroState": {
+        "tx": 69580,
+        "exec": 7333,
+        "predictedTx": 69580,
+        "calldataBytes": 4096,
+        "nonzeroBytes": 254,
+        "floorBound": true
+      },
+      "realState": {
+        "tx": 137110,
+        "exec": 7333,
+        "predictedTx": 137110,
+        "calldataBytes": 4096,
+        "nonzeroBytes": 2505,
+        "floorBound": true
+      },
+      "randomWords": {
+        "tx": 184450,
+        "exec": 7333,
+        "predictedTx": 184450,
+        "calldataBytes": 4096,
+        "nonzeroBytes": 4083,
+        "floorBound": true
+      }
+    },
+    "rv32/core-a": {
+      "package": "rv32/core-a",
+      "gates": 4788,
+      "nIn": 128,
+      "nState": 0,
+      "zeroState": {
+        "tx": 184270,
+        "exec": 51408,
+        "predictedTx": 184270,
+        "calldataBytes": 4096,
+        "nonzeroBytes": 4077,
+        "floorBound": true
+      },
+      "realState": {
+        "tx": 184270,
+        "exec": 51408,
+        "predictedTx": 184270,
+        "calldataBytes": 4096,
+        "nonzeroBytes": 4077,
+        "floorBound": true
+      },
+      "randomWords": {
+        "tx": 184450,
+        "exec": 51408,
+        "predictedTx": 184450,
+        "calldataBytes": 4096,
+        "nonzeroBytes": 4083,
+        "floorBound": true
+      }
+    },
+    "rv32/core-b": {
+      "package": "rv32/core-b",
+      "gates": 475,
+      "nIn": 103,
+      "nState": 0,
+      "zeroState": {
+        "tx": 152390,
+        "exec": 4500,
+        "predictedTx": 152390,
+        "calldataBytes": 3296,
+        "nonzeroBytes": 3281,
+        "floorBound": true
+      },
+      "realState": {
+        "tx": 152390,
+        "exec": 4500,
+        "predictedTx": 152390,
+        "calldataBytes": 3296,
+        "nonzeroBytes": 3281,
+        "floorBound": true
+      },
+      "randomWords": {
+        "tx": 152450,
+        "exec": 4500,
+        "predictedTx": 152450,
+        "calldataBytes": 3296,
+        "nonzeroBytes": 3283,
+        "floorBound": true
+      }
+    },
+    "tap02/nand": {
+      "package": "tap02/nand",
+      "gates": 1,
+      "nIn": 2,
+      "nState": 0,
+      "zeroState": {
+        "tx": 23560,
+        "exec": 30,
+        "predictedTx": 23560,
+        "calldataBytes": 64,
+        "nonzeroBytes": 64,
+        "floorBound": true
+      },
+      "realState": {
+        "tx": 23560,
+        "exec": 30,
+        "predictedTx": 23560,
+        "calldataBytes": 64,
+        "nonzeroBytes": 64,
+        "floorBound": true
+      },
+      "randomWords": {
+        "tx": 23530,
+        "exec": 30,
+        "predictedTx": 23530,
+        "calldataBytes": 64,
+        "nonzeroBytes": 63,
+        "floorBound": true
+      }
+    },
+    "tap02/popcount8-3151": {
+      "package": "tap02/popcount8-3151",
+      "gates": 55,
+      "nIn": 8,
+      "nState": 0,
+      "zeroState": {
+        "tx": 31210,
+        "exec": 322,
+        "predictedTx": 31210,
+        "calldataBytes": 256,
+        "nonzeroBytes": 255,
+        "floorBound": true
+      },
+      "realState": {
+        "tx": 31210,
+        "exec": 322,
+        "predictedTx": 31210,
+        "calldataBytes": 256,
+        "nonzeroBytes": 255,
+        "floorBound": true
+      },
+      "randomWords": {
+        "tx": 31210,
+        "exec": 322,
+        "predictedTx": 31210,
+        "calldataBytes": 256,
+        "nonzeroBytes": 255,
+        "floorBound": true
+      }
+    },
+    "tap02/ref-with-state": {
+      "package": "tap02/ref-with-state",
+      "gates": 5,
+      "nIn": 1,
+      "nState": 2,
+      "zeroState": {
+        "tx": 22920,
+        "exec": 63,
+        "predictedTx": 22920,
+        "calldataBytes": 96,
+        "nonzeroBytes": 32,
+        "floorBound": true
+      },
+      "realState": {
+        "tx": 24780,
+        "exec": 63,
+        "predictedTx": 24780,
+        "calldataBytes": 96,
+        "nonzeroBytes": 94,
+        "floorBound": true
+      },
+      "randomWords": {
+        "tx": 24840,
+        "exec": 63,
+        "predictedTx": 24840,
+        "calldataBytes": 96,
+        "nonzeroBytes": 96,
+        "floorBound": true
+      }
+    },
+    "tap02/toggle": {
+      "package": "tap02/toggle",
+      "gates": 4,
+      "nIn": 1,
+      "nState": 1,
+      "zeroState": {
+        "tx": 22570,
+        "exec": 39,
+        "predictedTx": 22570,
+        "calldataBytes": 64,
+        "nonzeroBytes": 31,
+        "floorBound": true
+      },
+      "realState": {
+        "tx": 23530,
+        "exec": 39,
+        "predictedTx": 23530,
+        "calldataBytes": 64,
+        "nonzeroBytes": 63,
+        "floorBound": true
+      },
+      "randomWords": {
+        "tx": 23560,
+        "exec": 39,
+        "predictedTx": 23560,
+        "calldataBytes": 64,
+        "nonzeroBytes": 64,
+        "floorBound": true
+      }
+    },
+    "tapboy/adder8": {
+      "package": "tapboy/adder8",
+      "gates": 71,
+      "nIn": 17,
+      "nState": 0,
+      "zeroState": {
+        "tx": 42670,
+        "exec": 458,
+        "predictedTx": 42670,
+        "calldataBytes": 544,
+        "nonzeroBytes": 541,
+        "floorBound": true
+      },
+      "realState": {
+        "tx": 42670,
+        "exec": 458,
+        "predictedTx": 42670,
+        "calldataBytes": 544,
+        "nonzeroBytes": 541,
+        "floorBound": true
+      },
+      "randomWords": {
+        "tx": 42700,
+        "exec": 458,
+        "predictedTx": 42700,
+        "calldataBytes": 544,
+        "nonzeroBytes": 542,
+        "floorBound": true
+      }
+    },
+    "tapboy/alu": {
+      "package": "tapboy/alu",
+      "gates": 409,
+      "nIn": 41,
+      "nState": 0,
+      "zeroState": {
+        "tx": 73330,
+        "exec": 2606,
+        "predictedTx": 73330,
+        "calldataBytes": 1312,
+        "nonzeroBytes": 1307,
+        "floorBound": true
+      },
+      "realState": {
+        "tx": 73330,
+        "exec": 2606,
+        "predictedTx": 73330,
+        "calldataBytes": 1312,
+        "nonzeroBytes": 1307,
+        "floorBound": true
+      },
+      "randomWords": {
+        "tx": 73330,
+        "exec": 2606,
+        "predictedTx": 73330,
+        "calldataBytes": 1312,
+        "nonzeroBytes": 1307,
+        "floorBound": true
+      }
+    },
+    "tapboy/alusel": {
+      "package": "tapboy/alusel",
+      "gates": 306,
+      "nIn": 49,
+      "nState": 0,
+      "zeroState": {
+        "tx": 83570,
+        "exec": 2159,
+        "predictedTx": 83570,
+        "calldataBytes": 1568,
+        "nonzeroBytes": 1563,
+        "floorBound": true
+      },
+      "realState": {
+        "tx": 83570,
+        "exec": 2159,
+        "predictedTx": 83570,
+        "calldataBytes": 1568,
+        "nonzeroBytes": 1563,
+        "floorBound": true
+      },
+      "randomWords": {
+        "tx": 83510,
+        "exec": 2159,
+        "predictedTx": 83510,
+        "calldataBytes": 1568,
+        "nonzeroBytes": 1561,
+        "floorBound": true
+      }
+    },
+    "tapboy/core-a": {
+      "package": "tapboy/core-a",
+      "gates": 197,
+      "nIn": 22,
+      "nState": 0,
+      "zeroState": {
+        "tx": 49010,
+        "exec": 1068,
+        "predictedTx": 49010,
+        "calldataBytes": 704,
+        "nonzeroBytes": 699,
+        "floorBound": true
+      },
+      "realState": {
+        "tx": 49010,
+        "exec": 1068,
+        "predictedTx": 49010,
+        "calldataBytes": 704,
+        "nonzeroBytes": 699,
+        "floorBound": true
+      },
+      "randomWords": {
+        "tx": 49130,
+        "exec": 1068,
+        "predictedTx": 49130,
+        "calldataBytes": 704,
+        "nonzeroBytes": 703,
+        "floorBound": true
+      }
+    },
+    "tapboy/core-b": {
+      "package": "tapboy/core-b",
+      "gates": 641,
+      "nIn": 65,
+      "nState": 0,
+      "zeroState": {
+        "tx": 103900,
+        "exec": 3732,
+        "predictedTx": 103900,
+        "calldataBytes": 2080,
+        "nonzeroBytes": 2070,
+        "floorBound": true
+      },
+      "realState": {
+        "tx": 103900,
+        "exec": 3732,
+        "predictedTx": 103900,
+        "calldataBytes": 2080,
+        "nonzeroBytes": 2070,
+        "floorBound": true
+      },
+      "randomWords": {
+        "tx": 104080,
+        "exec": 3732,
+        "predictedTx": 104080,
+        "calldataBytes": 2080,
+        "nonzeroBytes": 2076,
+        "floorBound": true
+      }
+    },
+    "tapboy/decode": {
+      "package": "tapboy/decode",
+      "gates": 55,
+      "nIn": 5,
+      "nState": 0,
+      "zeroState": {
+        "tx": 27370,
+        "exec": 440,
+        "predictedTx": 27370,
+        "calldataBytes": 160,
+        "nonzeroBytes": 159,
+        "floorBound": true
+      },
+      "realState": {
+        "tx": 27370,
+        "exec": 440,
+        "predictedTx": 27370,
+        "calldataBytes": 160,
+        "nonzeroBytes": 159,
+        "floorBound": true
+      },
+      "randomWords": {
+        "tx": 27370,
+        "exec": 440,
+        "predictedTx": 27370,
+        "calldataBytes": 160,
+        "nonzeroBytes": 159,
+        "floorBound": true
+      }
+    },
+    "tapboy/mux8": {
+      "package": "tapboy/mux8",
+      "gates": 25,
+      "nIn": 17,
+      "nState": 0,
+      "zeroState": {
+        "tx": 42700,
+        "exec": 332,
+        "predictedTx": 42700,
+        "calldataBytes": 544,
+        "nonzeroBytes": 542,
+        "floorBound": true
+      },
+      "realState": {
+        "tx": 42700,
+        "exec": 332,
+        "predictedTx": 42700,
+        "calldataBytes": 544,
+        "nonzeroBytes": 542,
+        "floorBound": true
+      },
+      "randomWords": {
+        "tx": 42700,
+        "exec": 332,
+        "predictedTx": 42700,
+        "calldataBytes": 544,
+        "nonzeroBytes": 542,
+        "floorBound": true
+      }
+    },
+    "tapboy/outbuf": {
+      "package": "tapboy/outbuf",
+      "gates": 20,
+      "nIn": 10,
+      "nState": 0,
+      "zeroState": {
+        "tx": 33770,
+        "exec": 153,
+        "predictedTx": 33770,
+        "calldataBytes": 320,
+        "nonzeroBytes": 319,
+        "floorBound": true
+      },
+      "realState": {
+        "tx": 33770,
+        "exec": 153,
+        "predictedTx": 33770,
+        "calldataBytes": 320,
+        "nonzeroBytes": 319,
+        "floorBound": true
+      },
+      "randomWords": {
+        "tx": 33710,
+        "exec": 153,
+        "predictedTx": 33710,
+        "calldataBytes": 320,
+        "nonzeroBytes": 317,
+        "floorBound": true
+      }
+    },
+    "tapboy/pcu": {
+      "package": "tapboy/pcu",
+      "gates": 117,
+      "nIn": 29,
+      "nState": 0,
+      "zeroState": {
+        "tx": 58060,
+        "exec": 769,
+        "predictedTx": 58060,
+        "calldataBytes": 928,
+        "nonzeroBytes": 926,
+        "floorBound": true
+      },
+      "realState": {
+        "tx": 58060,
+        "exec": 769,
+        "predictedTx": 58060,
+        "calldataBytes": 928,
+        "nonzeroBytes": 926,
+        "floorBound": true
+      },
+      "randomWords": {
+        "tx": 57940,
+        "exec": 769,
+        "predictedTx": 57940,
+        "calldataBytes": 928,
+        "nonzeroBytes": 922,
+        "floorBound": true
+      }
+    },
+    "tapboy/xor8": {
+      "package": "tapboy/xor8",
+      "gates": 32,
+      "nIn": 9,
+      "nState": 0,
+      "zeroState": {
+        "tx": 32430,
+        "exec": 195,
+        "predictedTx": 32430,
+        "calldataBytes": 288,
+        "nonzeroBytes": 285,
+        "floorBound": true
+      },
+      "realState": {
+        "tx": 32430,
+        "exec": 195,
+        "predictedTx": 32430,
+        "calldataBytes": 288,
+        "nonzeroBytes": 285,
+        "floorBound": true
+      },
+      "randomWords": {
+        "tx": 32520,
+        "exec": 195,
+        "predictedTx": 32520,
+        "calldataBytes": 288,
+        "nonzeroBytes": 288,
+        "floorBound": true
+      }
+    }
+  },
+  "txFormulaMaxErrPct": 0.0,
+  "ok": true
+}

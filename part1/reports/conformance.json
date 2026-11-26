@@ -1,0 +1,1219 @@
+{
+  "meta": {
+    "beats": 1000,
+    "legs": [
+      "ref",
+      "js",
+      "c",
+      "chain",
+      "model"
+    ],
+    "time": "2026-11-20T20:22:54+0800",
+    "fork": {
+      "upstream": "bsc-rpc.publicnode.com",
+      "block": 134694505,
+      "chainId": 56
+    },
+    "processor": "0xb1024b89886B9a34Aa4ff5F31C411D708b20a14C"
+  },
+  "ok": true,
+  "results": [
+    {
+      "package": "demo/meter1",
+      "id": "0xcea1d43d0dbb89c91c251cd1e7ec0e197205ed8bb2328379ba9585d01707d73d",
+      "beats": 1520,
+      "flat": {
+        "NAND": 468,
+        "LATCH": 49,
+        "bytes": 3488,
+        "outputBuffer": 0
+      },
+      "chain": {
+        "circuitId": 18387,
+        "nIn": 8,
+        "nOut": 49,
+        "nState": 49,
+        "gateCount": 517,
+        "deployed": {
+          "demo/meter1": {
+            "id": 18387,
+            "gasUsed": 1652982,
+            "burn": {
+              "NAND": 468,
+              "LATCH": 49
+            },
+            "bytes": 3472
+          }
+        },
+        "stepGas": 1264913
+      },
+      "layoutCheck": {
+        "gateCount": true,
+        "nState": true
+      },
+      "canonical": "chain",
+      "legs": {
+        "chain": {
+          "sha256": "0xaa7b2132f6d2c24bdf0f1ccc4b69cc6d691672560c1a8d84bb54a05904c7c3ba",
+          "firstDiff": null
+        },
+        "ref": {
+          "sha256": "0xaa7b2132f6d2c24bdf0f1ccc4b69cc6d691672560c1a8d84bb54a05904c7c3ba",
+          "firstDiff": null
+        },
+        "js": {
+          "sha256": "0xaa7b2132f6d2c24bdf0f1ccc4b69cc6d691672560c1a8d84bb54a05904c7c3ba",
+          "firstDiff": null
+        },
+        "c": {
+          "sha256": "0xaa7b2132f6d2c24bdf0f1ccc4b69cc6d691672560c1a8d84bb54a05904c7c3ba",
+          "firstDiff": null
+        },
+        "c-tampered": {
+          "sha256": "0x81ff59a32fed0f499ec3904a9386dff69d4e9712f2b8429780f808b066304457",
+          "firstDiff": 0
+        }
+      },
+      "ok": true,
+      "seconds": 8.6
+    },
+    {
+      "package": "demo/run16",
+      "id": "0xa22a7362e4d817e0304f6a38b6cc78f24f4a14f19bf2e0916e7f1f2c5da68edb",
+      "beats": 4111,
+      "flat": {
+        "NAND": 965,
+        "LATCH": 120,
+        "bytes": 7251,
+        "outputBuffer": 0
+      },
+      "chain": {
+        "circuitId": 18388,
+        "nIn": 8,
+        "nOut": 68,
+        "nState": 120,
+        "gateCount": 1085,
+        "deployed": {
+          "demo/run16": {
+            "id": 18388,
+            "gasUsed": 3178991,
+            "burn": {
+              "NAND": 965,
+              "LATCH": 120
+            },
+            "bytes": 7235
+          }
+        },
+        "stepGas": 2596685
+      },
+      "layoutCheck": {
+        "gateCount": true,
+        "nState": true
+      },
+      "canonical": "chain",
+      "legs": {
+        "chain": {
+          "sha256": "0xf0dfd43c9c947dc2ba938eb89430ee07795ad6d9b8871c3c5de2673b3522062c",
+          "firstDiff": null
+        },
+        "ref": {
+          "sha256": "0xf0dfd43c9c947dc2ba938eb89430ee07795ad6d9b8871c3c5de2673b3522062c",
+          "firstDiff": null
+        },
+        "js": {
+          "sha256": "0xf0dfd43c9c947dc2ba938eb89430ee07795ad6d9b8871c3c5de2673b3522062c",
+          "firstDiff": null
+        },
+        "c": {
+          "sha256": "0xf0dfd43c9c947dc2ba938eb89430ee07795ad6d9b8871c3c5de2673b3522062c",
+          "firstDiff": null
+        },
+        "c-tampered": {
+          "sha256": "0xf42cb9e2d992bbcbf5e4c3ae577834f63ca736f354ec13b14052716404f36dec",
+          "firstDiff": 0
+        }
+      },
+      "ok": true,
+      "seconds": 11.6
+    },
+    {
+      "package": "rtl/meter1",
+      "id": "0x562cf2383348948d393c62e0e5233f0d99f68bdd7b33b41b3c099e9044d515f4",
+      "beats": 1520,
+      "flat": {
+        "NAND": 352,
+        "LATCH": 49,
+        "bytes": 2676,
+        "outputBuffer": 0
+      },
+      "chain": {
+        "circuitId": 18389,
+        "nIn": 8,
+        "nOut": 49,
+        "nState": 49,
+        "gateCount": 401,
+        "deployed": {
+          "rtl/meter1": {
+            "id": 18389,
+            "gasUsed": 1304524,
+            "burn": {
+              "NAND": 352,
+              "LATCH": 49
+            },
+            "bytes": 2660
+          }
+        },
+        "stepGas": 999397
+      },
+      "layoutCheck": {
+        "gateCount": true,
+        "nState": true
+      },
+      "canonical": "chain",
+      "legs": {
+        "chain": {
+          "sha256": "0xaa7b2132f6d2c24bdf0f1ccc4b69cc6d691672560c1a8d84bb54a05904c7c3ba",
+          "firstDiff": null
+        },
+        "ref": {
+          "sha256": "0xaa7b2132f6d2c24bdf0f1ccc4b69cc6d691672560c1a8d84bb54a05904c7c3ba",
+          "firstDiff": null
+        },
+        "js": {
+          "sha256": "0xaa7b2132f6d2c24bdf0f1ccc4b69cc6d691672560c1a8d84bb54a05904c7c3ba",
+          "firstDiff": null
+        },
+        "c": {
+          "sha256": "0xaa7b2132f6d2c24bdf0f1ccc4b69cc6d691672560c1a8d84bb54a05904c7c3ba",
+          "firstDiff": null
+        },
+        "c-tampered": {
+          "sha256": "0xbff79044334a71e04a6f9e9609618917e15a6544c708a9ea6db5593b2c6523ec",
+          "firstDiff": 0
+        },
+        "model": {
+          "firstDiff": null,
+          "mismatch": null,
+          "checkedOutputs": 6080,
+          "unspecifiedOutputs": 0
+        }
+      },
+      "ok": true,
+      "seconds": 3.8
+    },
+    {
+      "package": "rtl/run16",
+      "id": "0x6c5c8afe5ad17c54df4542ae1e00569f6cbeec09c04c72638fbf70c1907b53fb",
+      "beats": 4111,
+      "flat": {
+        "NAND": 775,
+        "LATCH": 120,
+        "bytes": 5921,
+        "outputBuffer": 0
+      },
+      "chain": {
+        "circuitId": 18390,
+        "nIn": 8,
+        "nOut": 68,
+        "nState": 120,
+        "gateCount": 895,
+        "deployed": {
+          "rtl/run16": {
+            "id": 18390,
+            "gasUsed": 2637383,
+            "burn": {
+              "NAND": 775,
+              "LATCH": 120
+            },
+            "bytes": 5905
+          }
+        },
+        "stepGas": 2161507
+      },
+      "layoutCheck": {
+        "gateCount": true,
+        "nState": true
+      },
+      "canonical": "chain",
+      "legs": {
+        "chain": {
+          "sha256": "0xa5ea1c2c615e735a6e55568e651864435197cec355c29cc10947e8219540aef6",
+          "firstDiff": null
+        },
+        "ref": {
+          "sha256": "0xa5ea1c2c615e735a6e55568e651864435197cec355c29cc10947e8219540aef6",
+          "firstDiff": null
+        },
+        "js": {
+          "sha256": "0xa5ea1c2c615e735a6e55568e651864435197cec355c29cc10947e8219540aef6",
+          "firstDiff": null
+        },
+        "c": {
+          "sha256": "0xa5ea1c2c615e735a6e55568e651864435197cec355c29cc10947e8219540aef6",
+          "firstDiff": null
+        },
+        "c-tampered": {
+          "sha256": "0xa74885fbc134bafaa9d11592bec46ba80095b9f551e03a729608c490e1fbae44",
+          "firstDiff": 0
+        },
+        "model": {
+          "firstDiff": null,
+          "mismatch": null,
+          "checkedOutputs": 20555,
+          "unspecifiedOutputs": 0
+        }
+      },
+      "ok": true,
+      "seconds": 10.5
+    },
+    {
+      "package": "rv32/core-a",
+      "id": "0x3b5be412ee634380cb6dbec1069a96038ecc6f1b085aeee718c05c7c2dbf377b",
+      "beats": 1000,
+      "flat": {
+        "NAND": 4788,
+        "LATCH": 0,
+        "bytes": 33532,
+        "outputBuffer": 0
+      },
+      "chain": {
+        "circuitId": 18391,
+        "nIn": 128,
+        "nOut": 134,
+        "nState": 0,
+        "gateCount": 4788,
+        "deployed": {
+          "rv32/core-a": {
+            "id": 18391,
+            "gasUsed": 13953004,
+            "burn": {
+              "NAND": 4788,
+              "LATCH": 0
+            },
+            "bytes": 33516
+          }
+        },
+        "stepGas": 11149075
+      },
+      "layoutCheck": {
+        "gateCount": true,
+        "nState": true
+      },
+      "canonical": "chain",
+      "legs": {
+        "chain": {
+          "sha256": "0x8603765f1f8e89ffdccd839afab4762dcb91c9b8dedd8472c128bf7ba7e4d7a1",
+          "firstDiff": null
+        },
+        "ref": {
+          "sha256": "0x8603765f1f8e89ffdccd839afab4762dcb91c9b8dedd8472c128bf7ba7e4d7a1",
+          "firstDiff": null
+        },
+        "js": {
+          "sha256": "0x8603765f1f8e89ffdccd839afab4762dcb91c9b8dedd8472c128bf7ba7e4d7a1",
+          "firstDiff": null
+        },
+        "c": {
+          "sha256": "0x8603765f1f8e89ffdccd839afab4762dcb91c9b8dedd8472c128bf7ba7e4d7a1",
+          "firstDiff": null
+        },
+        "c-tampered": {
+          "sha256": "0xe20d88c8e9f29b2209e6a359062e94199c4c4dec79bebd27c9d54e2a9bc937de",
+          "firstDiff": 0
+        },
+        "model": {
+          "firstDiff": null,
+          "mismatch": null,
+          "checkedOutputs": 5740,
+          "unspecifiedOutputs": 2260
+        }
+      },
+      "ok": true,
+      "seconds": 4.7
+    },
+    {
+      "package": "rv32/core-b",
+      "id": "0xcd7adf66e7720df21d24d0013b5c2f5e587ef8b9e23653623d4505fa87adc43a",
+      "beats": 1000,
+      "flat": {
+        "NAND": 475,
+        "LATCH": 0,
+        "bytes": 3341,
+        "outputBuffer": 0
+      },
+      "chain": {
+        "circuitId": 18392,
+        "nIn": 103,
+        "nOut": 64,
+        "nState": 0,
+        "gateCount": 475,
+        "deployed": {
+          "rv32/core-b": {
+            "id": 18392,
+            "gasUsed": 1556045,
+            "burn": {
+              "NAND": 475,
+              "LATCH": 0
+            },
+            "bytes": 3325
+          }
+        },
+        "stepGas": 1182324
+      },
+      "layoutCheck": {
+        "gateCount": true,
+        "nState": true
+      },
+      "canonical": "chain",
+      "legs": {
+        "chain": {
+          "sha256": "0x1b735f04e71d4def0744fb1d9a118bac84ab174dd565d2d46f3ee410a428a4ce",
+          "firstDiff": null
+        },
+        "ref": {
+          "sha256": "0x1b735f04e71d4def0744fb1d9a118bac84ab174dd565d2d46f3ee410a428a4ce",
+          "firstDiff": null
+        },
+        "js": {
+          "sha256": "0x1b735f04e71d4def0744fb1d9a118bac84ab174dd565d2d46f3ee410a428a4ce",
+          "firstDiff": null
+        },
+        "c": {
+          "sha256": "0x1b735f04e71d4def0744fb1d9a118bac84ab174dd565d2d46f3ee410a428a4ce",
+          "firstDiff": null
+        },
+        "c-tampered": {
+          "sha256": "0x7e27b347d0fcec21e1fa484a9e8721056037c09799ad2dda30562b81bb6fc88f",
+          "firstDiff": 1
+        },
+        "model": {
+          "firstDiff": null,
+          "mismatch": null,
+          "checkedOutputs": 1231,
+          "unspecifiedOutputs": 769
+        }
+      },
+      "ok": true,
+      "seconds": 2.0
+    },
+    {
+      "package": "tap02/nand",
+      "id": "0x1512eb4f4d8f99c377db27228dc77417c04ece08c161870e217c5cd7abb0f752",
+      "beats": 1000,
+      "flat": {
+        "NAND": 1,
+        "LATCH": 0,
+        "bytes": 23,
+        "outputBuffer": 0
+      },
+      "chain": {
+        "circuitId": 18393,
+        "nIn": 2,
+        "nOut": 1,
+        "nState": 0,
+        "gateCount": 1,
+        "deployed": {
+          "tap02/nand": {
+            "id": 18393,
+            "gasUsed": 209615,
+            "burn": {
+              "NAND": 1,
+              "LATCH": 0
+            },
+            "bytes": 7
+          }
+        },
+        "stepGas": 48523
+      },
+      "layoutCheck": {
+        "gateCount": true,
+        "nState": true
+      },
+      "canonical": "chain",
+      "legs": {
+        "chain": {
+          "sha256": "0x867daddfe6f633da9846e61d08a902ad45b3c022932b9973bc212185ab51f684",
+          "firstDiff": null
+        },
+        "ref": {
+          "sha256": "0x867daddfe6f633da9846e61d08a902ad45b3c022932b9973bc212185ab51f684",
+          "firstDiff": null
+        },
+        "js": {
+          "sha256": "0x867daddfe6f633da9846e61d08a902ad45b3c022932b9973bc212185ab51f684",
+          "firstDiff": null
+        },
+        "c": {
+          "sha256": "0x867daddfe6f633da9846e61d08a902ad45b3c022932b9973bc212185ab51f684",
+          "firstDiff": null
+        },
+        "c-tampered": {
+          "sha256": "0x2f4244bdf43ecc7a69b67141159f6f8e5e4641f171cd70ce2a22175574c079fb",
+          "firstDiff": 3
+        }
+      },
+      "ok": true,
+      "seconds": 1.7
+    },
+    {
+      "package": "tap02/popcount8-3151",
+      "id": "0x37b7a189761132c12e24437f804499574b9564d0f2551cc14424b4dd4adbdaa8",
+      "beats": 1000,
+      "flat": {
+        "NAND": 55,
+        "LATCH": 0,
+        "bytes": 401,
+        "outputBuffer": 0
+      },
+      "chain": {
+        "circuitId": 18394,
+        "nIn": 8,
+        "nOut": 4,
+        "nState": 0,
+        "gateCount": 55,
+        "deployed": {
+          "tap02/popcount8-3151": {
+            "id": 18394,
+            "gasUsed": 362532,
+            "burn": {
+              "NAND": 55,
+              "LATCH": 0
+            },
+            "bytes": 385
+          }
+        },
+        "stepGas": 174425
+      },
+      "layoutCheck": {
+        "gateCount": true,
+        "nState": true
+      },
+      "canonical": "chain",
+      "legs": {
+        "chain": {
+          "sha256": "0x2dbb02988b5d4580b1bc2519ab45b9398ba692016b31d3d0d17fd46bf77a91d2",
+          "firstDiff": null
+        },
+        "ref": {
+          "sha256": "0x2dbb02988b5d4580b1bc2519ab45b9398ba692016b31d3d0d17fd46bf77a91d2",
+          "firstDiff": null
+        },
+        "js": {
+          "sha256": "0x2dbb02988b5d4580b1bc2519ab45b9398ba692016b31d3d0d17fd46bf77a91d2",
+          "firstDiff": null
+        },
+        "c": {
+          "sha256": "0x2dbb02988b5d4580b1bc2519ab45b9398ba692016b31d3d0d17fd46bf77a91d2",
+          "firstDiff": null
+        },
+        "c-tampered": {
+          "sha256": "0x9342583f5052232de2146d82a50b42c96508f92f5b95725fe4bba40158c4ffa6",
+          "firstDiff": 0
+        }
+      },
+      "ok": true,
+      "seconds": 1.5
+    },
+    {
+      "package": "tap02/ref-with-state",
+      "id": "0xc4efb7fdba1b166fa720404d955be318623767a76880c065e8f661a0a93c83f9",
+      "beats": 1000,
+      "flat": {
+        "NAND": 5,
+        "LATCH": 2,
+        "bytes": 59,
+        "outputBuffer": 0
+      },
+      "chain": {
+        "circuitId": 18396,
+        "nIn": 1,
+        "nOut": 1,
+        "nState": 2,
+        "gateCount": 7,
+        "deployed": {
+          "tap02/toggle": {
+            "id": 18395,
+            "gasUsed": 231961,
+            "burn": {
+              "NAND": 4,
+              "LATCH": 1
+            },
+            "bytes": 32
+          },
+          "tap02/ref-with-state": {
+            "id": 18396,
+            "gasUsed": 253040,
+            "burn": {
+              "NAND": 1,
+              "LATCH": 1
+            },
+            "bytes": 45
+          }
+        },
+        "stepGas": 103120
+      },
+      "layoutCheck": {
+        "gateCount": true,
+        "nState": true
+      },
+      "canonical": "chain",
+      "legs": {
+        "chain": {
+          "sha256": "0xffa227acd35b8fbb6c61f1bcbd4bb2463bd5e276ac3df4abd2ee0daea7f93612",
+          "firstDiff": null
+        },
+        "ref": {
+          "sha256": "0xffa227acd35b8fbb6c61f1bcbd4bb2463bd5e276ac3df4abd2ee0daea7f93612",
+          "firstDiff": null
+        },
+        "js": {
+          "sha256": "0xffa227acd35b8fbb6c61f1bcbd4bb2463bd5e276ac3df4abd2ee0daea7f93612",
+          "firstDiff": null
+        },
+        "c": {
+          "sha256": "0xffa227acd35b8fbb6c61f1bcbd4bb2463bd5e276ac3df4abd2ee0daea7f93612",
+          "firstDiff": null
+        },
+        "c-tampered": {
+          "sha256": "0x36347b35cb881527c00c7455825515290ceebc0cee400ac642f2a2d09fa8c417",
+          "firstDiff": 3
+        }
+      },
+      "ok": true,
+      "seconds": 4.7
+    },
+    {
+      "package": "tap02/toggle",
+      "id": "0x1f77d025a575a2cb675b3c601d32a2eaf5393e2d0e61f40940f2f11bd64ee499",
+      "beats": 1000,
+      "flat": {
+        "NAND": 4,
+        "LATCH": 1,
+        "bytes": 48,
+        "outputBuffer": 0
+      },
+      "chain": {
+        "circuitId": 18395,
+        "nIn": 1,
+        "nOut": 1,
+        "nState": 1,
+        "gateCount": 5,
+        "deployed": {},
+        "stepGas": 58652
+      },
+      "layoutCheck": {
+        "gateCount": true,
+        "nState": true
+      },
+      "canonical": "chain",
+      "legs": {
+        "chain": {
+          "sha256": "0x49864938fc47f663dbf8ab06fa632a1aefb1e9da071eafae111a06549704fae5",
+          "firstDiff": null
+        },
+        "ref": {
+          "sha256": "0x49864938fc47f663dbf8ab06fa632a1aefb1e9da071eafae111a06549704fae5",
+          "firstDiff": null
+        },
+        "js": {
+          "sha256": "0x49864938fc47f663dbf8ab06fa632a1aefb1e9da071eafae111a06549704fae5",
+          "firstDiff": null
+        },
+        "c": {
+          "sha256": "0x49864938fc47f663dbf8ab06fa632a1aefb1e9da071eafae111a06549704fae5",
+          "firstDiff": null
+        },
+        "c-tampered": {
+          "sha256": "0x6aca2d9614bebf08ae377771cb2be84a3cf69386c95738c163d617302d467eed",
+          "firstDiff": 0
+        }
+      },
+      "ok": true,
+      "seconds": 0.3
+    },
+    {
+      "package": "tapboy/adder8",
+      "id": "0x0ac1b2f191056d353c4930e76bc23d2f9086ea4c8033e662df5afcda1a2c867a",
+      "beats": 1000,
+      "flat": {
+        "NAND": 71,
+        "LATCH": 0,
+        "bytes": 513,
+        "outputBuffer": 0
+      },
+      "chain": {
+        "circuitId": 18397,
+        "nIn": 17,
+        "nOut": 8,
+        "nState": 0,
+        "gateCount": 71,
+        "deployed": {
+          "tapboy/adder8": {
+            "id": 18397,
+            "gasUsed": 407677,
+            "burn": {
+              "NAND": 71,
+              "LATCH": 0
+            },
+            "bytes": 497
+          }
+        },
+        "stepGas": 214953
+      },
+      "layoutCheck": {
+        "gateCount": true,
+        "nState": true
+      },
+      "canonical": "chain",
+      "legs": {
+        "chain": {
+          "sha256": "0x21903d0e3258a770bdae5f0f4df5b178d2873ee85f395a278d59d7b066094cba",
+          "firstDiff": null
+        },
+        "ref": {
+          "sha256": "0x21903d0e3258a770bdae5f0f4df5b178d2873ee85f395a278d59d7b066094cba",
+          "firstDiff": null
+        },
+        "js": {
+          "sha256": "0x21903d0e3258a770bdae5f0f4df5b178d2873ee85f395a278d59d7b066094cba",
+          "firstDiff": null
+        },
+        "c": {
+          "sha256": "0x21903d0e3258a770bdae5f0f4df5b178d2873ee85f395a278d59d7b066094cba",
+          "firstDiff": null
+        },
+        "c-tampered": {
+          "sha256": "0x4332f0cea84da5de4885fbab1010747890100a677bf1d735a3ea5102e72fd4f3",
+          "firstDiff": 0
+        }
+      },
+      "ok": true,
+      "seconds": 1.7
+    },
+    {
+      "package": "tapboy/alu",
+      "id": "0x95b6ec135ccdc6754fbdb0e50a2ac264e43aa421757580e8af9238cdc0560716",
+      "beats": 1000,
+      "flat": {
+        "NAND": 409,
+        "LATCH": 0,
+        "bytes": 2879,
+        "outputBuffer": 0
+      },
+      "chain": {
+        "circuitId": 18400,
+        "nIn": 41,
+        "nOut": 16,
+        "nState": 0,
+        "gateCount": 409,
+        "deployed": {
+          "tapboy/xor8": {
+            "id": 18398,
+            "gasUsed": 297214,
+            "burn": {
+              "NAND": 32,
+              "LATCH": 0
+            },
+            "bytes": 224
+          },
+          "tapboy/alusel": {
+            "id": 18399,
+            "gasUsed": 1074222,
+            "burn": {
+              "NAND": 306,
+              "LATCH": 0
+            },
+            "bytes": 2142
+          },
+          "tapboy/alu": {
+            "id": 18400,
+            "gasUsed": 335078,
+            "burn": {
+              "NAND": 0,
+              "LATCH": 0
+            },
+            "bytes": 318
+          }
+        },
+        "stepGas": 1213757
+      },
+      "layoutCheck": {
+        "gateCount": true,
+        "nState": true
+      },
+      "canonical": "chain",
+      "legs": {
+        "chain": {
+          "sha256": "0x72de836e38351b615a129feea77386410fed08fb9298b8f613d7d01257364479",
+          "firstDiff": null
+        },
+        "ref": {
+          "sha256": "0x72de836e38351b615a129feea77386410fed08fb9298b8f613d7d01257364479",
+          "firstDiff": null
+        },
+        "js": {
+          "sha256": "0x72de836e38351b615a129feea77386410fed08fb9298b8f613d7d01257364479",
+          "firstDiff": null
+        },
+        "c": {
+          "sha256": "0x72de836e38351b615a129feea77386410fed08fb9298b8f613d7d01257364479",
+          "firstDiff": null
+        },
+        "c-tampered": {
+          "sha256": "0x9a36d7abe5203996a1192b66223e5ce3f4d0d59160ad62270ca8749bd82a3ddb",
+          "firstDiff": 0
+        }
+      },
+      "ok": true,
+      "seconds": 5.3
+    },
+    {
+      "package": "tapboy/alusel",
+      "id": "0xebaf714ac9cdd6826d4874c27f54622994a7c797eb7c8b005fd9dd596545df7d",
+      "beats": 1000,
+      "flat": {
+        "NAND": 306,
+        "LATCH": 0,
+        "bytes": 2158,
+        "outputBuffer": 0
+      },
+      "chain": {
+        "circuitId": 18399,
+        "nIn": 49,
+        "nOut": 16,
+        "nState": 0,
+        "gateCount": 306,
+        "deployed": {},
+        "stepGas": 764128
+      },
+      "layoutCheck": {
+        "gateCount": true,
+        "nState": true
+      },
+      "canonical": "chain",
+      "legs": {
+        "chain": {
+          "sha256": "0x64040df3d207fac79fbf8eaed9abfd559b7942d22ca2ec7e7ebe257e0daa93bd",
+          "firstDiff": null
+        },
+        "ref": {
+          "sha256": "0x64040df3d207fac79fbf8eaed9abfd559b7942d22ca2ec7e7ebe257e0daa93bd",
+          "firstDiff": null
+        },
+        "js": {
+          "sha256": "0x64040df3d207fac79fbf8eaed9abfd559b7942d22ca2ec7e7ebe257e0daa93bd",
+          "firstDiff": null
+        },
+        "c": {
+          "sha256": "0x64040df3d207fac79fbf8eaed9abfd559b7942d22ca2ec7e7ebe257e0daa93bd",
+          "firstDiff": null
+        },
+        "c-tampered": {
+          "sha256": "0xadbdc5f058044ad486ff477cf74d4763f1d3d684a62c68296ede481364fb42a0",
+          "firstDiff": 3
+        }
+      },
+      "ok": true,
+      "seconds": 0.2
+    },
+    {
+      "package": "tapboy/core-a",
+      "id": "0xa6d517eabc0488d94b2b178723045bd5c9de5f498142e75b9cb8fe504bd078e5",
+      "beats": 1000,
+      "flat": {
+        "NAND": 197,
+        "LATCH": 0,
+        "bytes": 1395,
+        "outputBuffer": 46
+      },
+      "chain": {
+        "circuitId": 18403,
+        "nIn": 22,
+        "nOut": 23,
+        "nState": 0,
+        "gateCount": 151,
+        "deployed": {
+          "tapboy/mux8": {
+            "id": 18401,
+            "gasUsed": 277475,
+            "burn": {
+              "NAND": 25,
+              "LATCH": 0
+            },
+            "bytes": 175
+          },
+          "tapboy/decode": {
+            "id": 18402,
+            "gasUsed": 362532,
+            "burn": {
+              "NAND": 55,
+              "LATCH": 0
+            },
+            "bytes": 385
+          },
+          "tapboy/core-a": {
+            "id": 18403,
+            "gasUsed": 293244,
+            "burn": {
+              "NAND": 0,
+              "LATCH": 0
+            },
+            "bytes": 210
+          }
+        },
+        "stepGas": 576119
+      },
+      "layoutCheck": {
+        "gateCount": true,
+        "nState": true
+      },
+      "canonical": "chain",
+      "legs": {
+        "chain": {
+          "sha256": "0x436e1f16c31113a0d84a9b8651e7f4d33bd5a55c67c518cd5108581e9ace1e78",
+          "firstDiff": null
+        },
+        "ref": {
+          "sha256": "0x436e1f16c31113a0d84a9b8651e7f4d33bd5a55c67c518cd5108581e9ace1e78",
+          "firstDiff": null
+        },
+        "js": {
+          "sha256": "0x436e1f16c31113a0d84a9b8651e7f4d33bd5a55c67c518cd5108581e9ace1e78",
+          "firstDiff": null
+        },
+        "c": {
+          "sha256": "0x436e1f16c31113a0d84a9b8651e7f4d33bd5a55c67c518cd5108581e9ace1e78",
+          "firstDiff": null
+        },
+        "c-tampered": {
+          "sha256": "0xe33aed2b67a7e55ab68557e7281f78d6cefef3edd73ac7a00598c15ce4b66753",
+          "firstDiff": 0
+        }
+      },
+      "ok": true,
+      "seconds": 5.0
+    },
+    {
+      "package": "tapboy/core-b",
+      "id": "0x17a5aa16df88744c28494d9e4abf202e5ad8e20241ebccd92f6ea04d7677c207",
+      "beats": 1000,
+      "flat": {
+        "NAND": 641,
+        "LATCH": 0,
+        "bytes": 4503,
+        "outputBuffer": 70
+      },
+      "chain": {
+        "circuitId": 18406,
+        "nIn": 65,
+        "nOut": 35,
+        "nState": 0,
+        "gateCount": 571,
+        "deployed": {
+          "tapboy/pcu": {
+            "id": 18404,
+            "gasUsed": 537876,
+            "burn": {
+              "NAND": 117,
+              "LATCH": 0
+            },
+            "bytes": 819
+          },
+          "tapboy/outbuf": {
+            "id": 18405,
+            "gasUsed": 263349,
+            "burn": {
+              "NAND": 20,
+              "LATCH": 0
+            },
+            "bytes": 140
+          },
+          "tapboy/core-b": {
+            "id": 18406,
+            "gasUsed": 379998,
+            "burn": {
+              "NAND": 0,
+              "LATCH": 0
+            },
+            "bytes": 415
+          }
+        },
+        "stepGas": 1863249
+      },
+      "layoutCheck": {
+        "gateCount": true,
+        "nState": true
+      },
+      "canonical": "chain",
+      "legs": {
+        "chain": {
+          "sha256": "0x20029c7a47a25dc5bc504ee296700a09e4d86c7bd15507d5d28b603c80f6c5d9",
+          "firstDiff": null
+        },
+        "ref": {
+          "sha256": "0x20029c7a47a25dc5bc504ee296700a09e4d86c7bd15507d5d28b603c80f6c5d9",
+          "firstDiff": null
+        },
+        "js": {
+          "sha256": "0x20029c7a47a25dc5bc504ee296700a09e4d86c7bd15507d5d28b603c80f6c5d9",
+          "firstDiff": null
+        },
+        "c": {
+          "sha256": "0x20029c7a47a25dc5bc504ee296700a09e4d86c7bd15507d5d28b603c80f6c5d9",
+          "firstDiff": null
+        },
+        "c-tampered": {
+          "sha256": "0xa03ebbab57a623e1cebbc6628bf321eb6f2f7fe1d730dd5df13029395ccd0081",
+          "firstDiff": 4
+        }
+      },
+      "ok": true,
+      "seconds": 5.0
+    },
+    {
+      "package": "tapboy/decode",
+      "id": "0x4976ac27824cb92f0cd3f6ff6710a6bd4438cab6b5e64752c0f1dcfefdcb286b",
+      "beats": 1000,
+      "flat": {
+        "NAND": 55,
+        "LATCH": 0,
+        "bytes": 401,
+        "outputBuffer": 0
+      },
+      "chain": {
+        "circuitId": 18402,
+        "nIn": 5,
+        "nOut": 15,
+        "nState": 0,
+        "gateCount": 55,
+        "deployed": {},
+        "stepGas": 177325
+      },
+      "layoutCheck": {
+        "gateCount": true,
+        "nState": true
+      },
+      "canonical": "chain",
+      "legs": {
+        "chain": {
+          "sha256": "0xaa9a2bc4cce798551cbd689b1bb2ab3f987f0746e36d8b0ed3a0263bcf16a2cf",
+          "firstDiff": null
+        },
+        "ref": {
+          "sha256": "0xaa9a2bc4cce798551cbd689b1bb2ab3f987f0746e36d8b0ed3a0263bcf16a2cf",
+          "firstDiff": null
+        },
+        "js": {
+          "sha256": "0xaa9a2bc4cce798551cbd689b1bb2ab3f987f0746e36d8b0ed3a0263bcf16a2cf",
+          "firstDiff": null
+        },
+        "c": {
+          "sha256": "0xaa9a2bc4cce798551cbd689b1bb2ab3f987f0746e36d8b0ed3a0263bcf16a2cf",
+          "firstDiff": null
+        },
+        "c-tampered": {
+          "sha256": "0x11196b34466c281ae1a1ec8ffaa60487cd21ae2e5bfaa3e9163ae8b14a858ac5",
+          "firstDiff": 0
+        }
+      },
+      "ok": true,
+      "seconds": 0.1
+    },
+    {
+      "package": "tapboy/mux8",
+      "id": "0x236b22209a9802056b2fe9d2e70f443394a762bf9850e8a15eae39d6a5a44234",
+      "beats": 1000,
+      "flat": {
+        "NAND": 25,
+        "LATCH": 0,
+        "bytes": 191,
+        "outputBuffer": 0
+      },
+      "chain": {
+        "circuitId": 18401,
+        "nIn": 17,
+        "nOut": 8,
+        "nState": 0,
+        "gateCount": 25,
+        "deployed": {},
+        "stepGas": 109729
+      },
+      "layoutCheck": {
+        "gateCount": true,
+        "nState": true
+      },
+      "canonical": "chain",
+      "legs": {
+        "chain": {
+          "sha256": "0x66a24534618ce4ed7498095703eecd0aa3b495828272441c01442ab93a1341b4",
+          "firstDiff": null
+        },
+        "ref": {
+          "sha256": "0x66a24534618ce4ed7498095703eecd0aa3b495828272441c01442ab93a1341b4",
+          "firstDiff": null
+        },
+        "js": {
+          "sha256": "0x66a24534618ce4ed7498095703eecd0aa3b495828272441c01442ab93a1341b4",
+          "firstDiff": null
+        },
+        "c": {
+          "sha256": "0x66a24534618ce4ed7498095703eecd0aa3b495828272441c01442ab93a1341b4",
+          "firstDiff": null
+        },
+        "c-tampered": {
+          "sha256": "0xdbd8bd0f6b31bea3a27e1ab9ea7698c0d648ac59347240b2838dccbd53b8a372",
+          "firstDiff": 0
+        }
+      },
+      "ok": true,
+      "seconds": 0.1
+    },
+    {
+      "package": "tapboy/outbuf",
+      "id": "0xad7cac161cc091e811bef853796dd592dcb2a208109e121bff6b4873ecca3e91",
+      "beats": 1000,
+      "flat": {
+        "NAND": 20,
+        "LATCH": 0,
+        "bytes": 156,
+        "outputBuffer": 0
+      },
+      "chain": {
+        "circuitId": 18405,
+        "nIn": 10,
+        "nOut": 10,
+        "nState": 0,
+        "gateCount": 20,
+        "deployed": {},
+        "stepGas": 96964
+      },
+      "layoutCheck": {
+        "gateCount": true,
+        "nState": true
+      },
+      "canonical": "chain",
+      "legs": {
+        "chain": {
+          "sha256": "0x086142e0e332ffdc97a38e3237c9e8e758eca1f1b2e9ad3be388dce732cbb1c3",
+          "firstDiff": null
+        },
+        "ref": {
+          "sha256": "0x086142e0e332ffdc97a38e3237c9e8e758eca1f1b2e9ad3be388dce732cbb1c3",
+          "firstDiff": null
+        },
+        "js": {
+          "sha256": "0x086142e0e332ffdc97a38e3237c9e8e758eca1f1b2e9ad3be388dce732cbb1c3",
+          "firstDiff": null
+        },
+        "c": {
+          "sha256": "0x086142e0e332ffdc97a38e3237c9e8e758eca1f1b2e9ad3be388dce732cbb1c3",
+          "firstDiff": null
+        },
+        "c-tampered": {
+          "sha256": "0xb0c2a0f70182910acbcd38bed58611212a21d4f8b40453e5a307197f2e012ab5",
+          "firstDiff": 2
+        }
+      },
+      "ok": true,
+      "seconds": 0.1
+    },
+    {
+      "package": "tapboy/pcu",
+      "id": "0xfb97216ade67e766ea0b3a140350fa72a308fbd549421cc6519500432541ce77",
+      "beats": 1000,
+      "flat": {
+        "NAND": 117,
+        "LATCH": 0,
+        "bytes": 835,
+        "outputBuffer": 0
+      },
+      "chain": {
+        "circuitId": 18404,
+        "nIn": 29,
+        "nOut": 9,
+        "nState": 0,
+        "gateCount": 117,
+        "deployed": {},
+        "stepGas": 324102
+      },
+      "layoutCheck": {
+        "gateCount": true,
+        "nState": true
+      },
+      "canonical": "chain",
+      "legs": {
+        "chain": {
+          "sha256": "0x43e8d7ad6dc0a8cb47f244d4968f5289d4dcf530ac835a1a5e7c7cfa95bd951e",
+          "firstDiff": null
+        },
+        "ref": {
+          "sha256": "0x43e8d7ad6dc0a8cb47f244d4968f5289d4dcf530ac835a1a5e7c7cfa95bd951e",
+          "firstDiff": null
+        },
+        "js": {
+          "sha256": "0x43e8d7ad6dc0a8cb47f244d4968f5289d4dcf530ac835a1a5e7c7cfa95bd951e",
+          "firstDiff": null
+        },
+        "c": {
+          "sha256": "0x43e8d7ad6dc0a8cb47f244d4968f5289d4dcf530ac835a1a5e7c7cfa95bd951e",
+          "firstDiff": null
+        },
+        "c-tampered": {
+          "sha256": "0x36e2cf13c8aa273a968e026dbcbf1bf45131153ece2b5fa98831e51332a91223",
+          "firstDiff": 2
+        }
+      },
+      "ok": true,
+      "seconds": 0.1
+    },
+    {
+      "package": "tapboy/xor8",
+      "id": "0x3f67faa1c8cc395108f864a282fe8ef36dfc644e84753e75fa1a10ab0b9ff0be",
+      "beats": 1000,
+      "flat": {
+        "NAND": 32,
+        "LATCH": 0,
+        "bytes": 240,
+        "outputBuffer": 0
+      },
+      "chain": {
+        "circuitId": 18398,
+        "nIn": 9,
+        "nOut": 8,
+        "nState": 0,
+        "gateCount": 32,
+        "deployed": {},
+        "stepGas": 123516
+      },
+      "layoutCheck": {
+        "gateCount": true,
+        "nState": true
+      },
+      "canonical": "chain",
+      "legs": {
+        "chain": {
+          "sha256": "0xad93ac6ec577ad6a9d2fcbf37c101f37f878095bb5051d44075f1c482a4ae9de",
+          "firstDiff": null
+        },
+        "ref": {
+          "sha256": "0xad93ac6ec577ad6a9d2fcbf37c101f37f878095bb5051d44075f1c482a4ae9de",
+          "firstDiff": null
+        },
+        "js": {
+          "sha256": "0xad93ac6ec577ad6a9d2fcbf37c101f37f878095bb5051d44075f1c482a4ae9de",
+          "firstDiff": null
+        },
+        "c": {
+          "sha256": "0xad93ac6ec577ad6a9d2fcbf37c101f37f878095bb5051d44075f1c482a4ae9de",
+          "firstDiff": null
+        },
+        "c-tampered": {
+          "sha256": "0x6057abc4da7ab64842ee0291c30fc160360744191ee66292eddc7b13d26962b4",
+          "firstDiff": 0
+        }
+      },
+      "ok": true,
+      "seconds": 0.1
+    }
+  ]
+}

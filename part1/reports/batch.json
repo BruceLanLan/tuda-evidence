@@ -1,0 +1,381 @@
+{
+  "packages": {
+    "demo/meter1": {
+      "package": "demo/meter1",
+      "circuitId": 18387,
+      "nIn": 8,
+      "nOut": 49,
+      "nState": 49,
+      "beats": 64,
+      "K": 32,
+      "kernelSegments": 1,
+      "honest": {
+        "stakeId": 0,
+        "batch": "0xd8ed741dec9ee922707b839f160529b5e6ba0cf2",
+        "driver": "0x9a2526d9380e44752818c8b603e6d488f4ea75a6",
+        "batchGas": [
+          365580,
+          378120
+        ],
+        "everyLaneEqualsC": true,
+        "lane0EqualsProcessor": true,
+        "watcherFoundNothing": true,
+        "phase": "Active"
+      },
+      "gas": {
+        "viaTapBatch": 378120,
+        "viaTapBatchPerInstanceBeat": 46.16,
+        "driverDirect": 376530,
+        "driverDirectPerInstanceBeat": 45.96,
+        "predictedDirect": 376530,
+        "predictionErrPct": 0.0,
+        "floorBinds": true,
+        "tapBatchOverhead": 1590,
+        "certifiedStepGas": 1239267
+      },
+      "nonCanonicalDriverRefused": true,
+      "tampered": {
+        "kind": "tamper_late",
+        "stakeId": 1,
+        "batchesBeforeCaught": 2,
+        "divergedAtBeat": 4,
+        "beatInBatch": 4,
+        "lane": 239,
+        "challenge": {
+          "sent": true,
+          "gas": 1349833,
+          "commitGas": 45864,
+          "phase": "Slashed",
+          "paid": 50000000000
+        },
+        "nextBatch": "Unusable()"
+      },
+      "ok": true
+    },
+    "demo/run16": {
+      "package": "demo/run16",
+      "circuitId": 18388,
+      "nIn": 8,
+      "nOut": 68,
+      "nState": 120,
+      "beats": 64,
+      "K": 32,
+      "kernelSegments": 1,
+      "honest": {
+        "stakeId": 2,
+        "batch": "0x9b854993df1ffae9ae1f9a0ea184ec9fcea11b3b",
+        "driver": "0x5fb9ca527836b11f0db15f4ded257c81567cb2e1",
+        "batchGas": [
+          477012,
+          504372
+        ],
+        "everyLaneEqualsC": true,
+        "lane0EqualsProcessor": true,
+        "watcherFoundNothing": true,
+        "phase": "Active"
+      },
+      "gas": {
+        "viaTapBatch": 504372,
+        "viaTapBatchPerInstanceBeat": 61.57,
+        "driverDirect": 455900,
+        "driverDirectPerInstanceBeat": 55.65,
+        "predictedDirect": 455900,
+        "predictionErrPct": 0.0,
+        "floorBinds": false,
+        "tapBatchOverhead": 48472,
+        "certifiedStepGas": 2579003
+      },
+      "nonCanonicalDriverRefused": true,
+      "tampered": {
+        "kind": "tamper_late",
+        "stakeId": 3,
+        "batchesBeforeCaught": 2,
+        "divergedAtBeat": 35,
+        "beatInBatch": 3,
+        "lane": 253,
+        "challenge": {
+          "sent": true,
+          "gas": 2732262,
+          "commitGas": 45864,
+          "phase": "Slashed",
+          "paid": 50000000000
+        },
+        "nextBatch": "Unusable()"
+      },
+      "ok": true
+    },
+    "rtl/meter1": {
+      "package": "rtl/meter1",
+      "circuitId": 18389,
+      "nIn": 8,
+      "nOut": 49,
+      "nState": 49,
+      "beats": 64,
+      "K": 32,
+      "kernelSegments": 1,
+      "honest": {
+        "stakeId": 4,
+        "batch": "0x627834615b570a93a48496b2533eef2672be060a",
+        "driver": "0x69f0f268c4113864c8dc0bc936aaa7cd5b75494d",
+        "batchGas": [
+          365160,
+          378210
+        ],
+        "everyLaneEqualsC": true,
+        "lane0EqualsProcessor": true,
+        "watcherFoundNothing": true,
+        "phase": "Active"
+      },
+      "gas": {
+        "viaTapBatch": 378210,
+        "viaTapBatchPerInstanceBeat": 46.17,
+        "driverDirect": 376620,
+        "driverDirectPerInstanceBeat": 45.97,
+        "predictedDirect": 376620,
+        "predictionErrPct": 0.0,
+        "floorBinds": true,
+        "tapBatchOverhead": 1590,
+        "certifiedStepGas": 977938
+      },
+      "nonCanonicalDriverRefused": true,
+      "tampered": {
+        "kind": "tamper_late",
+        "stakeId": 5,
+        "batchesBeforeCaught": 2,
+        "divergedAtBeat": 4,
+        "beatInBatch": 4,
+        "lane": 244,
+        "challenge": {
+          "sent": true,
+          "gas": 1089960,
+          "commitGas": 45864,
+          "phase": "Slashed",
+          "paid": 50000000000
+        },
+        "nextBatch": "Unusable()"
+      },
+      "ok": true
+    },
+    "rtl/run16": {
+      "package": "rtl/run16",
+      "circuitId": 18390,
+      "nIn": 8,
+      "nOut": 68,
+      "nState": 120,
+      "beats": 64,
+      "K": 32,
+      "kernelSegments": 1,
+      "honest": {
+        "stakeId": 6,
+        "batch": "0x9372ee2bb20f800aaa673f918b49a2dc3eda6c3b",
+        "driver": "0x2d6314a147e7b6b0579221b5881c9606cb801bdf",
+        "batchGas": [
+          461516,
+          488768
+        ],
+        "everyLaneEqualsC": true,
+        "lane0EqualsProcessor": true,
+        "watcherFoundNothing": true,
+        "phase": "Active"
+      },
+      "gas": {
+        "viaTapBatch": 488768,
+        "viaTapBatchPerInstanceBeat": 59.66,
+        "driverDirect": 454810,
+        "driverDirectPerInstanceBeat": 55.52,
+        "predictedDirect": 454810,
+        "predictionErrPct": 0.0,
+        "floorBinds": true,
+        "tapBatchOverhead": 33958,
+        "certifiedStepGas": 2151138
+      },
+      "nonCanonicalDriverRefused": true,
+      "tampered": {
+        "kind": "tamper_late",
+        "stakeId": 7,
+        "batchesBeforeCaught": 2,
+        "divergedAtBeat": 35,
+        "beatInBatch": 3,
+        "lane": 254,
+        "challenge": {
+          "sent": true,
+          "gas": 2304860,
+          "commitGas": 45852,
+          "phase": "Slashed",
+          "paid": 50000000000
+        },
+        "nextBatch": "Unusable()"
+      },
+      "ok": true
+    },
+    "tap02/ref-with-state": {
+      "package": "tap02/ref-with-state",
+      "circuitId": 18392,
+      "nIn": 1,
+      "nOut": 1,
+      "nState": 2,
+      "beats": 64,
+      "K": 32,
+      "kernelSegments": 1,
+      "honest": {
+        "stakeId": 8,
+        "batch": "0x53f907131103af183974c97870891cf805c92f16",
+        "driver": "0x3cc23bf51a9709d3c1f3958cedd8467768b5765d",
+        "batchGas": [
+          78270,
+          79050
+        ],
+        "everyLaneEqualsC": true,
+        "lane0EqualsProcessor": true,
+        "watcherFoundNothing": true,
+        "phase": "Active"
+      },
+      "gas": {
+        "viaTapBatch": 79050,
+        "viaTapBatchPerInstanceBeat": 9.65,
+        "driverDirect": 64750,
+        "driverDirectPerInstanceBeat": 7.9,
+        "predictedDirect": 64750,
+        "predictionErrPct": 0.0,
+        "floorBinds": true,
+        "tapBatchOverhead": 14300,
+        "certifiedStepGas": 71393
+      },
+      "nonCanonicalDriverRefused": true,
+      "tampered": {
+        "kind": "tamper_late",
+        "stakeId": 9,
+        "batchesBeforeCaught": 2,
+        "divergedAtBeat": 0,
+        "beatInBatch": 0,
+        "lane": 255,
+        "challenge": {
+          "sent": true,
+          "gas": 163563,
+          "commitGas": 45864,
+          "phase": "Slashed",
+          "paid": 50000000000
+        },
+        "nextBatch": "Unusable()"
+      },
+      "ok": true
+    },
+    "tap02/toggle": {
+      "package": "tap02/toggle",
+      "circuitId": 18391,
+      "nIn": 1,
+      "nOut": 1,
+      "nState": 1,
+      "beats": 64,
+      "K": 32,
+      "kernelSegments": 1,
+      "honest": {
+        "stakeId": 10,
+        "batch": "0x91737191f690c2960e0825151001d7bfc15768b7",
+        "driver": "0xfc235c3e2fc06dc660f48bb4ecfffcc3b4372e78",
+        "batchGas": [
+          77278,
+          77674
+        ],
+        "everyLaneEqualsC": true,
+        "lane0EqualsProcessor": true,
+        "watcherFoundNothing": true,
+        "phase": "Active"
+      },
+      "gas": {
+        "viaTapBatch": 77674,
+        "viaTapBatchPerInstanceBeat": 9.48,
+        "driverDirect": 63500,
+        "driverDirectPerInstanceBeat": 7.75,
+        "predictedDirect": 63500,
+        "predictionErrPct": 0.0,
+        "floorBinds": true,
+        "tapBatchOverhead": 14174,
+        "certifiedStepGas": 27620
+      },
+      "nonCanonicalDriverRefused": true,
+      "tampered": {
+        "kind": "tamper_late",
+        "stakeId": 11,
+        "batchesBeforeCaught": 2,
+        "divergedAtBeat": 0,
+        "beatInBatch": 0,
+        "lane": 255,
+        "challenge": {
+          "sent": true,
+          "gas": 120247,
+          "commitGas": 45864,
+          "phase": "Slashed",
+          "paid": 50000000000
+        },
+        "nextBatch": "Unusable()"
+      },
+      "ok": true
+    },
+    "rtl/meter1:800": {
+      "package": "rtl/meter1:800",
+      "circuitId": 18389,
+      "nIn": 8,
+      "nOut": 49,
+      "nState": 49,
+      "beats": 64,
+      "K": 32,
+      "kernelSegments": 3,
+      "honest": {
+        "stakeId": 12,
+        "batch": "0x614be1d31c491091a41a68319ed1206f15968379",
+        "driver": "0x65d0ac3d5830dfdad63896f7c7a5a930444aea2e",
+        "batchGas": [
+          400901,
+          406121
+        ],
+        "everyLaneEqualsC": true,
+        "lane0EqualsProcessor": true,
+        "watcherFoundNothing": true,
+        "phase": "Active"
+      },
+      "gas": {
+        "viaTapBatch": 406121,
+        "viaTapBatchPerInstanceBeat": 49.58,
+        "driverDirect": 376620,
+        "driverDirectPerInstanceBeat": 45.97,
+        "predictedDirect": 376620,
+        "predictionErrPct": 0.0,
+        "floorBinds": true,
+        "tapBatchOverhead": 29501,
+        "certifiedStepGas": 977938
+      },
+      "nonCanonicalDriverRefused": true,
+      "tampered": {
+        "kind": "tamper_late",
+        "stakeId": 13,
+        "batchesBeforeCaught": 2,
+        "divergedAtBeat": 4,
+        "beatInBatch": 4,
+        "lane": 244,
+        "challenge": {
+          "sent": true,
+          "gas": 1100077,
+          "commitGas": 45864,
+          "phase": "Slashed",
+          "paid": 50000000000
+        },
+        "nextBatch": "Unusable()"
+      },
+      "ok": true
+    }
+  },
+  "fork": 134695902,
+  "summary": {
+    "packages": 7,
+    "allOk": true,
+    "tamperedSlashed": 7,
+    "honestSlashed": 0,
+    "maxPredictionErrPct": 0.0,
+    "meter1": {
+      "viaTapBatchPerInstanceBeat": 46.17,
+      "driverDirectPerInstanceBeat": 45.97
+    }
+  },
+  "ok": true
+}

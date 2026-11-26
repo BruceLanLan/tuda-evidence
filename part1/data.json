@@ -1,0 +1,1372 @@
+{
+ "commit": "c7dc01f",
+ "evm256": {
+  "rows": [
+   {
+    "pkg": "rv32/core-a",
+    "gates": 4788,
+    "latches": 0,
+    "nIn": 128,
+    "nOut": 134,
+    "exec256": 51408,
+    "gasPerGate": 10.74,
+    "tx256": 184000,
+    "txPerInstance": 718.8,
+    "procStepTx": 11149075,
+    "procExec": 10953747,
+    "txRatio": 15512,
+    "execRatio": 54547,
+    "codeBytes": 24440,
+    "segments": 1,
+    "allLanes": true,
+    "chainLanes": true,
+    "predErr": 0.0,
+    "fork": 134694820,
+    "ops": {
+     "AND": 1536,
+     "OR": 1296,
+     "XOR": 430,
+     "NOT": 551
+    }
+   },
+   {
+    "pkg": "demo/run16",
+    "gates": 965,
+    "latches": 120,
+    "nIn": 8,
+    "nOut": 68,
+    "exec256": 7824,
+    "gasPerGate": 8.11,
+    "tx256": 69610,
+    "txPerInstance": 271.9,
+    "procStepTx": 2596685,
+    "procExec": 2534596,
+    "txRatio": 9550,
+    "execRatio": 82932,
+    "codeBytes": 3642,
+    "segments": 1,
+    "allLanes": true,
+    "chainLanes": true,
+    "predErr": 0.0,
+    "fork": 134694820,
+    "ops": {
+     "AND": 197,
+     "OR": 71,
+     "XOR": 266,
+     "NOT": 44
+    }
+   },
+   {
+    "pkg": "rtl/run16",
+    "gates": 775,
+    "latches": 120,
+    "nIn": 8,
+    "nOut": 68,
+    "exec256": 7333,
+    "gasPerGate": 9.46,
+    "tx256": 69610,
+    "txPerInstance": 271.9,
+    "procStepTx": 2161507,
+    "procExec": 2106218,
+    "txRatio": 7949,
+    "execRatio": 73529,
+    "codeBytes": 3360,
+    "segments": 1,
+    "allLanes": true,
+    "chainLanes": true,
+    "predErr": 0.0,
+    "fork": 134694820,
+    "ops": {
+     "AND": 208,
+     "OR": 154,
+     "XOR": 70,
+     "NOT": 48
+    }
+   },
+   {
+    "pkg": "tapboy/core-b",
+    "gates": 641,
+    "latches": 0,
+    "nIn": 65,
+    "nOut": 35,
+    "exec256": 3732,
+    "gasPerGate": 5.82,
+    "tx256": 104080,
+    "txPerInstance": 406.6,
+    "procStepTx": 1863249,
+    "procExec": 1813012,
+    "txRatio": 4583,
+    "execRatio": 124365,
+    "codeBytes": 1765,
+    "segments": 1,
+    "allLanes": true,
+    "chainLanes": true,
+    "predErr": 0.0,
+    "fork": 134695077,
+    "ops": {
+     "AND": 141,
+     "OR": 107,
+     "XOR": 84,
+     "NOT": 4
+    }
+   },
+   {
+    "pkg": "rv32/core-b",
+    "gates": 475,
+    "latches": 0,
+    "nIn": 103,
+    "nOut": 64,
+    "exec256": 4500,
+    "gasPerGate": 9.47,
+    "tx256": 152300,
+    "txPerInstance": 594.9,
+    "procStepTx": 1182324,
+    "procExec": 1142727,
+    "txRatio": 1987,
+    "execRatio": 65008,
+    "codeBytes": 2184,
+    "segments": 1,
+    "allLanes": true,
+    "chainLanes": true,
+    "predErr": 0.0,
+    "fork": 134694820,
+    "ops": {
+     "AND": 167,
+     "OR": 122,
+     "XOR": 100,
+     "NOT": 44
+    }
+   },
+   {
+    "pkg": "demo/meter1",
+    "gates": 468,
+    "latches": 49,
+    "nIn": 8,
+    "nOut": 49,
+    "exec256": 2942,
+    "gasPerGate": 6.29,
+    "tx256": 46890,
+    "txPerInstance": 183.2,
+    "procStepTx": 1264913,
+    "procExec": 1223633,
+    "txRatio": 6906,
+    "execRatio": 106475,
+    "codeBytes": 1353,
+    "segments": 1,
+    "allLanes": true,
+    "chainLanes": true,
+    "predErr": 0.0,
+    "fork": 134694820,
+    "ops": {
+     "AND": 65,
+     "OR": 29,
+     "XOR": 76,
+     "NOT": 34
+    }
+   },
+   {
+    "pkg": "tapboy/alu",
+    "gates": 409,
+    "latches": 0,
+    "nIn": 41,
+    "nOut": 16,
+    "exec256": 2606,
+    "gasPerGate": 6.37,
+    "tx256": 73300,
+    "txPerInstance": 286.3,
+    "procStepTx": 1213757,
+    "procExec": 1165047,
+    "txRatio": 4239,
+    "execRatio": 114448,
+    "codeBytes": 1255,
+    "segments": 1,
+    "allLanes": true,
+    "chainLanes": true,
+    "predErr": 0.0,
+    "fork": 134694956,
+    "ops": {
+     "AND": 109,
+     "OR": 95,
+     "XOR": 31,
+     "NOT": 2
+    }
+   },
+   {
+    "pkg": "rtl/meter1",
+    "gates": 352,
+    "latches": 49,
+    "nIn": 8,
+    "nOut": 49,
+    "exec256": 2691,
+    "gasPerGate": 7.64,
+    "tx256": 46890,
+    "txPerInstance": 183.2,
+    "procStepTx": 999397,
+    "procExec": 962266,
+    "txRatio": 5456,
+    "execRatio": 91542,
+    "codeBytes": 1259,
+    "segments": 1,
+    "allLanes": true,
+    "chainLanes": true,
+    "predErr": 0.0,
+    "fork": 134694820,
+    "ops": {
+     "AND": 63,
+     "OR": 25,
+     "XOR": 62,
+     "NOT": 12
+    }
+   },
+   {
+    "pkg": "tapboy/alusel",
+    "gates": 306,
+    "latches": 0,
+    "nIn": 49,
+    "nOut": 16,
+    "exec256": 2159,
+    "gasPerGate": 7.06,
+    "tx256": 83600,
+    "txPerInstance": 326.6,
+    "procStepTx": 764128,
+    "procExec": 731065,
+    "txRatio": 2340,
+    "execRatio": 86685,
+    "codeBytes": 1035,
+    "segments": 1,
+    "allLanes": true,
+    "chainLanes": true,
+    "predErr": 0.0,
+    "fork": 134694956,
+    "ops": {
+     "AND": 96,
+     "OR": 89,
+     "XOR": 8,
+     "NOT": 2
+    }
+   },
+   {
+    "pkg": "tapboy/core-a",
+    "gates": 197,
+    "latches": 0,
+    "nIn": 22,
+    "nOut": 23,
+    "exec256": 1068,
+    "gasPerGate": 5.42,
+    "tx256": 49010,
+    "txPerInstance": 191.4,
+    "procStepTx": 576119,
+    "procExec": 545994,
+    "txRatio": 3009,
+    "execRatio": 130875,
+    "codeBytes": 483,
+    "segments": 1,
+    "allLanes": true,
+    "chainLanes": true,
+    "predErr": 0.0,
+    "fork": 134694956,
+    "ops": {
+     "AND": 40,
+     "OR": 12,
+     "XOR": 29,
+     "NOT": 9
+    }
+   },
+   {
+    "pkg": "tapboy/pcu",
+    "gates": 117,
+    "latches": 0,
+    "nIn": 29,
+    "nOut": 9,
+    "exec256": 769,
+    "gasPerGate": 6.57,
+    "tx256": 58030,
+    "txPerInstance": 226.7,
+    "procStepTx": 324102,
+    "procExec": 297915,
+    "txRatio": 1430,
+    "execRatio": 99176,
+    "codeBytes": 325,
+    "segments": 1,
+    "allLanes": true,
+    "chainLanes": true,
+    "predErr": 0.0,
+    "fork": 134695077,
+    "ops": {
+     "AND": 24,
+     "OR": 12,
+     "XOR": 37,
+     "NOT": 2
+    }
+   },
+   {
+    "pkg": "tapboy/adder8",
+    "gates": 71,
+    "latches": 0,
+    "nIn": 17,
+    "nOut": 8,
+    "exec256": 458,
+    "gasPerGate": 6.45,
+    "tx256": 42700,
+    "txPerInstance": 166.8,
+    "procStepTx": 214953,
+    "procExec": 190471,
+    "txRatio": 1289,
+    "execRatio": 106464,
+    "codeBytes": 203,
+    "segments": 1,
+    "allLanes": true,
+    "chainLanes": true,
+    "predErr": 0.0,
+    "fork": 134694956,
+    "ops": {
+     "AND": 14,
+     "OR": 7,
+     "XOR": 16,
+     "NOT": 0
+    }
+   },
+   {
+    "pkg": "tap02/popcount8-3151",
+    "gates": 55,
+    "latches": 0,
+    "nIn": 8,
+    "nOut": 4,
+    "exec256": 322,
+    "gasPerGate": 5.85,
+    "tx256": 31210,
+    "txPerInstance": 121.9,
+    "procStepTx": 174425,
+    "procExec": 150576,
+    "txRatio": 1431,
+    "execRatio": 119713,
+    "codeBytes": 127,
+    "segments": 1,
+    "allLanes": true,
+    "chainLanes": true,
+    "predErr": 0.0,
+    "fork": 134694956,
+    "ops": {
+     "AND": 11,
+     "OR": 4,
+     "XOR": 11,
+     "NOT": 0
+    }
+   },
+   {
+    "pkg": "tapboy/decode",
+    "gates": 55,
+    "latches": 0,
+    "nIn": 5,
+    "nOut": 15,
+    "exec256": 440,
+    "gasPerGate": 8.0,
+    "tx256": 27400,
+    "txPerInstance": 107.0,
+    "procStepTx": 177325,
+    "procExec": 153431,
+    "txRatio": 1657,
+    "execRatio": 89269,
+    "codeBytes": 172,
+    "segments": 1,
+    "allLanes": true,
+    "chainLanes": true,
+    "predErr": 0.0,
+    "fork": 134695077,
+    "ops": {
+     "AND": 19,
+     "OR": 6,
+     "XOR": 0,
+     "NOT": 9
+    }
+   },
+   {
+    "pkg": "tapboy/xor8",
+    "gates": 32,
+    "latches": 0,
+    "nIn": 9,
+    "nOut": 8,
+    "exec256": 195,
+    "gasPerGate": 6.09,
+    "tx256": 32490,
+    "txPerInstance": 126.9,
+    "procStepTx": 123516,
+    "procExec": 100463,
+    "txRatio": 973,
+    "execRatio": 131890,
+    "codeBytes": 91,
+    "segments": 1,
+    "allLanes": true,
+    "chainLanes": true,
+    "predErr": 0.0,
+    "fork": 134695077,
+    "ops": {
+     "AND": 0,
+     "OR": 0,
+     "XOR": 8,
+     "NOT": 0
+    }
+   },
+   {
+    "pkg": "tapboy/mux8",
+    "gates": 25,
+    "latches": 0,
+    "nIn": 17,
+    "nOut": 8,
+    "exec256": 332,
+    "gasPerGate": 13.28,
+    "tx256": 42700,
+    "txPerInstance": 166.8,
+    "procStepTx": 109729,
+    "procExec": 86891,
+    "txRatio": 658,
+    "execRatio": 67000,
+    "codeBytes": 150,
+    "segments": 1,
+    "allLanes": true,
+    "chainLanes": true,
+    "predErr": 0.0,
+    "fork": 134695077,
+    "ops": {
+     "AND": 8,
+     "OR": 0,
+     "XOR": 16,
+     "NOT": 0
+    }
+   },
+   {
+    "pkg": "tapboy/outbuf",
+    "gates": 20,
+    "latches": 0,
+    "nIn": 10,
+    "nOut": 10,
+    "exec256": 153,
+    "gasPerGate": 7.65,
+    "tx256": 33800,
+    "txPerInstance": 132.0,
+    "procStepTx": 96964,
+    "procExec": 74326,
+    "txRatio": 734,
+    "execRatio": 124362,
+    "codeBytes": 67,
+    "segments": 1,
+    "allLanes": true,
+    "chainLanes": true,
+    "predErr": 0.0,
+    "fork": 134695077,
+    "ops": {
+     "AND": 0,
+     "OR": 0,
+     "XOR": 0,
+     "NOT": 0
+    }
+   },
+   {
+    "pkg": "tap02/ref-with-state",
+    "gates": 5,
+    "latches": 2,
+    "nIn": 1,
+    "nOut": 1,
+    "exec256": 63,
+    "gasPerGate": 12.6,
+    "tx256": 22890,
+    "txPerInstance": 89.4,
+    "procStepTx": 103120,
+    "procExec": 79993,
+    "txRatio": 1153,
+    "execRatio": 325051,
+    "codeBytes": 25,
+    "segments": 1,
+    "allLanes": true,
+    "chainLanes": true,
+    "predErr": 0.0,
+    "fork": 134694956,
+    "ops": {
+     "AND": 1,
+     "OR": 0,
+     "XOR": 1,
+     "NOT": 1
+    }
+   },
+   {
+    "pkg": "tap02/toggle",
+    "gates": 4,
+    "latches": 1,
+    "nIn": 1,
+    "nOut": 1,
+    "exec256": 39,
+    "gasPerGate": 9.75,
+    "tx256": 22600,
+    "txPerInstance": 88.3,
+    "procStepTx": 58652,
+    "procExec": 36220,
+    "txRatio": 664,
+    "execRatio": 237752,
+    "codeBytes": 16,
+    "segments": 1,
+    "allLanes": true,
+    "chainLanes": true,
+    "predErr": 0.0,
+    "fork": 134694956,
+    "ops": {
+     "AND": 0,
+     "OR": 0,
+     "XOR": 1,
+     "NOT": 0
+    }
+   },
+   {
+    "pkg": "tap02/nand",
+    "gates": 1,
+    "latches": 0,
+    "nIn": 2,
+    "nOut": 1,
+    "exec256": 30,
+    "gasPerGate": 30.0,
+    "tx256": 23560,
+    "txPerInstance": 92.0,
+    "procStepTx": 48523,
+    "procExec": 26642,
+    "txRatio": 527,
+    "execRatio": 227345,
+    "codeBytes": 13,
+    "segments": 1,
+    "allLanes": true,
+    "chainLanes": true,
+    "predErr": 0.0,
+    "fork": 134694820,
+    "ops": {
+     "AND": 1,
+     "OR": 0,
+     "XOR": 0,
+     "NOT": 1
+    }
+   }
+  ],
+  "summary": {
+   "packages": 20,
+   "allOk": true,
+   "maxPredictionErrPct": 0.0,
+   "minRatio": 54547,
+   "maxCodeBytes": 24440,
+   "minTxRatio": 527,
+   "split": []
+  },
+  "forks": [
+   134694820,
+   134694956,
+   134695077
+  ],
+  "meter1FullSession": {
+   "beats": 1520,
+   "ok": true
+  },
+  "aggGasPerNand": 9.12
+ },
+ "native": {
+  "rows": {
+   "rtl/meter1": [
+    {
+     "N": 1,
+     "native": 22599.0,
+     "evm256": 39570.0,
+     "processor": 999397,
+     "nativeExecShare": 0.051,
+     "nativeFloor": null
+    },
+    {
+     "N": 4,
+     "native": 5865.0,
+     "evm256": 9975.0,
+     "processor": 999397,
+     "nativeExecShare": 0.082,
+     "nativeFloor": null
+    },
+    {
+     "N": 16,
+     "native": 1812.7,
+     "evm256": 2540.6,
+     "processor": 999397,
+     "nativeExecShare": 0.227,
+     "nativeFloor": null
+    },
+    {
+     "N": 64,
+     "native": 802.6,
+     "evm256": 695.2,
+     "processor": 999397,
+     "nativeExecShare": 0.493,
+     "nativeFloor": null
+    },
+    {
+     "N": 128,
+     "native": 633.9,
+     "evm256": 384.8,
+     "processor": 999397,
+     "nativeExecShare": 0.62,
+     "nativeFloor": null
+    },
+    {
+     "N": 256,
+     "native": 551.3,
+     "evm256": 232.7,
+     "processor": 999397,
+     "nativeExecShare": 0.712,
+     "nativeFloor": null
+    },
+    {
+     "N": 512,
+     "native": 510.1,
+     "evm256": 232.2,
+     "processor": 999397,
+     "nativeExecShare": 0.77,
+     "nativeFloor": null
+    },
+    {
+     "N": 1024,
+     "native": 489.1,
+     "evm256": 232.3,
+     "processor": 999397,
+     "nativeExecShare": 0.802,
+     "nativeFloor": null
+    }
+   ],
+   "rtl/run16": [
+    {
+     "N": 1,
+     "native": 23445.0,
+     "evm256": 63250.0,
+     "processor": 2161507,
+     "nativeExecShare": 0.081,
+     "nativeFloor": null
+    },
+    {
+     "N": 4,
+     "native": 7132.8,
+     "evm256": 16127.5,
+     "processor": 2161507,
+     "nativeExecShare": 0.222,
+     "nativeFloor": null
+    },
+    {
+     "N": 16,
+     "native": 3108.2,
+     "evm256": 4208.1,
+     "processor": 2161507,
+     "nativeExecShare": 0.499,
+     "nativeFloor": null
+    },
+    {
+     "N": 64,
+     "native": 2104.4,
+     "evm256": 1303.3,
+     "processor": 2161507,
+     "nativeExecShare": 0.732,
+     "nativeFloor": null
+    },
+    {
+     "N": 128,
+     "native": 1938.1,
+     "evm256": 816.9,
+     "processor": 2161507,
+     "nativeExecShare": 0.794,
+     "nativeFloor": null
+    },
+    {
+     "N": 256,
+     "native": 1855.0,
+     "evm256": 575.3,
+     "processor": 2161507,
+     "nativeExecShare": 0.829,
+     "nativeFloor": null
+    },
+    {
+     "N": 512,
+     "native": 1814.0,
+     "evm256": 575.7,
+     "processor": 2161507,
+     "nativeExecShare": 0.848,
+     "nativeFloor": null
+    },
+    {
+     "N": 1024,
+     "native": 1792.7,
+     "evm256": 575.2,
+     "processor": 2161507,
+     "nativeExecShare": 0.858,
+     "nativeFloor": null
+    }
+   ]
+  },
+  "forks": [
+   134695188,
+   134695251,
+   134695315
+  ],
+  "txFormulaMaxErrPct": 0.0,
+  "fit": {
+   "rtl/meter1": null,
+   "rtl/run16": null
+  },
+  "keys": {
+   "rtl/meter1": [
+    "package",
+    "beats",
+    "instances",
+    "nativeContract",
+    "nativeAllInstancesEqualC",
+    "nativeBad",
+    "evm256MeasuredBeatEqualC",
+    "breakEven",
+    "processorStepTx"
+   ],
+   "rtl/run16": [
+    "package",
+    "beats",
+    "instances",
+    "nativeContract",
+    "nativeAllInstancesEqualC",
+    "nativeBad",
+    "evm256MeasuredBeatEqualC",
+    "breakEven",
+    "processorStepTx"
+   ]
+  }
+ },
+ "evm256States": {
+  "demo/meter1": {
+   "zeroState": 46890,
+   "realState": 59490,
+   "randomWords": 93690,
+   "gates": 468
+  },
+  "demo/run16": {
+   "zeroState": 69580,
+   "realState": 137080,
+   "randomWords": 184450,
+   "gates": 965
+  },
+  "rtl/meter1": {
+   "zeroState": 46920,
+   "realState": 59550,
+   "randomWords": 93720,
+   "gates": 352
+  },
+  "rtl/run16": {
+   "zeroState": 69580,
+   "realState": 137110,
+   "randomWords": 184450,
+   "gates": 775
+  },
+  "rv32/core-a": {
+   "zeroState": 184270,
+   "realState": 184270,
+   "randomWords": 184450,
+   "gates": 4788
+  },
+  "rv32/core-b": {
+   "zeroState": 152390,
+   "realState": 152390,
+   "randomWords": 152450,
+   "gates": 475
+  },
+  "tap02/nand": {
+   "zeroState": 23560,
+   "realState": 23560,
+   "randomWords": 23530,
+   "gates": 1
+  },
+  "tap02/popcount8-3151": {
+   "zeroState": 31210,
+   "realState": 31210,
+   "randomWords": 31210,
+   "gates": 55
+  },
+  "tap02/ref-with-state": {
+   "zeroState": 22920,
+   "realState": 24780,
+   "randomWords": 24840,
+   "gates": 5
+  },
+  "tap02/toggle": {
+   "zeroState": 22570,
+   "realState": 23530,
+   "randomWords": 23560,
+   "gates": 4
+  },
+  "tapboy/adder8": {
+   "zeroState": 42670,
+   "realState": 42670,
+   "randomWords": 42700,
+   "gates": 71
+  },
+  "tapboy/alu": {
+   "zeroState": 73330,
+   "realState": 73330,
+   "randomWords": 73330,
+   "gates": 409
+  },
+  "tapboy/alusel": {
+   "zeroState": 83570,
+   "realState": 83570,
+   "randomWords": 83510,
+   "gates": 306
+  },
+  "tapboy/core-a": {
+   "zeroState": 49010,
+   "realState": 49010,
+   "randomWords": 49130,
+   "gates": 197
+  },
+  "tapboy/core-b": {
+   "zeroState": 103900,
+   "realState": 103900,
+   "randomWords": 104080,
+   "gates": 641
+  },
+  "tapboy/decode": {
+   "zeroState": 27370,
+   "realState": 27370,
+   "randomWords": 27370,
+   "gates": 55
+  },
+  "tapboy/mux8": {
+   "zeroState": 42700,
+   "realState": 42700,
+   "randomWords": 42700,
+   "gates": 25
+  },
+  "tapboy/outbuf": {
+   "zeroState": 33770,
+   "realState": 33770,
+   "randomWords": 33710,
+   "gates": 20
+  },
+  "tapboy/pcu": {
+   "zeroState": 58060,
+   "realState": 58060,
+   "randomWords": 57940,
+   "gates": 117
+  },
+  "tapboy/xor8": {
+   "zeroState": 32430,
+   "realState": 32430,
+   "randomWords": 32520,
+   "gates": 32
+  }
+ },
+ "equiv": {
+  "rows": [
+   {
+    "pkg": "rv32/core-a",
+    "step": 10992143,
+    "challenge": 11224584,
+    "commit": 45864,
+    "over": 232441,
+    "stake": 2400045,
+    "honestCanonical": true,
+    "honestActive": "Active",
+    "tamperedPhase": "Slashed",
+    "trapdoor": "Code(uint256,uint256)",
+    "other": null
+   },
+   {
+    "pkg": "demo/run16",
+    "step": 2579003,
+    "challenge": 2758470,
+    "commit": 45864,
+    "over": 179467,
+    "stake": 557844,
+    "honestCanonical": true,
+    "honestActive": "Active",
+    "tamperedPhase": "Slashed",
+    "trapdoor": "Code(uint256,uint256)",
+    "other": {
+     "package": "rtl/run16",
+     "auditCanonical": false
+    }
+   },
+   {
+    "pkg": "rtl/run16",
+    "step": 2151138,
+    "challenge": 2332073,
+    "commit": 45852,
+    "over": 180935,
+    "stake": 538096,
+    "honestCanonical": true,
+    "honestActive": "Active",
+    "tamperedPhase": "Slashed",
+    "trapdoor": "Code(uint256,uint256)",
+    "other": {
+     "package": "demo/run16",
+     "auditCanonical": false
+    }
+   },
+   {
+    "pkg": "tapboy/core-b",
+    "step": 1837422,
+    "challenge": 1995570,
+    "commit": 45864,
+    "over": 158148,
+    "stake": 442237,
+    "honestCanonical": true,
+    "honestActive": "Active",
+    "tamperedPhase": "Slashed",
+    "trapdoor": "Code(uint256,uint256)",
+    "other": null
+   },
+   {
+    "pkg": "demo/meter1",
+    "step": 1239267,
+    "challenge": 1372691,
+    "commit": 45864,
+    "over": 133424,
+    "stake": 401006,
+    "honestCanonical": true,
+    "honestActive": "Active",
+    "tamperedPhase": "Slashed",
+    "trapdoor": "Code(uint256,uint256)",
+    "other": {
+     "package": "rtl/meter1",
+     "auditCanonical": false
+    }
+   },
+   {
+    "pkg": "tapboy/alu",
+    "step": 1163434,
+    "challenge": 1308922,
+    "commit": 45864,
+    "over": 145488,
+    "stake": 362703,
+    "honestCanonical": true,
+    "honestActive": "Active",
+    "tamperedPhase": "Slashed",
+    "trapdoor": "Code(uint256,uint256)",
+    "other": null
+   },
+   {
+    "pkg": "rv32/core-b",
+    "step": 1160443,
+    "challenge": 1330195,
+    "commit": 45864,
+    "over": 169752,
+    "stake": 435384,
+    "honestCanonical": true,
+    "honestActive": "Active",
+    "tamperedPhase": "Slashed",
+    "trapdoor": "Code(uint256,uint256)",
+    "other": null
+   },
+   {
+    "pkg": "rtl/meter1",
+    "step": 977938,
+    "challenge": 1114923,
+    "commit": 45864,
+    "over": 136985,
+    "stake": 355089,
+    "honestCanonical": true,
+    "honestActive": "Active",
+    "tamperedPhase": "Slashed",
+    "trapdoor": "Code(uint256,uint256)",
+    "other": {
+     "package": "demo/meter1",
+     "auditCanonical": false
+    }
+   },
+   {
+    "pkg": "tapboy/alusel",
+    "step": 727169,
+    "challenge": 857976,
+    "commit": 45852,
+    "over": 130807,
+    "stake": 343707,
+    "honestCanonical": true,
+    "honestActive": "Active",
+    "tamperedPhase": "Slashed",
+    "trapdoor": "Code(uint256,uint256)",
+    "other": null
+   },
+   {
+    "pkg": "tapboy/core-a",
+    "step": 538125,
+    "challenge": 661283,
+    "commit": 45864,
+    "over": 123158,
+    "stake": 297840,
+    "honestCanonical": true,
+    "honestActive": "Active",
+    "tamperedPhase": "Slashed",
+    "trapdoor": "Code(uint256,uint256)",
+    "other": null
+   },
+   {
+    "pkg": "tapboy/pcu",
+    "step": 290046,
+    "challenge": 405268,
+    "commit": 45864,
+    "over": 115222,
+    "stake": 287499,
+    "honestCanonical": true,
+    "honestActive": "Active",
+    "tamperedPhase": "Slashed",
+    "trapdoor": "Code(uint256,uint256)",
+    "other": null
+   },
+   {
+    "pkg": "tapboy/adder8",
+    "step": 182602,
+    "challenge": 288989,
+    "commit": 45852,
+    "over": 106387,
+    "stake": 273970,
+    "honestCanonical": true,
+    "honestActive": "Active",
+    "tamperedPhase": "Slashed",
+    "trapdoor": "Code(uint256,uint256)",
+    "other": {
+     "package": "tapboy/mux8",
+     "auditCanonical": false
+    }
+   },
+   {
+    "pkg": "tapboy/decode",
+    "step": 145561,
+    "challenge": 243267,
+    "commit": 45864,
+    "over": 97706,
+    "stake": 272898,
+    "honestCanonical": true,
+    "honestActive": "Active",
+    "tamperedPhase": "Slashed",
+    "trapdoor": "Code(uint256,uint256)",
+    "other": null
+   },
+   {
+    "pkg": "tap02/popcount8-3151",
+    "step": 142707,
+    "challenge": 240300,
+    "commit": 45864,
+    "over": 97593,
+    "stake": 303642,
+    "honestCanonical": true,
+    "honestActive": "Active",
+    "tamperedPhase": "Slashed",
+    "trapdoor": "Code(uint256,uint256)",
+    "other": null
+   },
+   {
+    "pkg": "tapboy/xor8",
+    "step": 92593,
+    "challenge": 191948,
+    "commit": 45864,
+    "over": 99355,
+    "stake": 262773,
+    "honestCanonical": true,
+    "honestActive": "Active",
+    "tamperedPhase": "Slashed",
+    "trapdoor": "Code(uint256,uint256)",
+    "other": null
+   },
+   {
+    "pkg": "tapboy/mux8",
+    "step": 79021,
+    "challenge": 184286,
+    "commit": 45864,
+    "over": 105265,
+    "stake": 268678,
+    "honestCanonical": true,
+    "honestActive": "Active",
+    "tamperedPhase": "Slashed",
+    "trapdoor": "Code(uint256,uint256)",
+    "other": {
+     "package": "tapboy/adder8",
+     "auditCanonical": false
+    }
+   },
+   {
+    "pkg": "tap02/ref-with-state",
+    "step": 71393,
+    "challenge": 165913,
+    "commit": 45864,
+    "over": 94520,
+    "stake": 258077,
+    "honestCanonical": true,
+    "honestActive": "Active",
+    "tamperedPhase": "Slashed",
+    "trapdoor": "Code(uint256,uint256)",
+    "other": null
+   },
+   {
+    "pkg": "tapboy/outbuf",
+    "step": 66457,
+    "challenge": 166854,
+    "commit": 45864,
+    "over": 100397,
+    "stake": 260806,
+    "honestCanonical": true,
+    "honestActive": "Active",
+    "tamperedPhase": "Slashed",
+    "trapdoor": "Code(uint256,uint256)",
+    "other": null
+   },
+   {
+    "pkg": "tap02/toggle",
+    "step": 27620,
+    "challenge": 119864,
+    "commit": 45864,
+    "over": 92244,
+    "stake": 257197,
+    "honestCanonical": true,
+    "honestActive": "Active",
+    "tamperedPhase": "Slashed",
+    "trapdoor": "Code(uint256,uint256)",
+    "other": null
+   },
+   {
+    "pkg": "tap02/nand",
+    "step": 18772,
+    "challenge": 110659,
+    "commit": 45864,
+    "over": 91887,
+    "stake": 256954,
+    "honestCanonical": true,
+    "honestActive": "Active",
+    "tamperedPhase": "Slashed",
+    "trapdoor": "Code(uint256,uint256)",
+    "other": null
+   }
+  ],
+  "summary": {
+   "packages": 20,
+   "allOk": true,
+   "tamperedSlashed": 20,
+   "honestSlashed": 0,
+   "trapdoorsRefused": 20,
+   "maxChallengeGas": 11224584,
+   "maxChallengePackage": "rv32/core-a",
+   "maxStakeGas": 2400045,
+   "gasSweepsAllFailed": 20,
+   "otherPackageFlagged": 6,
+   "otherPackageTried": 6
+  },
+  "forks": [
+   134695373,
+   134695548,
+   134695728
+  ],
+  "deployGas": 2414938
+ },
+ "batch": {
+  "rows": [
+   {
+    "pkg": "demo/meter1",
+    "K": 32,
+    "nIn": 8,
+    "nState": 49,
+    "segments": 1,
+    "viaTapBatch": 46.16,
+    "direct": 45.96,
+    "floorBinds": true,
+    "predErr": 0.0,
+    "lateFaultBeat": 4,
+    "slashed": "Slashed"
+   },
+   {
+    "pkg": "demo/run16",
+    "K": 32,
+    "nIn": 8,
+    "nState": 120,
+    "segments": 1,
+    "viaTapBatch": 61.57,
+    "direct": 55.65,
+    "floorBinds": false,
+    "predErr": 0.0,
+    "lateFaultBeat": 35,
+    "slashed": "Slashed"
+   },
+   {
+    "pkg": "rtl/meter1",
+    "K": 32,
+    "nIn": 8,
+    "nState": 49,
+    "segments": 1,
+    "viaTapBatch": 46.17,
+    "direct": 45.97,
+    "floorBinds": true,
+    "predErr": 0.0,
+    "lateFaultBeat": 4,
+    "slashed": "Slashed"
+   },
+   {
+    "pkg": "rtl/run16",
+    "K": 32,
+    "nIn": 8,
+    "nState": 120,
+    "segments": 1,
+    "viaTapBatch": 59.66,
+    "direct": 55.52,
+    "floorBinds": true,
+    "predErr": 0.0,
+    "lateFaultBeat": 35,
+    "slashed": "Slashed"
+   },
+   {
+    "pkg": "tap02/ref-with-state",
+    "K": 32,
+    "nIn": 1,
+    "nState": 2,
+    "segments": 1,
+    "viaTapBatch": 9.65,
+    "direct": 7.9,
+    "floorBinds": true,
+    "predErr": 0.0,
+    "lateFaultBeat": 0,
+    "slashed": "Slashed"
+   },
+   {
+    "pkg": "tap02/toggle",
+    "K": 32,
+    "nIn": 1,
+    "nState": 1,
+    "segments": 1,
+    "viaTapBatch": 9.48,
+    "direct": 7.75,
+    "floorBinds": true,
+    "predErr": 0.0,
+    "lateFaultBeat": 0,
+    "slashed": "Slashed"
+   },
+   {
+    "pkg": "rtl/meter1:800",
+    "K": 32,
+    "nIn": 8,
+    "nState": 49,
+    "segments": 3,
+    "viaTapBatch": 49.58,
+    "direct": 45.97,
+    "floorBinds": true,
+    "predErr": 0.0,
+    "lateFaultBeat": 4,
+    "slashed": "Slashed"
+   }
+  ],
+  "summary": {
+   "packages": 7,
+   "allOk": true,
+   "tamperedSlashed": 7,
+   "honestSlashed": 0,
+   "maxPredictionErrPct": 0.0,
+   "meter1": {
+    "viaTapBatchPerInstanceBeat": 46.17,
+    "driverDirectPerInstanceBeat": 45.97
+   }
+  },
+  "fork": 134695902,
+  "native": {
+   "fork": 134696091,
+   "package": "rtl/meter1",
+   "contract": "Meter1MultiNative",
+   "rows": [
+    {
+     "N": 256,
+     "K": 32,
+     "allEqualC": true,
+     "txGas": 3799444,
+     "perInstanceBeat": 463.8,
+     "floorPerInstanceBeat": 47.21,
+     "calldataBytes": 10304
+    },
+    {
+     "N": 1024,
+     "K": 32,
+     "allEqualC": true,
+     "txGas": 15089608,
+     "perInstanceBeat": 460.5,
+     "floorPerInstanceBeat": 45.26,
+     "calldataBytes": 41024
+    }
+   ],
+   "ok": true
+  }
+ },
+ "conformance": {
+  "meta": {
+   "beats": 1000,
+   "legs": [
+    "ref",
+    "js",
+    "c",
+    "chain",
+    "model"
+   ],
+   "time": "2026-11-20T20:22:54+0800",
+   "fork": {
+    "upstream": "bsc-rpc.publicnode.com",
+    "block": 134694505,
+    "chainId": 56
+   },
+   "processor": "0xb1024b89886B9a34Aa4ff5F31C411D708b20a14C"
+  },
+  "packages": 20,
+  "allOk": true,
+  "sample": {
+   "package": "demo/meter1",
+   "id": "0xcea1d43d0dbb89c91c251cd1e7ec0e197205ed8bb2328379ba9585d01707d73d",
+   "beats": 1520,
+   "flat": {
+    "NAND": 468,
+    "LATCH": 49,
+    "bytes": 3488,
+    "outputBuffer": 0
+   },
+   "chain": {
+    "circuitId": 18387,
+    "nIn": 8,
+    "nOut": 49,
+    "nState": 49,
+    "gateCount": 517,
+    "deployed": {
+     "demo/meter1": {
+      "id": 18387,
+      "gasUsed": 1652982,
+      "burn": {
+       "NAND": 468,
+       "LATCH": 49
+      },
+      "bytes": 3472
+     }
+    },
+    "stepGas": 1264913
+   },
+   "layoutCheck": {
+    "gateCount": true,
+    "nState": true
+   },
+   "canonical": "chain",
+   "legs": {
+    "chain": {
+     "sha256": "0xaa7b2132f6d2c24bdf0f1ccc4b69cc6d691672560c1a8d84bb54a05904c7c3ba",
+     "firstDiff": null
+    },
+    "ref": {
+     "sha256": "0xaa7b2132f6d2c24bdf0f1ccc4b69cc6d691672560c1a8d84bb54a05904c7c3ba",
+     "firstDiff": null
+    },
+    "js": {
+     "sha256": "0xaa7b2132f6d2c24bdf0f1ccc4b69cc6d691672560c1a8d84bb54a05904c7c3ba",
+     "firstDiff": null
+    },
+    "c": {
+     "sha256": "0xaa7b2132f6d2c24bdf0f1ccc4b69cc6d691672560c1a8d84bb54a05904c7c3ba",
+     "firstDiff": null
+    },
+    "c-tampered": {
+     "sha256": "0x81ff59a32fed0f499ec3904a9386dff69d4e9712f2b8429780f808b066304457",
+     "firstDiff": 0
+    }
+   },
+   "ok": true,
+   "seconds": 8.6
+  }
+ }
+}

@@ -1,0 +1,202 @@
+{
+ "demo/meter1": {
+  "contentId": "0xcea1d43d0dbb89c91c251cd1e7ec0e197205ed8bb2328379ba9585d01707d73d",
+  "contracts": [
+   {
+    "bytes": 1353,
+    "keccak256": "0xfde8e6a10313c7c499e6b0f6036ff10cb837183325f97067a6b8a6fa16e9e156",
+    "sha256": "583f6f167228532bbe7355bd57d3c59cee8595f614c796debb2fe5cb917a1e8a"
+   }
+  ]
+ },
+ "demo/run16": {
+  "contentId": "0xa22a7362e4d817e0304f6a38b6cc78f24f4a14f19bf2e0916e7f1f2c5da68edb",
+  "contracts": [
+   {
+    "bytes": 3642,
+    "keccak256": "0x228838949b0771f476dd4f9a29676a6ac194dcd7d85cd9cbf43aef14c715d0f9",
+    "sha256": "d13dfc77a45a2d61ddc0c99a46c4c490178e74a20e00e3ae144a6b365863319d"
+   }
+  ]
+ },
+ "rtl/meter1": {
+  "contentId": "0x562cf2383348948d393c62e0e5233f0d99f68bdd7b33b41b3c099e9044d515f4",
+  "contracts": [
+   {
+    "bytes": 1259,
+    "keccak256": "0x6db8beb8b24c780b6711ff0a00545d58a328c0a21d9af809135330e5d450a343",
+    "sha256": "1ae8e8e299b66813e3898b3a2814ded418204642a8dda561f6b499fcc35ef8f2"
+   }
+  ]
+ },
+ "rtl/run16": {
+  "contentId": "0x6c5c8afe5ad17c54df4542ae1e00569f6cbeec09c04c72638fbf70c1907b53fb",
+  "contracts": [
+   {
+    "bytes": 3360,
+    "keccak256": "0xeb1b0149d1b1a02b709e6971430a3eb870b9f066845b6a2c44ec9b5eb1deb279",
+    "sha256": "326d929505f5b2a6060b372a04f03b0527e58f33257d9508cad68c37bba2d2f9"
+   }
+  ]
+ },
+ "rv32/core-a": {
+  "contentId": "0x3b5be412ee634380cb6dbec1069a96038ecc6f1b085aeee718c05c7c2dbf377b",
+  "contracts": [
+   {
+    "bytes": 24440,
+    "keccak256": "0x169c1a98636eb3ebc8b004b7b62522d6e32020fbafcdfca4d0af100d74f1522a",
+    "sha256": "823f992c9b63c8570b7df1abe5d77b583b1b7f789d8c503a500ef0d73792925e"
+   }
+  ]
+ },
+ "rv32/core-b": {
+  "contentId": "0xcd7adf66e7720df21d24d0013b5c2f5e587ef8b9e23653623d4505fa87adc43a",
+  "contracts": [
+   {
+    "bytes": 2184,
+    "keccak256": "0xe107beaa4820ee0f56029e128fe2522add9357ca1c9c229ffd16e73330929843",
+    "sha256": "916d5e12ef4f0865d9a752ccaa2921dcadcfa8105346ff8bf986748525fde5b6"
+   }
+  ]
+ },
+ "tap02/nand": {
+  "contentId": "0x1512eb4f4d8f99c377db27228dc77417c04ece08c161870e217c5cd7abb0f752",
+  "contracts": [
+   {
+    "bytes": 13,
+    "keccak256": "0xa848147bba4707caaf527226ab50b9748207de9f94ac991df925607e0d655d28",
+    "sha256": "898e274ecbe352a5fab1fe0ece596408a2d5bd0e3b915e06385ce342f9fb4beb"
+   }
+  ]
+ },
+ "tap02/popcount8-3151": {
+  "contentId": "0x37b7a189761132c12e24437f804499574b9564d0f2551cc14424b4dd4adbdaa8",
+  "contracts": [
+   {
+    "bytes": 127,
+    "keccak256": "0xe1ad8fc5079bf098d416a868437d1dee44eed1c4bc4e8934b2754647b96b3916",
+    "sha256": "fbf66317e527d374d54f5084f851dbd4fb29ffd5ce067e88f762b6ba3ec29065"
+   }
+  ]
+ },
+ "tap02/ref-with-state": {
+  "contentId": "0xc4efb7fdba1b166fa720404d955be318623767a76880c065e8f661a0a93c83f9",
+  "contracts": [
+   {
+    "bytes": 25,
+    "keccak256": "0xb7b8e98487b640db68f0d8fee4011ec42b5655153d550aaa82c2dc760c1e11a2",
+    "sha256": "c331cf34a49de6db0f4fe51c52996a4b04ee0792b34efa7f678faa1d28c0641f"
+   }
+  ]
+ },
+ "tap02/toggle": {
+  "contentId": "0x1f77d025a575a2cb675b3c601d32a2eaf5393e2d0e61f40940f2f11bd64ee499",
+  "contracts": [
+   {
+    "bytes": 16,
+    "keccak256": "0xc653a693e4cfface7ae0b20596fe0657ce78ad084599a00a796a853323742073",
+    "sha256": "690c2f61f1e828cc03f6bf3fd478ab1f64f3d16ff57579f052fbff23ad7050e7"
+   }
+  ]
+ },
+ "tapboy/adder8": {
+  "contentId": "0x0ac1b2f191056d353c4930e76bc23d2f9086ea4c8033e662df5afcda1a2c867a",
+  "contracts": [
+   {
+    "bytes": 203,
+    "keccak256": "0xeb24654638a26ede6049903c74869d72ee9e58d6246e0e4ef87d080995fd8024",
+    "sha256": "91d159c3a65bbd320d3669273c62d673d07fe3d848fc8b0c75d41fda080b0adc"
+   }
+  ]
+ },
+ "tapboy/alu": {
+  "contentId": "0x95b6ec135ccdc6754fbdb0e50a2ac264e43aa421757580e8af9238cdc0560716",
+  "contracts": [
+   {
+    "bytes": 1255,
+    "keccak256": "0x3284c3b4380bbc100470c09ea0c77b5b23aed93713f4cafe4e2f6752ae7e217c",
+    "sha256": "f5fbe3f06cdc84be2b7af1825614553d428800660c79b13fdc9039bfd521a243"
+   }
+  ]
+ },
+ "tapboy/alusel": {
+  "contentId": "0xebaf714ac9cdd6826d4874c27f54622994a7c797eb7c8b005fd9dd596545df7d",
+  "contracts": [
+   {
+    "bytes": 1035,
+    "keccak256": "0x5a5d1dd045c5e5a80d51e9ea33aabfd8966c751bdf9a0424b0457ca693f20775",
+    "sha256": "d7b8da6ee826d91f4843b1bedb3c88fb852df909b2b505be5ace46844cb5b04f"
+   }
+  ]
+ },
+ "tapboy/core-a": {
+  "contentId": "0xa6d517eabc0488d94b2b178723045bd5c9de5f498142e75b9cb8fe504bd078e5",
+  "contracts": [
+   {
+    "bytes": 483,
+    "keccak256": "0x8904fe6ae2239e81ea45952665b7878ba6f5d6f64245cb047a99e2cdb20b89df",
+    "sha256": "1e434209c0e5263c477c5e2e925091ef02b49f932e146bdc9229fc568489917a"
+   }
+  ]
+ },
+ "tapboy/core-b": {
+  "contentId": "0x17a5aa16df88744c28494d9e4abf202e5ad8e20241ebccd92f6ea04d7677c207",
+  "contracts": [
+   {
+    "bytes": 1765,
+    "keccak256": "0x646e15d71bb4fa5949ea38403fbfec2263fa668695a6e2a2aa0c67ebc67c6247",
+    "sha256": "6e749e0e713fa29d5f7bde8262e5605e8f6ff62e67098acac5096fff45009999"
+   }
+  ]
+ },
+ "tapboy/decode": {
+  "contentId": "0x4976ac27824cb92f0cd3f6ff6710a6bd4438cab6b5e64752c0f1dcfefdcb286b",
+  "contracts": [
+   {
+    "bytes": 172,
+    "keccak256": "0x7b425535ff01849260ccb072fb5d99f236c83ecf1f5d3087e4644e520c31c8cf",
+    "sha256": "782394c0eb405e967b315dd9354798d1c9e49908d3ef02306854060be9f05acf"
+   }
+  ]
+ },
+ "tapboy/mux8": {
+  "contentId": "0x236b22209a9802056b2fe9d2e70f443394a762bf9850e8a15eae39d6a5a44234",
+  "contracts": [
+   {
+    "bytes": 150,
+    "keccak256": "0x68c7b0e1bdcaab52604a5e0187925403462935e1db8a7de8b88570a689d2b4c2",
+    "sha256": "d9b2e0c6cdbad64fc3805fbc05cc9dcd1e153c04ed3b56a25cdabfd5d19d5ebe"
+   }
+  ]
+ },
+ "tapboy/outbuf": {
+  "contentId": "0xad7cac161cc091e811bef853796dd592dcb2a208109e121bff6b4873ecca3e91",
+  "contracts": [
+   {
+    "bytes": 67,
+    "keccak256": "0x20bbce5322654248f448bad63daf98fbf4441acd5099eaa9f30bc5ad366d6b55",
+    "sha256": "ce88dc0fdebc8689a9b53d436e10bb8bbeaf4ff4350a61caccb355520eff78b2"
+   }
+  ]
+ },
+ "tapboy/pcu": {
+  "contentId": "0xfb97216ade67e766ea0b3a140350fa72a308fbd549421cc6519500432541ce77",
+  "contracts": [
+   {
+    "bytes": 325,
+    "keccak256": "0xce9abb9925ba216cc74e310d4a65825d35f937ef0bfe29cae7ef80a4e322fc8c",
+    "sha256": "88cda64d0205121fc3e52de1aa0542f1a49ab5c6a1c345f430215f47c53b5bda"
+   }
+  ]
+ },
+ "tapboy/xor8": {
+  "contentId": "0x3f67faa1c8cc395108f864a282fe8ef36dfc644e84753e75fa1a10ab0b9ff0be",
+  "contracts": [
+   {
+    "bytes": 91,
+    "keccak256": "0x1c255a380e2cdf64512c01f5d348858e5ece52eca2775263ba3aae63e7297a1c",
+    "sha256": "016558bad82674636fe1f32d2ad82a54aa9b705ba70835b1f95b2f7d9f4bb4ae"
+   }
+  ]
+ }
+}

@@ -1,0 +1,26 @@
+{
+  "fork": 134696091,
+  "package": "rtl/meter1",
+  "contract": "Meter1MultiNative",
+  "rows": [
+    {
+      "N": 256,
+      "K": 32,
+      "allEqualC": true,
+      "txGas": 3799444,
+      "perInstanceBeat": 463.8,
+      "floorPerInstanceBeat": 47.21,
+      "calldataBytes": 10304
+    },
+    {
+      "N": 1024,
+      "K": 32,
+      "allEqualC": true,
+      "txGas": 15089608,
+      "perInstanceBeat": 460.5,
+      "floorPerInstanceBeat": 45.26,
+      "calldataBytes": 41024
+    }
+  ],
+  "ok": true
+}
