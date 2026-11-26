@@ -1,0 +1,74 @@
+# keccak_chain (leanSeal ASIC tweet) -> TUDA / tappkg      branch research/leanseal, local only
+# source: transcribed from the image in Vitalik Buterin's 26 Nov 2026 tweet
+#         'leanSeal ASIC in 240 lines of Verilog'; not present in github.com/leanEthereum/leanSeal @18fe786
+
+$ shasum -a 256 ../ext/leanseal-tweet/*.v
+aeb6a8fd93b8934e43b159cd07910856cd8d41b5aea19c43ee0244291e5eefa9  keccak_chain.v
+349e8901f6560dfb4298d1494bd46d4c47de37cfec5a7df786f38ff2df9afa3f  keccak_f.v
+
+$ python3 research/leanseal/synth_rounds.py 1
+tappkg.compile.CompileError: unsupported cell $scopeinfo (u); only NAND/NOT logic and posedge DFFs map to TAP-02
+# fix: tappkg/compile.py skips yosys $scopeinfo (no logic)
+
+$ python3 research/leanseal/synth_rounds.py 1
+{"ROUNDS": 1, "yosysSeconds": 3.5, "yosysPeakRSSMB": 180.2, ... "NAND": 42546, "LATCH": 1678, ... "nandDepth": 78, ...}
+$ for r in 2 3 4 6 8 12; do python3 research/leanseal/synth_rounds.py $r; done      # trimmed to 2 and 4
+{"ROUNDS": 2, "yosysSeconds": 6.8, "yosysPeakRSSMB": 256.6, ... "NAND": 73123, "LATCH": 1685, ... "nandDepth": 76, ...}
+{"ROUNDS": 4, "yosysSeconds": 21.4, "yosysPeakRSSMB": 471.1, ... "NAND": 133179, "LATCH": 1699, ... "nandDepth": 115, ...}
+$ python3 research/leanseal/synth_rounds.py 24
+{"ROUNDS": 24, "yosysSeconds": 93.8, "yosysPeakRSSMB": 1499.9, ... "NAND": 570638, "LATCH": 385, ... "nandDepth": 467, ...}
+
+$ python3 -m tappkg build ./research/leanseal/pkg_r1
+./research/leanseal/pkg_r1 nIn 272 nOut 258 NAND 42546 LATCH 1678 buf  11  ~gas tapeout 124.03M step 102.69M  OVER BSC tx cap: tapeout,step
+
+$ python3 research/leanseal/check_chain.py ./research/leanseal/pkg_r1 1          # first version: no rst beat
+BAD d=0 w=32 seed=0x0.. done@[24] result=b2e3593947047002.. ref=290decd9548b62a8..
+$ python3 research/leanseal/diag_noreset.py ./research/leanseal/pkg_r1
+no-reset d=0 w=32 seed=0x0: netlist=b2e3593947047002.. keccak(RC0=0 in first round)=b2e3593947047002.. EQUAL
+4/4 no-reset outputs explained by 'first round RC = 0'
+# (later generalised: diag_noreset.py PKG ROUNDS -> 4/4 for ROUNDS 1, 2, 4, 24)
+# yosys made rc_tab a ROM with an un-initialised read register; one rst beat loads it
+
+$ python3 research/leanseal/check_chain.py ./research/leanseal/pkg_r1 1
+OK  d=0 w=32 seed=0x0.. done@[25] result=290decd9548b62a8.. ref=290decd9548b62a8..
+OK  d=3 w= 1 seed=0x553138ea2d.. done@[193] result=db00000000000000.. ref=db00000000000000..
+OK  d=8 w=16 seed=0x8525e3629e.. done@[6145] result=b40e17266e9b62d5.. ref=b40e17266e9b62d5..
+21/21 match reference Keccak-256 chain (1.8 s)
+# same 21/21 for ROUNDS=2, 4, 24
+
+$ python3 research/leanseal/evm_r1.py compile ./research/leanseal/pkg_r1 research/leanseal/out/evm_r1.pkl
+segment bytes: [20888, 20604, 20516, 25462, 20756, 20207, 24479, 20796, 24456, 24485, 18081]
+# 25462 > EIP-170 24576, no error raised -> fix in tappkg/evm256.py _cuts_slots, then the same command again:
+$ python3 research/leanseal/evm_r1.py compile ./research/leanseal/pkg_r1 research/leanseal/out/evm_r1.pkl
+segment bytes: [20888, 20604, 20516, 16533, 20817, 20153, 24471, 20783, 24478, 24551, 17851]
+ "routerBytes": 442, "maxCodeBytes": 24551, "compileSeconds": 30.2, "predictedExecGasZeroBeat": 588078
+
+$ anvil --port 18646 --silent --gas-limit 100000000 &      # plain local anvil, chainId 31337
+$ python3 research/leanseal/evm_r1.py run ./research/leanseal/pkg_r1 research/leanseal/out/evm_r1.pkl http://127.0.0.1:18646 research/leanseal/out/evm_r1_run.json
+deployed 11 segments + router: create gas max 5,355,688, total 50,770,754 (0s)
+ran 52 beats x 256 lanes (4s)
+ "lanesEqualScalarC": 256,
+ "lanesEqualKeccak256": 256,
+ "lane5": { "evm256": "be7d6ec6...647c7c67", "evmKECCAK256opcode": "be7d6ec6...647c7c67", "equal": true },
+ "execGasPerBeat256": { "2": { "measured": 588078, "minievm": 588078 } },
+ "txGasPerBeat256_estimateGas_beat2": 2182530,
+
+$ cast keccak $(cast keccak 0x44448a516a91568ebfb28452e19f96f0e68e1b5467c01a9afdd3c714f9eaaed2)
+0xbe7d6ec69bcd42056ede8890af07ff0a9616836b5ecc1608640f0739647c7c67
+
+$ LS_ROUNDS=24 LS_DEPTH=2 python3 research/leanseal/evm_r1.py run ./research/leanseal/out/pkg_r24 research/leanseal/out/evm_r24.pkl http://127.0.0.1:18646 research/leanseal/out/evm_r24_run.json
+deployed 98 segments + router: create gas max 5,362,050, total 481,004,297 (1s)
+ "lanesEqualScalarC": 256, "lanesEqualKeccak256": 256, "maxSegmentBytes": 24570,
+ "execGasPerBeat256": { "2": { "measured": 5057630, "minievm": 5057630 } },
+
+$ python3 research/leanseal/dispute_est.py ./research/leanseal/pkg_r1 4 research/leanseal/out/dispute_r1.json   # ESTIMATE, nothing sent
+./research/leanseal/pkg_r1：分块声明（自动，每块最多 750 个源门；flat step ~102,687,469 gas is over the registry step budget）
+  42546 门切成 86 块，每拍线值 F 1566 字节；每笔交易的目标 3.50M（预测，约 ±7%）
+ "heaviestBlock": { "gates": 1154, "nIn": 167, "nOut": 251, "step": 2860803, "resolveBlock": 3106123 }
+# d T treeDepth descent bisect binaryTotal kary32Rounds kary32+reveal+gateLevelTotal claimGas
+4 387 9 9 9 5715683 2 1382234 746915
+20 25165827 25 25 25 10009123 5 2021234 31049266478
+30 25769803779 35 35 35 12916123 7 2447234 31794102521461
+$ python3 -m tappkg run ./research/leanseal/pkg_r1 --verify --estimate-only --inputs research/leanseal/out/inputs_d4.bin
+链下运行：387 拍（输入：research/leanseal/out/inputs_d4.bin (387 beats)），trace root 0x2766a4ebbd7f0d64…
+  42546 门切成 86 块，每拍线值 F 1566 字节；每笔交易的目标 3.50M（预测，约 ±7%）

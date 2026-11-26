@@ -1,0 +1,640 @@
+{
+ "experiment": "keccak_chain (leanSeal ASIC tweet) through TUDA / tappkg",
+ "upstream": {
+  "source": "transcribed from the image in Vitalik Buterin's 26 Nov 2026 tweet 'leanSeal ASIC in 240 lines of Verilog'; not present in github.com/leanEthereum/leanSeal @18fe786",
+  "files": {
+   "keccak_f.v": {
+    "sha256": "349e8901f6560dfb4298d1494bd46d4c47de37cfec5a7df786f38ff2df9afa3f",
+    "lines": 122,
+    "path": "../ext/leanseal-tweet/keccak_f.v"
+   },
+   "keccak_chain.v": {
+    "sha256": "aeb6a8fd93b8934e43b159cd07910856cd8d41b5aea19c43ee0244291e5eefa9",
+    "lines": 117,
+    "path": "../ext/leanseal-tweet/keccak_chain.v"
+   }
+  },
+  "vendored": false,
+  "githubRepo": {
+   "url": "https://github.com/leanEthereum/leanSeal",
+   "commit": "18fe7863b2268d061b89a2e6274eb10065cb2ea6",
+   "license": "MIT OR Apache-2.0",
+   "containsVerilog": false,
+   "checked": "find *.v/*.sv at HEAD and git log --all --diff-filter=AD over full history (89 commits): none"
+  }
+ },
+ "ours": {
+  "branch": "research/leanseal",
+  "baseCommit": "60271ea",
+  "codeCommit": "419de40",
+  "codeCommitNote": "tappkg code as measured; scripts/write-up revised in later commits on this branch (see git log)",
+  "wrapper": "research/leanseal/pkg_r1/src/leanseal_top.v (ours: ROUNDS via define, FIRST_FULL=1)",
+  "toolchainChanges": [
+   "tappkg/compile.py: ignore yosys $scopeinfo cells (no logic; yosys 0.70 emits one per flattened instance; before: CompileError 'unsupported cell $scopeinfo')",
+   "tappkg/evm256.py _cuts_slots: re-check the size of the cut chosen inside the window (before: segment 3 was 25,462 B > EIP-170 24,576 with no error)"
+  ]
+ },
+ "tools": {
+  "yosys": "0.70+post (git 0c11ea0)",
+  "anvil": "1.9.0-Homebrew",
+  "cast": "1.9.0-Homebrew",
+  "python": "3.9.6",
+  "pycryptodome": "3.23.0",
+  "cc": "Apple clang 21.0.0"
+ },
+ "limits": {
+  "tapeoutPerCircuitGates": 7000,
+  "note": "tappkg.claim.MAX_GATES = 7,000 (brief said ~5,700); BSC tx cap 16,777,216; EIP-170 24,576"
+ },
+ "synthesis": [
+  {
+   "ROUNDS": 1,
+   "measured": true,
+   "NAND": 42546,
+   "LATCH": 1678,
+   "nandDepth": 78,
+   "yosysSeconds": 3.5,
+   "yosysPeakRSSMB": 180.2,
+   "lowerSeconds": 0.3,
+   "netlistBytes": 304534,
+   "netlistSha256": "0x580ca78a0fad26d4725a101f6774502a48c5961db34b914a0d72b3ac25c37881",
+   "outputBuffer": 11,
+   "NANDperHash": 42546,
+   "beatsPerHash": 24,
+   "gateBeatsPerHash": 1021104,
+   "overTapeoutPerCircuitLimit7000": true
+  },
+  {
+   "ROUNDS": 2,
+   "measured": true,
+   "NAND": 73123,
+   "LATCH": 1685,
+   "nandDepth": 76,
+   "yosysSeconds": 6.8,
+   "yosysPeakRSSMB": 256.6,
+   "lowerSeconds": 0.5,
+   "netlistBytes": 518601,
+   "netlistSha256": "0x17f6a43e7c068858ee613410b273b221defa531ac5194fd85fdf27e65666b4e4",
+   "outputBuffer": 11,
+   "NANDperHash": 73123,
+   "beatsPerHash": 12,
+   "gateBeatsPerHash": 877476,
+   "overTapeoutPerCircuitLimit7000": true
+  },
+  {
+   "ROUNDS": 3,
+   "measured": true,
+   "NAND": 102245,
+   "LATCH": 1692,
+   "nandDepth": 67,
+   "yosysSeconds": 12.7,
+   "yosysPeakRSSMB": 345.4,
+   "lowerSeconds": 0.7,
+   "netlistBytes": 722483,
+   "netlistSha256": "0xd7dc16dfee36b639f5163e0e6a0b8a0698266d677d0b12c8c8187bc34a5e12d9",
+   "outputBuffer": 5,
+   "NANDperHash": 102245,
+   "beatsPerHash": 8,
+   "gateBeatsPerHash": 817960,
+   "overTapeoutPerCircuitLimit7000": true
+  },
+  {
+   "ROUNDS": 4,
+   "measured": true,
+   "NAND": 133179,
+   "LATCH": 1699,
+   "nandDepth": 115,
+   "yosysSeconds": 21.4,
+   "yosysPeakRSSMB": 471.1,
+   "lowerSeconds": 0.9,
+   "netlistBytes": 939049,
+   "netlistSha256": "0x2b075de18323fc3de577746d5895f472b11cb9cef0d2633a96f58e6ad4958a4d",
+   "outputBuffer": 15,
+   "NANDperHash": 133179,
+   "beatsPerHash": 6,
+   "gateBeatsPerHash": 799074,
+   "overTapeoutPerCircuitLimit7000": true
+  },
+  {
+   "ROUNDS": 6,
+   "measured": true,
+   "NAND": 190486,
+   "LATCH": 1713,
+   "nandDepth": 121,
+   "yosysSeconds": 46.2,
+   "yosysPeakRSSMB": 559.6,
+   "lowerSeconds": 1.3,
+   "netlistBytes": 1340254,
+   "netlistSha256": "0x4214b40fbb5cd969aa11a11f05f1f52739ad0e1d6bc296af99cb9960e1782580",
+   "outputBuffer": 13,
+   "NANDperHash": 190486,
+   "beatsPerHash": 4,
+   "gateBeatsPerHash": 761944,
+   "overTapeoutPerCircuitLimit7000": true
+  },
+  {
+   "ROUNDS": 8,
+   "measured": true,
+   "NAND": 229640,
+   "LATCH": 1727,
+   "nandDepth": 165,
+   "yosysSeconds": 40.3,
+   "yosysPeakRSSMB": 699.1,
+   "lowerSeconds": 1.7,
+   "netlistBytes": 1614388,
+   "netlistSha256": "0x0687ee6ac7e03e02b037ad2885a88ebd72d9e748d2b21ca2fb5825713f5bc4bd",
+   "outputBuffer": 7,
+   "NANDperHash": 229640,
+   "beatsPerHash": 3,
+   "gateBeatsPerHash": 688920,
+   "overTapeoutPerCircuitLimit7000": true
+  },
+  {
+   "ROUNDS": 12,
+   "measured": true,
+   "NAND": 316637,
+   "LATCH": 1734,
+   "nandDepth": 244,
+   "yosysSeconds": 52.7,
+   "yosysPeakRSSMB": 956.7,
+   "lowerSeconds": 2.3,
+   "netlistBytes": 2223395,
+   "netlistSha256": "0x1b0981f12790f82df320f329607d99c3d18ff367f5ce4a2951e9e16f86ab7363",
+   "outputBuffer": 13,
+   "NANDperHash": 316637,
+   "beatsPerHash": 2,
+   "gateBeatsPerHash": 633274,
+   "overTapeoutPerCircuitLimit7000": true
+  },
+  {
+   "ROUNDS": 24,
+   "measured": true,
+   "NAND": 570638,
+   "LATCH": 385,
+   "nandDepth": 467,
+   "yosysSeconds": 93.8,
+   "yosysPeakRSSMB": 1499.9,
+   "lowerSeconds": 4.6,
+   "netlistBytes": 3996006,
+   "netlistSha256": "0x709df54dd2627e1324ff9fc2b0c4779be36f8edbcbcb15d5f83bcd3cd8fc496c",
+   "outputBuffer": 319,
+   "NANDperHash": 570638,
+   "beatsPerHash": 1,
+   "gateBeatsPerHash": 570638,
+   "overTapeoutPerCircuitLimit7000": true
+  }
+ ],
+ "functional": {
+  "reference": "pycryptodome Keccak-256 (Ethereum padding 0x01..0x80), keccak256(b'') = c5d24601...a470 asserted; tappkg.chain._keccak agrees",
+  "protocol": "beat 0 rst=1, beat 1 start=1 with seed/depth/wbytes, then idle; result read on the beat done=1",
+  "checks": {
+   "ROUNDS=1": {
+    "measured": true,
+    "withResetBeat": true,
+    "pass": 21,
+    "cases": 21,
+    "runner": "conform.run_c",
+    "netlistSha256": "0x580ca78a0fad26d4725a101f6774502a48c5961db34b914a0d72b3ac25c37881"
+   },
+   "ROUNDS=2": {
+    "measured": true,
+    "withResetBeat": true,
+    "pass": 21,
+    "cases": 21,
+    "runner": "conform.run_c",
+    "netlistSha256": "0x17f6a43e7c068858ee613410b273b221defa531ac5194fd85fdf27e65666b4e4"
+   },
+   "ROUNDS=4": {
+    "measured": true,
+    "withResetBeat": true,
+    "pass": 21,
+    "cases": 21,
+    "runner": "conform.run_c",
+    "netlistSha256": "0x2b075de18323fc3de577746d5895f472b11cb9cef0d2633a96f58e6ad4958a4d"
+   },
+   "ROUNDS=24": {
+    "measured": true,
+    "withResetBeat": true,
+    "pass": 21,
+    "cases": 21,
+    "runner": "conform.run_c",
+    "netlistSha256": "0x709df54dd2627e1324ff9fc2b0c4779be36f8edbcbcb15d5f83bcd3cd8fc496c"
+   },
+   "ROUNDS=1 C vs Python reference runner": {
+    "measured": true,
+    "pass": 4,
+    "cases": 4
+   }
+  },
+  "noResetFinding": {
+   "measured": true,
+   "what": "without a rst beat every ROUNDS variant (1, 2, 4, 24) gives a wrong hash. Measured: the netlists carry 7-bit registers u_perm.link[k].round.rc (ROUNDS=1: k=0; 2: k=0..1; 4: k=0..3; 24: k=0..8) and the no-reset outputs equal Keccak-256 with RC=0 in exactly those rounds of the first permutation. Inferred (not traced through the yosys passes): yosys made rc_tab a ROM with a read register that has no init value, and TAP-02 state starts at 0",
+   "proof": "research/leanseal/diag_noreset.py PKG ROUNDS: 4/4 EQUAL for each of ROUNDS=1, 2, 4, 24 (out/diag_rN.txt)",
+   "isTranscriptionError": false
+  }
+ },
+ "evm256": {
+  "ROUNDS=1": {
+   "measured": true,
+   "network": "plain local anvil, chainId 31337, no fork",
+   "segments": 11,
+   "routerBytes": 442,
+   "maxSegmentBytes": 24551,
+   "segmentBytes": [
+    20888,
+    20604,
+    20516,
+    16533,
+    20817,
+    20153,
+    24471,
+    20783,
+    24478,
+    24551,
+    17851
+   ],
+   "compileSeconds": 30.2,
+   "compilePeakRSSMB": 94.1,
+   "wordOps": {
+    "AND": 12551,
+    "OR": 7020,
+    "XOR": 6637,
+    "NOT": 4100
+   },
+   "execGasPerBeat256": 588078,
+   "execGasPerBeatPerInstance": 2297.2,
+   "execGasPerHashPerInstance": 55132.0,
+   "minievmPredictionEqualsMeasured": true,
+   "txGasPerBeat256_estimateGas": 2182530,
+   "calldataBytesPerBeat": 62400,
+   "deployGasTotal": 50770754,
+   "deployGasMax": 5355688,
+   "lanes": 256,
+   "beats": 52,
+   "depth": 1,
+   "wbytes": 32,
+   "lanesBitExactVsScalarC": 256,
+   "lanesEqualKeccak256": 256,
+   "lane5VsEVMKECCAK256opcode": true,
+   "lane5VsCastKeccak": true,
+   "beforeFix": {
+    "measured": true,
+    "maxSegmentBytes": 25462,
+    "note": "compiled without error but one segment exceeded EIP-170; not deployable"
+   }
+  },
+  "ROUNDS=24": {
+   "measured": true,
+   "compileOnly": false,
+   "segments": 98,
+   "maxSegmentBytes": 24570,
+   "compileSeconds": 579.3,
+   "compilePeakRSSMB": 1114.4,
+   "predictedExecGasPerBeat256_minievm": 5057630,
+   "execGasPerBeat256": 5057630,
+   "execGasPerHashPerInstance": 19756.0,
+   "lanesBitExactVsScalarC": 256,
+   "lanesEqualKeccak256": 256,
+   "deployGasTotal": 481004297,
+   "txGasPerBeat256_estimateGas": 5274741
+  }
+ },
+ "dispute": {
+  "ROUNDS=1": {
+   "estimated": true,
+   "measured": false,
+   "whyNotRun": "a real dispute needs the TapeOut processor on a BSC fork; starting the fork contacts a public BSC RPC (network), which this task forbids; the plain-anvil harness (tappkg.localgame) only has a mock processor for a toy circuit",
+   "label": "ESTIMATED (gas model / fitted constants; nothing sent)",
+   "run": {
+    "D": 4,
+    "hashes": 16,
+    "T": 387,
+    "doneBeat": [
+     385
+    ],
+    "traceRoot": "0x2766a4ebbd7f0d64d99a97db73ae7d3452a5f23243d7e7ebdb19e95da8e29b7b"
+   },
+   "flat": {
+    "stepPredicted": 102687469,
+    "fitsBudget": false,
+    "resolveGas": 102786469,
+    "txCap": 16777216
+   },
+   "partition": {
+    "source": "auto",
+    "maxGates": 750,
+    "blocks": 86,
+    "fBytesPerBeat": 1566,
+    "flatGates": 42546,
+    "predictedMaxTx": 3494869,
+    "tapeoutTotal": 179568779,
+    "certifyTotal": 296450010,
+    "heaviestBlock": {
+     "gates": 1154,
+     "nIn": 167,
+     "nOut": 251,
+     "step": 2860803,
+     "resolveBlock": 3106123
+    }
+   },
+   "planSeconds": 9.6,
+   "scaling": [
+    {
+     "d": 4,
+     "hashes": 16,
+     "T": 387,
+     "treeDepth": 9,
+     "claimGas": 746915,
+     "claimChunkedTxs": 1,
+     "binary": {
+      "descentRounds": 9,
+      "bisectRounds": 9,
+      "interactionGas": 2221560,
+      "lastStep_resolveBlock": 3276123,
+      "disputeTotalExclClaim": 5715683
+     },
+     "kary32": {
+      "rounds": 2,
+      "interactionGas": 426000,
+      "lastStep_resolveBlock": 3276123,
+      "lastStep_gateLevel_byAnalogy": 568234,
+      "revealWires": 170000,
+      "disputeTotalExclClaim_gateLevel": 1382234
+     }
+    },
+    {
+     "d": 10,
+     "hashes": 1024,
+     "T": 24579,
+     "treeDepth": 15,
+     "claimGas": 30655477,
+     "claimChunkedTxs": 5,
+     "binary": {
+      "descentRounds": 15,
+      "bisectRounds": 15,
+      "interactionGas": 3780000,
+      "lastStep_resolveBlock": 3276123,
+      "disputeTotalExclClaim": 7274123
+     },
+     "kary32": {
+      "rounds": 3,
+      "interactionGas": 639000,
+      "lastStep_resolveBlock": 3276123,
+      "lastStep_gateLevel_byAnalogy": 568234,
+      "revealWires": 170000,
+      "disputeTotalExclClaim_gateLevel": 1595234
+     }
+    },
+    {
+     "d": 16,
+     "hashes": 65536,
+     "T": 1572867,
+     "treeDepth": 21,
+     "claimGas": 1940875099,
+     "claimChunkedTxs": 164,
+     "binary": {
+      "descentRounds": 21,
+      "bisectRounds": 21,
+      "interactionGas": 5400360,
+      "lastStep_resolveBlock": 3276123,
+      "disputeTotalExclClaim": 8894483
+     },
+     "kary32": {
+      "rounds": 5,
+      "interactionGas": 1065000,
+      "lastStep_resolveBlock": 3276123,
+      "lastStep_gateLevel_byAnalogy": 568234,
+      "revealWires": 170000,
+      "disputeTotalExclClaim_gateLevel": 2021234
+     }
+    },
+    {
+     "d": 20,
+     "hashes": 1048576,
+     "T": 25165827,
+     "treeDepth": 25,
+     "claimGas": 31049266478,
+     "claimChunkedTxs": 2590,
+     "binary": {
+      "descentRounds": 25,
+      "bisectRounds": 25,
+      "interactionGas": 6515000,
+      "lastStep_resolveBlock": 3276123,
+      "disputeTotalExclClaim": 10009123
+     },
+     "kary32": {
+      "rounds": 5,
+      "interactionGas": 1065000,
+      "lastStep_resolveBlock": 3276123,
+      "lastStep_gateLevel_byAnalogy": 568234,
+      "revealWires": 170000,
+      "disputeTotalExclClaim_gateLevel": 2021234
+     }
+    },
+    {
+     "d": 24,
+     "hashes": 16777216,
+     "T": 402653187,
+     "treeDepth": 29,
+     "claimGas": 496783168545,
+     "claimChunkedTxs": 41402,
+     "binary": {
+      "descentRounds": 29,
+      "bisectRounds": 29,
+      "interactionGas": 7657160,
+      "lastStep_resolveBlock": 3276123,
+      "disputeTotalExclClaim": 11151283
+     },
+     "kary32": {
+      "rounds": 6,
+      "interactionGas": 1278000,
+      "lastStep_resolveBlock": 3276123,
+      "lastStep_gateLevel_byAnalogy": 568234,
+      "revealWires": 170000,
+      "disputeTotalExclClaim_gateLevel": 2234234
+     }
+    },
+    {
+     "d": 30,
+     "hashes": 1073741824,
+     "T": 25769803779,
+     "treeDepth": 35,
+     "claimGas": 31794102521461,
+     "claimChunkedTxs": 2649581,
+     "binary": {
+      "descentRounds": 35,
+      "bisectRounds": 35,
+      "interactionGas": 9422000,
+      "lastStep_resolveBlock": 3276123,
+      "disputeTotalExclClaim": 12916123
+     },
+     "kary32": {
+      "rounds": 7,
+      "interactionGas": 1491000,
+      "lastStep_resolveBlock": 3276123,
+      "lastStep_gateLevel_byAnalogy": 568234,
+      "revealWires": 170000,
+      "disputeTotalExclClaim_gateLevel": 2447234
+     }
+    }
+   ],
+   "gateTables": {
+    "estimated": true,
+    "blockGatesTotal": 56805,
+    "perGate": 1057.6,
+    "prepareGasTotal": 60074412,
+    "prepareGasMaxBlock": 1222534,
+    "source": "reports/gate-rv32i.json setup.A0 prepareGas / gates"
+   },
+   "perRounds": {
+    "estimated": true,
+    "note": "rounds and claim only; plan/last step planned for ROUNDS=1 only",
+    "rows": [
+     {
+      "ROUNDS": 1,
+      "d": 10,
+      "T": 24579,
+      "treeDepth": 15,
+      "binaryRounds": 30,
+      "kary32Rounds": 3,
+      "binaryInteractionGas": 3780000,
+      "kary32InteractionGas": 639000,
+      "claimGas": 30655477
+     },
+     {
+      "ROUNDS": 1,
+      "d": 20,
+      "T": 25165827,
+      "treeDepth": 25,
+      "binaryRounds": 50,
+      "kary32Rounds": 5,
+      "binaryInteractionGas": 6515000,
+      "kary32InteractionGas": 1065000,
+      "claimGas": 31049266478
+     },
+     {
+      "ROUNDS": 1,
+      "d": 30,
+      "T": 25769803779,
+      "treeDepth": 35,
+      "binaryRounds": 70,
+      "kary32Rounds": 7,
+      "binaryInteractionGas": 9422000,
+      "kary32InteractionGas": 1491000,
+      "claimGas": 31794102521461
+     },
+     {
+      "ROUNDS": 2,
+      "d": 10,
+      "T": 12291,
+      "treeDepth": 14,
+      "binaryRounds": 28,
+      "kary32Rounds": 3,
+      "binaryInteractionGas": 3515960,
+      "kary32InteractionGas": 639000,
+      "claimGas": 15518575
+     },
+     {
+      "ROUNDS": 2,
+      "d": 20,
+      "T": 12582915,
+      "treeDepth": 24,
+      "binaryRounds": 48,
+      "kary32Rounds": 5,
+      "binaryInteractionGas": 6233760,
+      "kary32InteractionGas": 1065000,
+      "claimGas": 15524779076
+     },
+     {
+      "ROUNDS": 2,
+      "d": 30,
+      "T": 12884901891,
+      "treeDepth": 34,
+      "binaryRounds": 68,
+      "kary32Rounds": 7,
+      "binaryInteractionGas": 9123560,
+      "kary32InteractionGas": 1491000,
+      "claimGas": 15897051451567
+     },
+     {
+      "ROUNDS": 4,
+      "d": 10,
+      "T": 6147,
+      "treeDepth": 13,
+      "binaryRounds": 26,
+      "kary32Rounds": 3,
+      "binaryInteractionGas": 3253640,
+      "kary32InteractionGas": 639000,
+      "claimGas": 7709142
+     },
+     {
+      "ROUNDS": 4,
+      "d": 20,
+      "T": 6291459,
+      "treeDepth": 23,
+      "binaryRounds": 46,
+      "kary32Rounds": 5,
+      "binaryInteractionGas": 5954240,
+      "kary32InteractionGas": 1065000,
+      "claimGas": 7762535375
+     },
+     {
+      "ROUNDS": 4,
+      "d": 30,
+      "T": 6442450947,
+      "treeDepth": 33,
+      "binaryRounds": 66,
+      "kary32Rounds": 7,
+      "binaryInteractionGas": 8826840,
+      "kary32InteractionGas": 1491000,
+      "claimGas": 7948525871620
+     },
+     {
+      "ROUNDS": 24,
+      "d": 10,
+      "T": 1027,
+      "treeDepth": 11,
+      "binaryRounds": 22,
+      "kary32Rounds": 3,
+      "binaryInteractionGas": 2734160,
+      "kary32InteractionGas": 639000,
+      "claimGas": 1520495
+     },
+     {
+      "ROUNDS": 24,
+      "d": 20,
+      "T": 1048579,
+      "treeDepth": 21,
+      "binaryRounds": 42,
+      "kary32Rounds": 5,
+      "binaryInteractionGas": 5400360,
+      "kary32InteractionGas": 1065000,
+      "claimGas": 1294013957
+     },
+     {
+      "ROUNDS": 24,
+      "d": 30,
+      "T": 1073741827,
+      "treeDepth": 31,
+      "binaryRounds": 62,
+      "kary32Rounds": 7,
+      "binaryInteractionGas": 8238560,
+      "kary32InteractionGas": 1491000,
+      "claimGas": 1324754629998
+     }
+    ]
+   },
+   "constants": {
+    "karyPerRound": 213000,
+    "karySource": "docs/research/dissect.md §8 (rtl/meter1 fork receipts)",
+    "gateLastStep": {
+     "chooseBlock": 107989,
+     "commit": 134139,
+     "accuse": 69160,
+     "judge": 256946
+    },
+    "gateLastSource": "reports/gate-rv32i.json L-elem (round6 run; round7 rerun +972)"
+   }
+  }
+ }
+}

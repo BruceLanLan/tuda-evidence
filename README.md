@@ -7,6 +7,7 @@ TUDA 研究笔记的实验数据。只放数据，不含源码和字节码。
 | Folder | Article |
 |---|---|
 | [`part1/`](part1/) | TUDA (Part 1): Our Own Compiler, 20 Packages on a Fork, and the Processor as Referee / 《TUDA（一）》 |
+| [`leanseal/`](leanseal/) | leanSeal `keccak_chain` (from Vitalik's 26 Nov tweet) through our toolchain / 用我们的工具链跑 leanSeal 的 240 行 Verilog |
 
 Research prototype · local BSC fork only · unaudited · 0 mainnet transactions · no token · community toolchain, not an official TapeOut product.
 
