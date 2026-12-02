@@ -1,0 +1,2218 @@
+{
+ "_about": {
+  "experiment": "A C program (fib(10) + CRC-8) compiled to RV32E machine code and run beat by beat on a single-cycle RV32E core made of TapeOut NAND gates; disputes resolved on chain down to one beat.",
+  "date": "2026-11-22",
+  "environment": "local BSC fork (anvil) at block forkBlock, real TapeOut processor; no transaction sent to any public network",
+  "gas": "every number is gasUsed from a receipt on the fork; ledger entries with reverted: true were executed inside an EVM snapshot and rolled back (used to measure all 10 checks of a beat)",
+  "ledger.from": "0x…c1a1 = claimant, 0x…c4a1 = challenger, 0x…c011 = third party, deployer = setup account; all are local test accounts",
+  "status": "research prototype, unaudited, 0 mainnet transactions, no token, community toolchain, not an official TapeOut product"
+ },
+ "program": {
+  "source": "fib(10), then CRC-8 over 5 bytes; C + startup assembly (source not included)",
+  "imageBytes": 352,
+  "symbols": {
+   "halt": "0x8",
+   "crc8_buf": "0xc",
+   "msg": "0x13c",
+   "result": "0x144",
+   "rv_main": "0x100",
+   "fib": "0xd0"
+  },
+  "staticSubset": [
+   "add",
+   "addi",
+   "andi",
+   "beq",
+   "bne",
+   "jal",
+   "jalr",
+   "lbu",
+   "lui",
+   "lw",
+   "slli",
+   "srai",
+   "srli",
+   "sw",
+   "xor"
+  ],
+  "subsetOk": true,
+  "dynamicCounts": {
+   "lui": 1,
+   "jal": 3,
+   "addi": 45,
+   "sw": 4,
+   "beq": 2,
+   "add": 11,
+   "bne": 15,
+   "jalr": 3,
+   "lbu": 5,
+   "xor": 45,
+   "slli": 80,
+   "srai": 40,
+   "srli": 40,
+   "andi": 1,
+   "lw": 2
+  },
+  "instructionsToHalt": 297,
+  "T": 300,
+  "issResult": [
+   55,
+   33
+  ],
+  "nativeResult": [
+   55,
+   33
+  ],
+  "issEqualsNative": true
+ },
+ "circuit": {
+  "stageA": {
+   "nand": 3181,
+   "yosys": {
+    "NAND": 3181,
+    "outputBuffer": 53
+   }
+  },
+  "stageB": {
+   "nand": 237,
+   "yosys": {
+    "NAND": 237,
+    "outputBuffer": 0
+   }
+  },
+  "maxGatesPerBlock": 1200,
+  "blocks": [
+   {
+    "name": "A0",
+    "gates": 1468,
+    "nIn": 121,
+    "nOut": 196
+   },
+   {
+    "name": "A1",
+    "gates": 1491,
+    "nIn": 148,
+    "nOut": 187
+   },
+   {
+    "name": "A2",
+    "gates": 693,
+    "nIn": 255,
+    "nOut": 58
+   },
+   {
+    "name": "A3",
+    "gates": 90,
+    "nIn": 117,
+    "nOut": 90
+   },
+   {
+    "name": "B0",
+    "gates": 237,
+    "nIn": 68,
+    "nOut": 32
+   }
+  ],
+  "nBlocks": 5,
+  "gatesTotal": 3979,
+  "maxBlockGates": 1491,
+  "readPorts": 4,
+  "writePorts": 2,
+  "portsPerBeat": 6,
+  "Fbytes": 95,
+  "Sbytes": 89,
+  "units": [
+   "read:fetch",
+   "read:rs1",
+   "read:rs2",
+   "block:A0",
+   "block:A1",
+   "block:A2",
+   "block:A3",
+   "read:load",
+   "block:B0"
+  ]
+ },
+ "offline": {
+  "beatsCompared": 297,
+  "mismatches": [],
+  "circuitResult": [
+   55,
+   33
+  ],
+  "parkedAfter": true,
+  "finalRegs": [
+   "0x0",
+   "0x8",
+   "0x1000",
+   "0x0",
+   "0x0",
+   "0xc0000000",
+   "0x70",
+   "0x38",
+   "0x0",
+   "0x0",
+   "0x21",
+   "0x141",
+   "0xca33bb21",
+   "0xca33bb28",
+   "0x7",
+   "0xa8"
+  ],
+  "randomInstructions": 2000,
+  "randomMismatches": [],
+  "ok": true
+ },
+ "forkBlock": 134939488,
+ "deployGas": {
+  "TapRegistryMem": 1564143,
+  "TapDisputeMem": 3626386
+ },
+ "setup": {
+  "A0": {
+   "circuitId": 18403,
+   "gates": 1468,
+   "nIn": 121,
+   "nOut": 196,
+   "tapeout": 4408775,
+   "certifyTxs": [
+    7031162
+   ],
+   "stepGasMeasured": 3460199
+  },
+  "A1": {
+   "circuitId": 18404,
+   "gates": 1491,
+   "nIn": 148,
+   "nOut": 187,
+   "tapeout": 4458885,
+   "certifyTxs": [
+    7126467
+   ],
+   "stepGasMeasured": 3512855
+  },
+  "A2": {
+   "circuitId": 18405,
+   "gates": 693,
+   "nIn": 255,
+   "nOut": 58,
+   "tapeout": 2178706,
+   "certifyTxs": [
+    3492927
+   ],
+   "stepGasMeasured": 1699499
+  },
+  "A3": {
+   "circuitId": 18406,
+   "gates": 90,
+   "nIn": 117,
+   "nOut": 90,
+   "tapeout": 461422,
+   "certifyTxs": [
+    706798
+   ],
+   "stepGasMeasured": 305107
+  },
+  "B0": {
+   "circuitId": 18407,
+   "gates": 237,
+   "nIn": 68,
+   "nOut": 32,
+   "tapeout": 877755,
+   "certifyTxs": [
+    1272718
+   ],
+   "stepGasMeasured": 584027
+  },
+  "registerPartition": 980812
+ },
+ "processorAgreesEveryBeat": {
+  "A0": true,
+  "A1": true,
+  "A2": true,
+  "A3": true,
+  "B0": true
+ },
+ "honest": {
+  "beat": 206,
+  "pcAtBeat": "0x24",
+  "rounds": 9,
+  "imageRootOnChain": true,
+  "memRootsMatch": true,
+  "forged": {
+   "fetchMadeUpLeaf": "Proof()",
+   "challengerFetchMadeUpLeaf": "Proof()",
+   "strangerConsistentFetch": "NotYou()",
+   "strangerConsistentWrites": "NotYou()"
+  },
+  "forgedAllRefused": true,
+  "checkOutcomes": {
+   "read:fetch": "ClaimantWon",
+   "read:rs1": "ClaimantWon",
+   "read:rs2": "ClaimantWon",
+   "block:A0": "ClaimantWon",
+   "block:A1": "ClaimantWon",
+   "block:A2": "ClaimantWon",
+   "block:A3": "ClaimantWon",
+   "read:load": "ClaimantWon",
+   "block:B0": "ClaimantWon",
+   "writes": "ClaimantWon"
+  },
+  "checkGas": {
+   "read:fetch": 121708,
+   "read:rs1": 123718,
+   "read:rs2": 123578,
+   "block:A0": 3587943,
+   "block:A1": 3653174,
+   "block:A2": 1856368,
+   "block:A3": 430426,
+   "read:load": 122524,
+   "block:B0": 695814,
+   "writes": 151349
+  },
+  "challengerPicked": "read:rs2",
+  "outcome": "ClaimantWon",
+  "steered": {
+   "sw": {
+    "beat": 63,
+    "target": 63,
+    "pc": "0x114",
+    "writePortsEnabled": [
+     1
+    ],
+    "checkOutcomes": {
+     "read:fetch": "ClaimantWon",
+     "read:rs1": "ClaimantWon",
+     "read:rs2": "ClaimantWon",
+     "block:A0": "ClaimantWon",
+     "block:A1": "ClaimantWon",
+     "block:A2": "ClaimantWon",
+     "block:A3": "ClaimantWon",
+     "read:load": "ClaimantWon",
+     "block:B0": "ClaimantWon",
+     "writes": "ClaimantWon"
+    },
+    "checkGas": {
+     "read:fetch": 121742,
+     "read:rs1": 123262,
+     "read:rs2": 123420,
+     "block:A0": 3585759,
+     "block:A1": 3646311,
+     "block:A2": 1855477,
+     "block:A3": 429486,
+     "read:load": 121496,
+     "block:B0": 694830,
+     "writes": 148375
+    },
+    "sent": "writes",
+    "outcome": "ClaimantWon",
+    "ok": true
+   },
+   "lbu": {
+    "beat": 71,
+    "target": 71,
+    "pc": "0x18",
+    "writePortsEnabled": [
+     0
+    ],
+    "checkOutcomes": {
+     "read:fetch": "ClaimantWon",
+     "read:rs1": "ClaimantWon",
+     "read:rs2": "ClaimantWon",
+     "block:A0": "ClaimantWon",
+     "block:A1": "ClaimantWon",
+     "block:A2": "ClaimantWon",
+     "block:A3": "ClaimantWon",
+     "read:load": "ClaimantWon",
+     "block:B0": "ClaimantWon",
+     "writes": "ClaimantWon"
+    },
+    "checkGas": {
+     "read:fetch": 121654,
+     "read:rs1": 123492,
+     "read:rs2": 123334,
+     "block:A0": 3585408,
+     "block:A1": 3647885,
+     "block:A2": 1858161,
+     "block:A3": 429894,
+     "read:load": 122308,
+     "block:B0": 697784,
+     "writes": 151123
+    },
+    "sent": "read:load",
+    "outcome": "ClaimantWon",
+    "ok": true
+   }
+  },
+  "claim": "Final",
+  "ok": true
+ },
+ "lieAlu": {
+  "liedAt": 33,
+  "landed": 33,
+  "rounds": 8,
+  "memLoAgreed": true,
+  "firstBadOffline": "block:A3",
+  "checkOutcomes": {
+   "read:fetch": "ClaimantWon",
+   "read:rs1": "ClaimantWon",
+   "read:rs2": "ClaimantWon",
+   "block:A0": "ClaimantWon",
+   "block:A1": "ClaimantWon",
+   "block:A2": "ClaimantWon",
+   "block:A3": "ChallengerWon",
+   "read:load": "ClaimantWon",
+   "block:B0": "ClaimantWon",
+   "writes": "ClaimantWon"
+  },
+  "checkGas": {
+   "read:fetch": 121776,
+   "read:rs1": 123490,
+   "read:rs2": 123420,
+   "block:A0": 3585914,
+   "block:A1": 3648242,
+   "block:A2": 1858170,
+   "block:A3": 431234,
+   "read:load": 121920,
+   "block:B0": 695561,
+   "writes": 150981
+  },
+  "slashedBy": "block:A3",
+  "slashGas": 431234,
+  "outcome": "ChallengerWon",
+  "claim": "Refuted",
+  "claimGas": 433298,
+  "disputeGasTotal": 1767746,
+  "disputeMaxTx": 431234,
+  "disputeTxs": 19,
+  "ok": true,
+  "liarResult": [
+   60,
+   33
+  ],
+  "instruction": "add a3, a3, a2 (fib loop, 5th iteration); res[0] flipped"
+ },
+ "lieAluDeep": {
+  "liedAt": 33,
+  "landed": 33,
+  "rounds": 8,
+  "memLoAgreed": true,
+  "firstBadOffline": "block:A1",
+  "checkOutcomes": {
+   "read:fetch": "ClaimantWon",
+   "read:rs1": "ClaimantWon",
+   "read:rs2": "ClaimantWon",
+   "block:A0": "ClaimantWon",
+   "block:A1": "ChallengerWon",
+   "block:A2": "ClaimantWon",
+   "block:A3": "ClaimantWon",
+   "read:load": "ClaimantWon",
+   "block:B0": "ClaimantWon",
+   "writes": "ClaimantWon"
+  },
+  "checkGas": {
+   "read:fetch": 121776,
+   "read:rs1": 123490,
+   "read:rs2": 123420,
+   "block:A0": 3585914,
+   "block:A1": 3650238,
+   "block:A2": 1858170,
+   "block:A3": 429300,
+   "read:load": 121920,
+   "block:B0": 695074,
+   "writes": 150911
+  },
+  "slashedBy": "block:A1",
+  "slashGas": 3650238,
+  "outcome": "ChallengerWon",
+  "claim": "Refuted",
+  "claimGas": 433298,
+  "disputeGasTotal": 4986906,
+  "disputeMaxTx": 3650238,
+  "disputeTxs": 19,
+  "ok": true,
+  "instruction": "add a3, a3, a2 (same beat): output bit 1 of A1 flipped",
+  "liarResult": [
+   0,
+   0
+  ],
+  "controlFlowDiverges": true
+ },
+ "lieRegRead": {
+  "liedAt": 161,
+  "landed": 161,
+  "rounds": 8,
+  "memLoAgreed": true,
+  "firstBadOffline": "read:rs1",
+  "checkOutcomes": {
+   "read:fetch": "ClaimantWon",
+   "read:rs1": "ChallengerWon",
+   "read:rs2": "ClaimantWon",
+   "block:A0": "ClaimantWon",
+   "block:A1": "ClaimantWon",
+   "block:A2": "ClaimantWon",
+   "block:A3": "ClaimantWon",
+   "read:load": "ClaimantWon",
+   "block:B0": "ClaimantWon",
+   "writes": "ClaimantWon"
+  },
+  "checkGas": {
+   "read:fetch": 121662,
+   "read:rs1": 125690,
+   "read:rs2": 123624,
+   "block:A0": 3589120,
+   "block:A1": 3646116,
+   "block:A2": 1853958,
+   "block:A3": 430760,
+   "read:load": 122354,
+   "block:B0": 699512,
+   "writes": 151885
+  },
+  "slashedBy": "read:rs1",
+  "slashGas": 125690,
+  "outcome": "ChallengerWon",
+  "claim": "Refuted",
+  "claimGas": 433286,
+  "disputeGasTotal": 1463320,
+  "disputeMaxTx": 188787,
+  "disputeTxs": 19,
+  "ok": true,
+  "instruction": "xor a3, a3, a2 (crc8_buf, 3rd byte): rs1 word bit 4 flipped"
+ },
+ "lieSkipRd": {
+  "liedAt": 43,
+  "landed": 43,
+  "rounds": 8,
+  "memLoAgreed": true,
+  "firstBadOffline": "writes",
+  "checkOutcomes": {
+   "read:fetch": "ClaimantWon",
+   "read:rs1": "ClaimantWon",
+   "read:rs2": "ClaimantWon",
+   "block:A0": "ClaimantWon",
+   "block:A1": "ClaimantWon",
+   "block:A2": "ClaimantWon",
+   "block:A3": "ClaimantWon",
+   "read:load": "ClaimantWon",
+   "block:B0": "ClaimantWon",
+   "writes": "ChallengerWon"
+  },
+  "checkGas": {
+   "read:fetch": 121824,
+   "read:rs1": 123538,
+   "read:rs2": 123468,
+   "block:A0": 3585754,
+   "block:A1": 3648882,
+   "block:A2": 1858760,
+   "block:A3": 429534,
+   "read:load": 122038,
+   "block:B0": 697574,
+   "writes": 153096
+  },
+  "slashedBy": "writes",
+  "slashGas": 153096,
+  "outcome": "ChallengerWon",
+  "claim": "Refuted",
+  "claimGas": 433298,
+  "disputeGasTotal": 1489966,
+  "disputeMaxTx": 188787,
+  "disputeTxs": 19,
+  "ok": true,
+  "instruction": "add a3, a3, a2 (fib loop, 7th iteration): rd write left out"
+ },
+ "lieSkipStore": {
+  "liedAt": 63,
+  "landed": 63,
+  "rounds": 8,
+  "memLoAgreed": true,
+  "firstBadOffline": "writes",
+  "checkOutcomes": {
+   "read:fetch": "ClaimantWon",
+   "read:rs1": "ClaimantWon",
+   "read:rs2": "ClaimantWon",
+   "block:A0": "ClaimantWon",
+   "block:A1": "ClaimantWon",
+   "block:A2": "ClaimantWon",
+   "block:A3": "ClaimantWon",
+   "read:load": "ClaimantWon",
+   "block:B0": "ClaimantWon",
+   "writes": "ChallengerWon"
+  },
+  "checkGas": {
+   "read:fetch": 121742,
+   "read:rs1": 123262,
+   "read:rs2": 123420,
+   "block:A0": 3585759,
+   "block:A1": 3646311,
+   "block:A2": 1855477,
+   "block:A3": 429486,
+   "read:load": 121496,
+   "block:B0": 694830,
+   "writes": 150372
+  },
+  "slashedBy": "writes",
+  "slashGas": 150372,
+  "outcome": "ChallengerWon",
+  "claim": "Refuted",
+  "claimGas": 433298,
+  "disputeGasTotal": 1487295,
+  "disputeMaxTx": 188787,
+  "disputeTxs": 19,
+  "ok": true,
+  "instruction": "sw a0, 0x144(zero) (result[0] = fib(10)): the store left out",
+  "liarResult": [
+   0,
+   33
+  ]
+ },
+ "contractEmptyAfter": true,
+ "gas": {
+  "disputeMaxTx": {
+   "name": "resolveBlock",
+   "gas": 3653174,
+   "scenario": "honest"
+  },
+  "overallMaxTx": {
+   "name": "certify",
+   "gas": 7126467,
+   "scenario": "setup"
+  },
+  "resolveBlockMax": 3653174,
+  "resolveRead": [
+   121496,
+   125690
+  ],
+  "resolveWrites": [
+   148375,
+   153096
+  ],
+  "claim": 450374,
+  "revealWires": 187889,
+  "bisectionMaxTx": 80725,
+  "finalize": 43088,
+  "aluLieDisputeTotal": 1767746,
+  "aluDeepLieDisputeTotal": 4986906,
+  "setupMaxTx": 7126467,
+  "underCap": true
+ },
+ "ledger": [
+  {
+   "name": "approve",
+   "gas": 46305,
+   "scenario": "setup",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "approve",
+   "gas": 46305,
+   "scenario": "setup",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "approve",
+   "gas": 46305,
+   "scenario": "setup",
+   "from": "0x000000000000000000000000000000000000c011"
+  },
+  {
+   "name": "tapeout",
+   "gas": 4408775,
+   "scenario": "setup",
+   "from": "deployer"
+  },
+  {
+   "name": "certify",
+   "gas": 7031162,
+   "scenario": "setup",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "tapeout",
+   "gas": 4458885,
+   "scenario": "setup",
+   "from": "deployer"
+  },
+  {
+   "name": "certify",
+   "gas": 7126467,
+   "scenario": "setup",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "tapeout",
+   "gas": 2178706,
+   "scenario": "setup",
+   "from": "deployer"
+  },
+  {
+   "name": "certify",
+   "gas": 3492927,
+   "scenario": "setup",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "tapeout",
+   "gas": 461422,
+   "scenario": "setup",
+   "from": "deployer"
+  },
+  {
+   "name": "certify",
+   "gas": 706798,
+   "scenario": "setup",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "tapeout",
+   "gas": 877755,
+   "scenario": "setup",
+   "from": "deployer"
+  },
+  {
+   "name": "certify",
+   "gas": 1272718,
+   "scenario": "setup",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "registerPartition",
+   "gas": 980812,
+   "scenario": "setup",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "claim",
+   "gas": 450374,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "challenge",
+   "gas": 185975,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 80701,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54315,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63601,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54306,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63649,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54315,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63619,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54306,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63559,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54315,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63601,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54315,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63607,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54315,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63589,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54315,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63607,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54670,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealWires",
+   "gas": 187377,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c011"
+  },
+  {
+   "name": "resolveRead",
+   "gas": 121708,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveRead",
+   "gas": 123718,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveRead",
+   "gas": 123578,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 3587943,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 3653174,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 1856368,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 430426,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveRead",
+   "gas": 122524,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 695814,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveWrites",
+   "gas": 151349,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveRead",
+   "gas": 123578,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "challenge",
+   "gas": 168875,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 80713,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54318,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63589,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54318,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63595,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54327,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63583,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54327,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63577,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54318,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63601,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54327,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63607,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54327,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63625,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54673,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealWires",
+   "gas": 187299,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c011"
+  },
+  {
+   "name": "resolveRead",
+   "gas": 121742,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveRead",
+   "gas": 123262,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveRead",
+   "gas": 123420,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 3585759,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 3646311,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 1855477,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 429486,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveRead",
+   "gas": 121496,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 694830,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveWrites",
+   "gas": 148375,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveWrites",
+   "gas": 148375,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "challenge",
+   "gas": 168875,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 80713,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54318,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63589,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54318,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63595,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54327,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63583,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54327,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63577,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54327,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63595,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54327,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63565,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54318,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63613,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54673,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealWires",
+   "gas": 187311,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c011"
+  },
+  {
+   "name": "resolveRead",
+   "gas": 121654,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveRead",
+   "gas": 123492,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveRead",
+   "gas": 123334,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 3585408,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 3647885,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 1858161,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 429894,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveRead",
+   "gas": 122308,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 697784,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveWrites",
+   "gas": 151123,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveRead",
+   "gas": 122308,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "finalize",
+   "gas": 43088,
+   "scenario": "honest",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "claim",
+   "gas": 433298,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "challenge",
+   "gas": 188787,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 80677,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54318,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63601,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54318,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63571,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54318,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63565,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54327,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63613,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54327,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63523,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54327,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63517,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54318,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63541,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54673,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealWires",
+   "gas": 187191,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "resolveRead",
+   "gas": 121776,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveRead",
+   "gas": 123490,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveRead",
+   "gas": 123420,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 3585914,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 3648242,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 1858170,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 431234,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveRead",
+   "gas": 121920,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 695561,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveWrites",
+   "gas": 150981,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 431234,
+   "scenario": "lieAlu",
+   "from": "0x000000000000000000000000000000000000c011"
+  },
+  {
+   "name": "claim",
+   "gas": 433298,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "challenge",
+   "gas": 188787,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 80725,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54318,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63625,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54318,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63583,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54318,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63565,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54327,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63613,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54327,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63535,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54327,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63565,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54318,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63553,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54673,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealWires",
+   "gas": 187191,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "resolveRead",
+   "gas": 121776,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveRead",
+   "gas": 123490,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveRead",
+   "gas": 123420,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 3585914,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 3650238,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 1858170,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 429300,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveRead",
+   "gas": 121920,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 695074,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveWrites",
+   "gas": 150911,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 3650238,
+   "scenario": "lieAluDeep",
+   "from": "0x000000000000000000000000000000000000c011"
+  },
+  {
+   "name": "claim",
+   "gas": 433286,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "challenge",
+   "gas": 188787,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 80713,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54327,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63613,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54318,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63661,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54318,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63583,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54318,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63637,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54327,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63625,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54318,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63607,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54318,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63589,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54682,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealWires",
+   "gas": 187889,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "resolveRead",
+   "gas": 121662,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveRead",
+   "gas": 125690,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveRead",
+   "gas": 123624,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 3589120,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 3646116,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 1853958,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 430760,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveRead",
+   "gas": 122354,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 699512,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveWrites",
+   "gas": 151885,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveRead",
+   "gas": 125690,
+   "scenario": "lieRegRead",
+   "from": "0x000000000000000000000000000000000000c011"
+  },
+  {
+   "name": "claim",
+   "gas": 433298,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "challenge",
+   "gas": 188787,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 80725,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54318,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63601,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54318,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63583,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54327,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63571,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54318,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63601,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54318,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63583,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54327,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63565,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54318,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63547,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54682,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealWires",
+   "gas": 187381,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "resolveRead",
+   "gas": 121824,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveRead",
+   "gas": 123538,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveRead",
+   "gas": 123468,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 3585754,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 3648882,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 1858760,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 429534,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveRead",
+   "gas": 122038,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 697574,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveWrites",
+   "gas": 153096,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveWrites",
+   "gas": 153096,
+   "scenario": "lieSkipRd",
+   "from": "0x000000000000000000000000000000000000c011"
+  },
+  {
+   "name": "claim",
+   "gas": 433298,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "challenge",
+   "gas": 188787,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 80713,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54318,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63601,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54318,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63595,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54327,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63583,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54327,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63577,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54318,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63601,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54327,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63607,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54327,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealMid",
+   "gas": 63625,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "answer",
+   "gas": 54673,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c4a1"
+  },
+  {
+   "name": "revealWires",
+   "gas": 187299,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c1a1"
+  },
+  {
+   "name": "resolveRead",
+   "gas": 121742,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveRead",
+   "gas": 123262,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveRead",
+   "gas": 123420,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 3585759,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 3646311,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 1855477,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 429486,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveRead",
+   "gas": 121496,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveBlock",
+   "gas": 694830,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveWrites",
+   "gas": 150372,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c4a1",
+   "reverted": true
+  },
+  {
+   "name": "resolveWrites",
+   "gas": 150372,
+   "scenario": "lieSkipStore",
+   "from": "0x000000000000000000000000000000000000c011"
+  }
+ ],
+ "acceptance": {
+  "1_programRunsOnCircuit": true,
+  "2_gatesBlocksPorts": true,
+  "3_honestFinalAluLieSlashed": true,
+  "3b_portLiesSlashed": true
+ },
+ "ok": true,
+ "seconds": 49
+}
